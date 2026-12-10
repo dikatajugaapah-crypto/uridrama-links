@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 903,
+  "total": 904,
   "series": [
+    {
+      "title": "The Ruined World Was Mistaken for a Game",
+      "link": "https://www.okomikyaki.top/2026/12/the-ruined-world-was-mistaken-for-a-game.html",
+      "slug": "the-ruined-world-was-mistaken-for-a-game",
+      "date": "2026-12-10",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKrBCqTg73kQKM1hPqUureHN3DKRG1hcBi_4zFmf04fEDNKzqt_M5G8h9YUKMsD8NwYs17tZW8NQF1exQQCy_N-5C8rant3EisPvXm-e-NNDCNL8is_7YkISD3XyzkGuDKCE844VE7Uiechz3cxVq0nvHTIe50bVw-2YZGfaLviEPhAunwvZT5mnCAMPU/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Manhwa",
+        "Shounen",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 33,
+          "u": "?ch=33",
+          "d": "2026-11-16",
+          "images": 69
+        },
+        {
+          "n": 34,
+          "u": "?ch=34",
+          "d": "2026-11-22",
+          "images": 111
+        },
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-12-02",
+          "images": 76
+        }
+      ],
+      "latest": {
+        "n": 35,
+        "u": "?ch=35",
+        "d": "2026-12-02"
+      },
+      "upd": "2026-12-10",
+      "total": 35
+    },
     {
       "title": "The Artist Who Paints Dungeon",
       "link": "https://www.okomikyaki.top/2026/12/the-artist-who-paints-dungeon.html",
