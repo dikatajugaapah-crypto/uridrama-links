@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 897,
+  "total": 898,
   "series": [
+    {
+      "title": "Holy Knight",
+      "link": "https://www.okomikyaki.top/2026/12/holy-knight.html",
+      "slug": "holy-knight",
+      "date": "2026-12-10",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUzkK2H8tqDPP2pzSAfQHub6bD_7582q7hwZlt4bWCRCAk4DJEFIxF3rcLv6R_ebimaPEP4SNHmCr1xSduwLhNEFXmIXkBA5E_Xo3ARQyOEqvgYB91fI3gZdZUxoo2YMDFBkPCa7TbxOeJoAo8fc_18jdVI_Bg2kxlGDoc6kD34k9zL0uAZAYn6sfqcaQ9/s260/cover.jpg",
+      "labels": [
+        "Adult",
+        "Drama",
+        "Ecchi",
+        "Fantasy",
+        "Manga",
+        "Mature",
+        "Romance",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 34,
+          "u": "?ch=34",
+          "d": "2026-09-04",
+          "images": 21
+        },
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-09-04",
+          "images": 22
+        },
+        {
+          "n": 36,
+          "u": "?ch=36",
+          "d": "2026-09-04",
+          "images": 24
+        }
+      ],
+      "latest": "Chapter 36",
+      "upd": "2026-12-10",
+      "total": 36
+    },
     {
       "title": "Tomb Raider King: End Line",
       "link": "https://www.okomikyaki.top/2026/12/tomb-raider-king-end-line.html",
