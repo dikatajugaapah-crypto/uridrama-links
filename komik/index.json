@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 899,
+  "total": 900,
   "series": [
+    {
+      "title": "My Brother Is A Mad Dog",
+      "link": "https://www.okomikyaki.top/2026/12/my-brother-is-a-mad-dog.html",
+      "slug": "my-brother-is-a-mad-dog",
+      "date": "2026-12-10",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAhcSHxME1djNM9C8X1lrsn7WanEjD9MSURW3XKIywKcihQlepr_WUc4aFdvtX_dY-lPS17EfqbTIIJg2kXmPMlwh7oLOsqWw7b6yWkI96RXvcZAC-ZHNDs402FHsg876XbwrD0XF0RRZgm83I-KcfSKVntfKwg95H9tMXPAY5SPp4pRfhoeXpXiooiQiB/s260/mad-dog-brother-cover.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Manhwa",
+        "School Life",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 34,
+          "u": "?ch=34",
+          "d": "2026-11-18",
+          "images": 60
+        },
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-11-28",
+          "images": 67
+        },
+        {
+          "n": 36,
+          "u": "?ch=36",
+          "d": "2026-12-06",
+          "images": 48
+        }
+      ],
+      "latest": {
+        "n": 36,
+        "u": "?ch=36",
+        "d": "2026-12-06"
+      },
+      "upd": "2026-12-10",
+      "total": 36
+    },
     {
       "title": "Kankin Ou",
       "link": "https://www.okomikyaki.top/2026/12/kankin-ou.html",
