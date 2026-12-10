@@ -1,8 +1,55 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 906,
+  "total": 907,
   "series": [
+    {
+      "title": "My Sister Is the Main Character",
+      "link": "https://www.okomikyaki.top/2026/12/my-sister-is-the-main-character.html",
+      "slug": "my-sister-is-the-main-character",
+      "date": "2026-12-10",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiFeTyNhV9K0U230azLcTetHwgHPs_twDWfBcfntfOVtI56cjt8TgHhgub5YmJrFVg4tUpO1EChIlqs7gT7UQCgBVE1au_jl2Jrfqr-P-0F964RywsWksKh_pGIWUzauJEVAGiARM1S4mPklok5cs2HmHJvYNXQ7Xy95LBlS9krfsKtRWQXFOaR2JG40mY/s1600/cover.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Isekai",
+        "Josei",
+        "Manhwa",
+        "Reincarnation",
+        "Romance",
+        "Shoujo",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 32,
+          "u": "?ch=32",
+          "d": "2026-08-19",
+          "images": 50
+        },
+        {
+          "n": 33,
+          "u": "?ch=33",
+          "d": "2026-08-19",
+          "images": 68
+        },
+        {
+          "n": 34,
+          "u": "?ch=34",
+          "d": "2026-08-24",
+          "images": 64
+        }
+      ],
+      "latest": {
+        "n": 34,
+        "u": "?ch=34",
+        "d": "2026-08-24"
+      },
+      "upd": "2026-12-10",
+      "total": 34
+    },
     {
       "title": "A Villain Consumed by Desire",
       "link": "https://www.okomikyaki.top/2026/12/a-villain-consumed-by-desire.html",
