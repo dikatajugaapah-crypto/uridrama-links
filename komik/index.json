@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 904,
+  "total": 905,
   "series": [
+    {
+      "title": "Marked as the Tyrant’s Daughter-in-law",
+      "link": "https://www.okomikyaki.top/2026/12/marked-as-the-tyrants-daughter-in-law.html",
+      "slug": "marked-as-the-tyrants-daughter-in-law",
+      "date": "2026-12-10",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsfo5JaoHILI_I4s-L5yeadrvaTLUz4fBqj2RJ5IpVWdocinX0m20b6GTrQa_W00UyQ_WJCC9gGLngLIoE6nDmqACewX9IVqXa7Rs5dqBUBV_xJgL-dMOdTWBuPEB85GxJjHxJ0ak1R6BICmMn28rVI75MLunB1F3v1u03OcDmFFlJEWKHbM8NwXsUD8r/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Manhwa",
+        "Romance",
+        "Shoujo",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 33,
+          "u": "?ch=33",
+          "d": "2026-11-22",
+          "images": 64
+        },
+        {
+          "n": 34,
+          "u": "?ch=34",
+          "d": "2026-11-29",
+          "images": 60
+        },
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-12-07",
+          "images": 58
+        }
+      ],
+      "latest": {
+        "n": 35,
+        "u": "?ch=35",
+        "d": "2026-12-07"
+      },
+      "upd": "2026-12-10",
+      "total": 35
+    },
     {
       "title": "The Ruined World Was Mistaken for a Game",
       "link": "https://www.okomikyaki.top/2026/12/the-ruined-world-was-mistaken-for-a-game.html",
