@@ -1,8 +1,47 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 895,
+  "total": 896,
   "series": [
+    {
+      "title": "Endless Yearning",
+      "link": "https://www.okomikyaki.top/2026/12/endless-yearning.html",
+      "slug": "endless-yearning",
+      "date": "2026-12-10",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie5dB2kvoW6Ql2PzCtDeuh61jXwdtEmSMEPJs9Wyhl3d61CxggQJYipsGtccJ2riAvz62ZOJTknxjGrc49c_zdlisI52QIrX2eu7P_cFwwvTq4QwUHLJaEpTOGdJ4UPbyXyoAuvbuEk3NgToePkoEm9Vv3wmUFDWuwniV-5AzOEi4ZiZa3Mcih_lT55ISD/s260/cover.png",
+      "labels": [
+        "Drama",
+        "Josei",
+        "Manhwa",
+        "Romance",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-11-17",
+          "images": 11
+        },
+        {
+          "n": 36,
+          "u": "?ch=36",
+          "d": "2026-11-17",
+          "images": 62
+        },
+        {
+          "n": 37,
+          "u": "?ch=37",
+          "d": "2026-11-24",
+          "images": 64
+        }
+      ],
+      "latest": "Chapter 37",
+      "upd": "2026-12-10",
+      "total": 37
+    },
     {
       "title": "The Broken Ring: This Marriage Will Fail Anyway",
       "link": "https://www.okomikyaki.top/2026/12/the-broken-ring-this-marriage-will-fail-anyway.html",
