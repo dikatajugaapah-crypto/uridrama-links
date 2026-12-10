@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 898,
+  "total": 899,
   "series": [
+    {
+      "title": "Kankin Ou",
+      "link": "https://www.okomikyaki.top/2026/12/kankin-ou.html",
+      "slug": "kankin-ou",
+      "date": "2026-12-10",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPNrtDDkx3XbWEHtJbk2c0LF2-MPwv9Lg46sZ5iPFfSBlGNKgorXJUOtnXjdDYiF0r0PbhGfCrL1u3-K1bU78zCvHrDNoD8n1XB0ffqt1p6Xv0CE1n5O3yWQEMlC7Y-J32_07j_7q3a6dcRQtKb0QCZw2_5gccO-6CqaKMoGVsNlsOUvIX9-GvJyBYjcTO/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adult",
+        "Ecchi",
+        "Manga",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 34,
+          "u": "?ch=34",
+          "d": "2026-07-12",
+          "images": 33
+        },
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-08-27",
+          "images": 43
+        },
+        {
+          "n": 36,
+          "u": "?ch=36",
+          "d": "2026-10-27",
+          "images": 26
+        }
+      ],
+      "latest": "Chapter 36",
+      "upd": "2026-12-10",
+      "total": 36
+    },
     {
       "title": "Holy Knight",
       "link": "https://www.okomikyaki.top/2026/12/holy-knight.html",
