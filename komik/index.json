@@ -1,8 +1,47 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 891,
+  "total": 892,
   "series": [
+    {
+      "title": "About Perfect Revenge",
+      "link": "https://www.okomikyaki.top/2026/12/about-perfect-revenge.html",
+      "slug": "about-perfect-revenge",
+      "date": "2026-12-10",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvh9emjl8ML8IP5H7e9MXkaoEZ3AGmwDpoEZHPP7OSPcCyBUlP7emzZaiG5hxON91VKy5ugErOVIoUhrCxzmiXG6-Ke4OZW7AvTOjFeuGTiktqbQj8zQ-6svNpufrxYNBcuMHUaSaYtV4cNv7qbHtuJ2ukwDqWODz_pwbsN9bqbi-iXDuNzaoK_pTYVikd/s260/cover.jpg",
+      "labels": [
+        "Fantasy",
+        "Josei",
+        "Manhwa",
+        "Romance",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-11-03",
+          "images": 49
+        },
+        {
+          "n": 36,
+          "u": "?ch=36",
+          "d": "2026-11-10",
+          "images": 47
+        },
+        {
+          "n": 37,
+          "u": "?ch=37",
+          "d": "2026-11-17",
+          "images": 52
+        }
+      ],
+      "latest": "Chapter 37",
+      "upd": "2026-12-10",
+      "total": 37
+    },
     {
       "title": "Healing With Drubly",
       "link": "https://www.okomikyaki.top/2026/12/healing-with-drubly.html",
