@@ -1,8 +1,49 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 893,
+  "total": 894,
   "series": [
+    {
+      "title": "Tensei Nihakobinin no Isekai Kouryakuhou",
+      "link": "https://www.okomikyaki.top/2026/12/tensei-nihakobinin-no-isekai-kouryakuhou.html",
+      "slug": "tensei-nihakobinin-no-isekai-kouryakuhou",
+      "date": "2026-12-10",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmMkMIlnjWVI9uQwqJRI71rnuxYzNWgUFA2l_bJnEhV0RqIIDc3FgjHHtPafNdiKJjiEb5cse1bZh3Uoj_duraz8X7W6FslcOorVOSIPAZZ4rzhbus4NzfQxo3Eql8WdEDT_K4Qo77oNAYaRCiC_MPd8FIgYLJRazxUrq1wfsXGuxm00vutNWlQk8dGIig/s260/cover.jpg",
+      "labels": [
+        "Adult",
+        "Ecchi",
+        "Gore",
+        "Harem",
+        "Isekai",
+        "Manga",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 30,
+          "u": "?ch=30",
+          "d": "2026-06-30",
+          "images": 26
+        },
+        {
+          "n": 31,
+          "u": "?ch=31",
+          "d": "2026-07-27",
+          "images": 32
+        },
+        {
+          "n": 32,
+          "u": "?ch=32",
+          "d": "2026-09-20",
+          "images": 25
+        }
+      ],
+      "latest": "Chapter 32",
+      "upd": "2026-12-10",
+      "total": 32
+    },
     {
       "title": "Marriage with a Suspiciously Demure Husband",
       "link": "https://www.okomikyaki.top/2026/12/marriage-with-a-suspiciously-demure-husband.html",
