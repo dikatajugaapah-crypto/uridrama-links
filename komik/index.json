@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 896,
+  "total": 897,
   "series": [
+    {
+      "title": "Tomb Raider King: End Line",
+      "link": "https://www.okomikyaki.top/2026/12/tomb-raider-king-end-line.html",
+      "slug": "tomb-raider-king-end-line",
+      "date": "2026-12-10",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvkU10j2kHhU7Lk3zrhBjf0WFuD_iCEsl-sy2XMiKy0xEEs6oaSjcM8YaQnVv1EUTIWo_Lv5T92wESUiJPlMu5APPENETPfJlS9zC3pe1NYkd65_QHHvIzeaub970a4U2Odcc8DrI4TwE_ZiHaKnmNoGOgav0eh0Dnkw9BBeCfMNzapnqcCXD3U48zL4AO/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Manhwa",
+        "Mystery",
+        "Romance",
+        "Shounen",
+        "Supernatural",
+        "Webtoons"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 34,
+          "u": "?ch=34",
+          "d": "2026-11-20",
+          "images": 61
+        },
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-11-30",
+          "images": 61
+        },
+        {
+          "n": 36,
+          "u": "?ch=36",
+          "d": "2026-11-30",
+          "images": 62
+        }
+      ],
+      "latest": "Chapter 36",
+      "upd": "2026-12-10",
+      "total": 36
+    },
     {
       "title": "Endless Yearning",
       "link": "https://www.okomikyaki.top/2026/12/endless-yearning.html",
