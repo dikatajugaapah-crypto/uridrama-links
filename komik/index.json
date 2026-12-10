@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 900,
+  "total": 901,
   "series": [
+    {
+      "title": "The Wind Mage",
+      "link": "https://www.okomikyaki.top/2026/12/the-wind-mage.html",
+      "slug": "the-wind-mage",
+      "date": "2026-12-10",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-E3f4LlwkxV6zBMJJ55ckouGheEC-sM-z2FK0uXg3JHekSDXN5xcnqYXztZkRD6V87f37rlbS010cz0EzHZ16yegVFkzURpYmWRFFTTLhdHmu1BQGzHi7N-d6N1NQU-cCt6s1kSQcQG_8YfPNODrYKua8FbhBLnEovPwAHBMte1krgJCmxV2DoPzpA6Jn/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Manhwa",
+        "Shounen",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-11-13",
+          "images": 73
+        },
+        {
+          "n": 36,
+          "u": "?ch=36",
+          "d": "2026-11-21",
+          "images": 90
+        },
+        {
+          "n": 37,
+          "u": "?ch=37",
+          "d": "2026-11-29",
+          "images": 77
+        }
+      ],
+      "latest": {
+        "n": 37,
+        "u": "?ch=37",
+        "d": "2026-11-29"
+      },
+      "upd": "2026-12-10",
+      "total": 37
+    },
     {
       "title": "My Brother Is A Mad Dog",
       "link": "https://www.okomikyaki.top/2026/12/my-brother-is-a-mad-dog.html",
