@@ -1,8 +1,53 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 976,
+  "total": 977,
   "series": [
+    {
+      "title": "The Youngest Child of the Family Is Preventing the World from Ending",
+      "link": "https://www.okomikyaki.top/2026/12/the-youngest-child-of-the-family-is-preventing-the-world-from-ending.html",
+      "slug": "the-youngest-child-of-the-family-is-preventing-the-world-from-ending",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEITxQCIP0QNf0GWz8Z1VRvqLutdIwElYIy6YtQmkP0KFye1bQNJbgswYsZ1fKYcrp2P8GkyJRM9gQy1pae_wUh7wcep-JCrTTai6bjHWId7j9pH1q7RqK-6MY72SFfHdc1B9GvMFeYRUlPHYvPtpaEwP_0XWosfVlD7awgWgnXkDlV4QQxN6UPJ6Mx4HT/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Manhwa",
+        "Reincarnation",
+        "Romance",
+        "Slice of Life",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-06-29",
+          "images": 65
+        },
+        {
+          "n": 16,
+          "u": "?ch=16",
+          "d": "2026-07-11",
+          "images": 63
+        },
+        {
+          "n": 17,
+          "u": "?ch=17",
+          "d": "2026-09-02",
+          "images": 49
+        }
+      ],
+      "latest": {
+        "n": 17,
+        "u": "?ch=17",
+        "d": "2026-09-02"
+      },
+      "upd": "2026-12-12",
+      "total": 17
+    },
     {
       "title": "Tenmaku no Jaadugar",
       "link": "https://www.okomikyaki.top/2026/12/tenmaku-no-jaadugar.html",
