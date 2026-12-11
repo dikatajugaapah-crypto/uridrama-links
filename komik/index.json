@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 945,
+  "total": 946,
   "series": [
+    {
+      "title": "Now It's Your Turn to Regret",
+      "link": "https://www.okomikyaki.top/2026/12/now-its-your-turn-to-regret.html",
+      "slug": "now-its-your-turn-to-regret",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg95JV8NcXserYymLbi3ZLGdG205EUUveUpXeo1UjHXKZH2oJPl3zUWZIYcJatiGMV8ojj_P_dpwzgMLfuWxvAKmYIDysTHKuXug85Xjpu1dN6Rv1YS5Gn3CHqmpCjECL7EggsFZ5_Dw5kG2NFE-YftztTCZk_uu4X1GedUW00Kukssj6xYoLG_f_LYRzqd/s260/cover.jpg",
+      "labels": [
+        "Fantasy",
+        "Manhwa",
+        "Regression",
+        "Romance",
+        "Shoujo",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 22,
+          "u": "?ch=22",
+          "d": "2026-11-21",
+          "images": 62
+        },
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-11-24",
+          "images": 72
+        },
+        {
+          "n": 24,
+          "u": "?ch=24",
+          "d": "2026-12-01",
+          "images": 62
+        }
+      ],
+      "latest": {
+        "n": 24,
+        "u": "?ch=24",
+        "d": "2026-12-01"
+      },
+      "upd": "2026-12-11",
+      "total": 24
+    },
     {
       "title": "Vote for Your Knight!",
       "link": "https://www.okomikyaki.top/2026/12/vote-for-your-knight.html",
