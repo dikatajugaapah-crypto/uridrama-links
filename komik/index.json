@@ -1,8 +1,54 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 973,
+  "total": 974,
   "series": [
+    {
+      "title": "Nakama wo Mamotte Shindara 20 Nengo no Onaji Sekai ni Umarekawatta Ken demo Ore Tensei 2 Kaime Nanda Kedo",
+      "link": "https://www.okomikyaki.top/2026/12/nakama-wo-mamotte-shindara-20-nengo-no-onaji-sekai-ni-umarekawatta-ken-demo-ore-tensei-2-kaime-nanda-kedo.html",
+      "slug": "nakama-wo-mamotte-shindara-20-nengo-no-onaji-sekai-ni-umarekawatta-ken-demo-ore-tensei-2-kaime-nanda-kedo",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjASOb5Z1zzbr0l5hjes6qj-hIcBVfEk6M9oFQUGkznVwNj7Kq8sBo5DHF3RPq1bgaJ7bFHWhnRDHB3IoCeskLw5hu0j49TUC3SZi2K5IyENSuTb_Ksp1YRJwluwjk6HfaFng0zYP9J0Ah2XwlUUOrq7Hw_JV1J6DUThA9R08Mqv50UIX75PK2xF7tfXsKW/s260/cover.jpg",
+      "labels": [
+        "Adventure",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Manga",
+        "Romance",
+        "Seinen"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "14.2",
+          "u": "?ch=14.2",
+          "d": "2026-11-19",
+          "images": 27
+        },
+        {
+          "n": "15.1",
+          "u": "?ch=15.1",
+          "d": "2026-11-28",
+          "images": 18
+        },
+        {
+          "n": "15.2",
+          "u": "?ch=15.2",
+          "d": "2026-12-11",
+          "images": 16
+        }
+      ],
+      "latest": {
+        "n": "15.2",
+        "u": "?ch=15.2",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-12",
+      "total": 18
+    },
     {
       "title": "Killing Darling Baby",
       "link": "https://www.okomikyaki.top/2026/12/killing-darling-baby.html",
