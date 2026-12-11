@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 969,
+  "total": 970,
   "series": [
+    {
+      "title": "Tsuzura-senpai wa Motokano Dakara",
+      "link": "https://www.okomikyaki.top/2026/12/tsuzura-senpai-wa-motokano-dakara.html",
+      "slug": "tsuzura-senpai-wa-motokano-dakara",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIABla6rsRwe3B9Qopc3bW4Sp_HQRPU3sDTI-tlHPvXhcl4cj3fAQKU7bCthPqNVJOVYnYx3nlIPCgtbTy1DM47PI16umh1b0WnA4WMT23CJ81mjjkic04A4RZ2J4VlVN7S6PUKG67Fjv8Nv2KbC7a33rpCltZHssNS21vCHl_7q6OTjFRSLzPLnDdcEc3/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "School Life"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 14,
+          "u": "?ch=14",
+          "d": "2026-11-20",
+          "images": 19
+        },
+        {
+          "n": "14.5",
+          "u": "?ch=14.5",
+          "d": "2026-11-28",
+          "images": 2
+        },
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-11-28",
+          "images": 17
+        }
+      ],
+      "latest": {
+        "n": 15,
+        "u": "?ch=15",
+        "d": "2026-11-28"
+      },
+      "upd": "2026-12-12",
+      "total": 20
+    },
     {
       "title": "Shadow Slave",
       "link": "https://www.okomikyaki.top/2026/12/shadow-slave.html",
