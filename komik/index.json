@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 934,
+  "total": 935,
   "series": [
+    {
+      "title": "Miss Ji-Hye, The Uncool Adult",
+      "link": "https://www.okomikyaki.top/2026/12/miss-ji-hye-the-uncool-adult.html",
+      "slug": "miss-ji-hye-the-uncool-adult",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgX2hsMSaBHriq5dC9AOMBKUOjndJRfOAxdf7S61AvJdB2eOn_Y8_Rth_6Xi6ZdnkW2rTGh4-2C1iM3BIDnnbMgvaIhXDQs0Stm5na5VOClPkOcyv82n_Q0etkjtsYDr9vLmEwTEd0W1vu-WadyZnbA0ds0sdRspQWnWaH8qoYDmdcLNa4aCBofVD-Nl0M7/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Manhwa",
+        "Romance",
+        "Slice of Life",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 25,
+          "u": "?ch=25",
+          "d": "2026-10-28",
+          "images": 46
+        },
+        {
+          "n": 26,
+          "u": "?ch=26",
+          "d": "2026-11-05",
+          "images": 40
+        },
+        {
+          "n": 27,
+          "u": "?ch=27",
+          "d": "2026-11-27",
+          "images": 42
+        }
+      ],
+      "latest": {
+        "n": 27,
+        "u": "?ch=27",
+        "d": "2026-11-27"
+      },
+      "upd": "2026-12-11",
+      "total": 27
+    },
     {
       "title": "Everyone Else Became a Romance Fantasy Heroine, But I Became a Closet Monster",
       "link": "https://www.okomikyaki.top/2026/12/everyone-else-became-a-romance-fantasy-heroine-but-i-became-a-closet-monster.html",
