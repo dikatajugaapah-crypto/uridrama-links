@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 999,
+  "total": 1000,
   "series": [
+    {
+      "title": "Inma mo Nigedasu Kuroe-san",
+      "link": "https://www.okomikyaki.top/2026/12/inma-mo-nigedasu-kuroe-san.html",
+      "slug": "inma-mo-nigedasu-kuroe-san",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqjUeNXf7XPP192GKTp2hOuLNg7ncBosFE2SRNUUIh607CXZa-AACHKmDOBqSGHT1DosmUGE4bLgjAnpkpTkqNYtaVXwqub0908ek8ulf6WE5cYFtmAqohRWupRj0uuU3knDa9KYYRumLu2_-MIvQU13Vo9b8mRH6adKFVuYQZ0WADetziCwiOtuOG-qsl/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "Seinen",
+        "Supernatural"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-11-09",
+          "images": 35
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-11-17",
+          "images": 16
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-11-30",
+          "images": 17
+        }
+      ],
+      "latest": {
+        "n": 9,
+        "u": "?ch=9",
+        "d": "2026-11-30"
+      },
+      "upd": "2026-12-12",
+      "total": 11
+    },
     {
       "title": "Tsuki no Joou no Nekashitsukekata",
       "link": "https://www.okomikyaki.top/2026/12/tsuki-no-joou-no-nekashitsukekata.html",
