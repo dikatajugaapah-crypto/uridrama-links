@@ -1,8 +1,54 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 982,
+  "total": 983,
   "series": [
+    {
+      "title": "One Day, the Male Lead Fell into Our House",
+      "link": "https://www.okomikyaki.top/2026/12/one-day-the-male-lead-fell-into-our-house.html",
+      "slug": "one-day-the-male-lead-fell-into-our-house",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnOU05DNysSedNfoopWgbYL4aDduL2dTzyjr3Hs9R8VTV7iJxe8fqUbdUnRZSM2o57SS_mgcnB_t5eC9RwkHMmOcwHOOH50qUbGGMrDzU4HkFX3eTClfjba4kCvqKwpiPfkiyiT50ny3uvJ6NdeXwM6gWjMlgtxoLq_iGwAeSmU5cmnSpT4LvVvQnROeXe/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Isekai",
+        "Josei",
+        "Manhwa",
+        "Romance",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-07-11",
+          "images": 77
+        },
+        {
+          "n": 14,
+          "u": "?ch=14",
+          "d": "2026-07-11",
+          "images": 77
+        },
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-07-11",
+          "images": 85
+        }
+      ],
+      "latest": {
+        "n": 15,
+        "u": "?ch=15",
+        "d": "2026-07-11"
+      },
+      "upd": "2026-12-12",
+      "total": 15
+    },
     {
       "title": "Kagetora-kun wa Modorenai",
       "link": "https://www.okomikyaki.top/2026/12/kagetora-kun-wa-modorenai.html",
