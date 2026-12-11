@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 925,
+  "total": 926,
   "series": [
+    {
+      "title": "I Bought the Villains With Money",
+      "link": "https://www.okomikyaki.top/2026/12/i-bought-the-villains-with-money.html",
+      "slug": "i-bought-the-villains-with-money",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgICXTiaxp66i-h-q83GIM4qEgJC8EXeuLSw4C0uc1dSDyNrDy10yoAklibgJ2ugNRC5ls-AlkbTkmkC5D_kJ4mJRVirUBIjkN5EzkHRH5YKdV4bIbiNW55tBjnS7fXffPRpvXuKkm4KO_oHzlopZpGlXnNSRc6TwUoAWWyL6eovnRMSMXjrfiTF293nyQR/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Manhwa",
+        "Romance",
+        "Webtoons"
+      ],
+      "rate": "8.0",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 26,
+          "u": "?ch=26",
+          "d": "2026-11-18",
+          "images": 56
+        },
+        {
+          "n": 27,
+          "u": "?ch=27",
+          "d": "2026-11-28",
+          "images": 54
+        },
+        {
+          "n": 28,
+          "u": "?ch=28",
+          "d": "2026-12-03",
+          "images": 57
+        }
+      ],
+      "latest": {
+        "n": 28,
+        "u": "?ch=28",
+        "d": "2026-12-03"
+      },
+      "upd": "2026-12-11",
+      "total": 28
+    },
     {
       "title": "30 Years Have Passed Since The Prologue",
       "link": "https://www.okomikyaki.top/2026/12/30-years-have-passed-since-the-prologue.html",
