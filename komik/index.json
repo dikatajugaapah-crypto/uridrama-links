@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 940,
+  "total": 941,
   "series": [
+    {
+      "title": "The Chaebol Family's Genius Monster",
+      "link": "https://www.okomikyaki.top/2026/12/the-chaebol-familys-genius-monster.html",
+      "slug": "the-chaebol-familys-genius-monster",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieHnfPJIZQSi58yFoWu4EuBhP5Tf5yT9jmh3_K2VsTRCcibPXZC3bJl0DQmhtOmmDi2fEzPTDACTNK4_x5v0sRaw0Bv-C75NfGi02j7l3AQm0HnkJYMAS6I5mpcpBf_pu5dBmMHTsYRmFP7l-ErNLFYZF4qtza2zUhB6_OoEvM-cjwMowFOfrsvmxjvoQD/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Manhwa",
+        "Shounen",
+        "Supernatural",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 24,
+          "u": "?ch=24",
+          "d": "2026-09-17",
+          "images": 107
+        },
+        {
+          "n": 25,
+          "u": "?ch=25",
+          "d": "2026-09-17",
+          "images": 116
+        },
+        {
+          "n": 26,
+          "u": "?ch=26",
+          "d": "2026-09-23",
+          "images": 116
+        }
+      ],
+      "latest": {
+        "n": 26,
+        "u": "?ch=26",
+        "d": "2026-09-23"
+      },
+      "upd": "2026-12-11",
+      "total": 26
+    },
     {
       "title": "Serim's Golden Rule",
       "link": "https://www.okomikyaki.top/2026/12/serims-golden-rule.html",
