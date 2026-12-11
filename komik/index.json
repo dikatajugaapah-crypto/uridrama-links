@@ -1,8 +1,53 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 968,
+  "total": 969,
   "series": [
+    {
+      "title": "Shadow Slave",
+      "link": "https://www.okomikyaki.top/2026/12/shadow-slave.html",
+      "slug": "shadow-slave",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiP6FR0k3Jxyf08ebtdXh9i4G2oB2A2_oOTpKHEl53uHnSU447iWvXOvaHHYyWwpAMeFztf2epSy8C2b6hCbZft2kx94eb1dfvHolAhFI0Wl5dVfi7oDsWo3bYN4m3NFClMd5nOVThoOi1qIQ2KP96cZCWz6zhDLsjPH1Q6doLnD_ozhjVQEtV_bPjs9jRI/s260/cover-v2.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Demon",
+        "Fantasy",
+        "Magic",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 16,
+          "u": "?ch=16",
+          "d": "2026-11-05",
+          "images": 69
+        },
+        {
+          "n": 17,
+          "u": "?ch=17",
+          "d": "2026-11-12",
+          "images": 56
+        },
+        {
+          "n": 18,
+          "u": "?ch=18",
+          "d": "2026-11-19",
+          "images": 65
+        }
+      ],
+      "latest": {
+        "n": 18,
+        "u": "?ch=18",
+        "d": "2026-11-19"
+      },
+      "upd": "2026-12-12",
+      "total": 18
+    },
     {
       "title": "Older Women's Club",
       "link": "https://www.okomikyaki.top/2026/12/older-womens-club.html",
