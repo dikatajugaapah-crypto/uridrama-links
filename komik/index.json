@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 979,
+  "total": 980,
   "series": [
+    {
+      "title": "Goblin Inc",
+      "link": "https://www.okomikyaki.top/2026/12/goblin-inc.html",
+      "slug": "goblin-inc",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaOGb213F3B0GnxEr1fdjVOpHJB_TmuQirNAA4RV-SAEZPd1X7R6TR45FIhL8P0p3jxd3qG3eOhF6NrQppb3mNv9nqxGRJc2RlX-gsik6CDdXywm-ExXHIOA4lNu_qnCCb6_ENiw63tw6sVSBnk-7h4NLMxybX79eYbV9W80IJd8800FyBHr-yhcVsFrUM/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Demon",
+        "Fantasy",
+        "Magic",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-09-14",
+          "images": 78
+        },
+        {
+          "n": 14,
+          "u": "?ch=14",
+          "d": "2026-09-21",
+          "images": 83
+        },
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-09-28",
+          "images": 82
+        }
+      ],
+      "latest": {
+        "n": 15,
+        "u": "?ch=15",
+        "d": "2026-09-28"
+      },
+      "upd": "2026-12-12",
+      "total": 15
+    },
     {
       "title": "Reversal of No Mercy",
       "link": "https://www.okomikyaki.top/2026/12/reversal-of-no-mercy.html",
