@@ -1,8 +1,98 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 930,
+  "total": 932,
   "series": [
+    {
+      "title": "Furoufushi Shoujo no Naedoko Ryokouki",
+      "link": "https://www.okomikyaki.top/2026/12/furoufushi-shoujo-no-naedoko-ryokouki.html",
+      "slug": "furoufushi-shoujo-no-naedoko-ryokouki",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZ3_TvJYb4dinF1FKQjwmtkDTRPCv_nxcEyW6wp9yv_SfvOm9UoPFaepKH_C6BtbuUx8EssrsUAQj3XB0XWvzIsb50HJzurR0u0_4Wa-npldCPiBJGDGfPXl79DGQDbk8QjYJuG5lfCd3_V7jEKEHfP68mJjZuqN3vzt6oZFej91veEVUh0tB63MFl929l/s260/cover.png",
+      "labels": [
+        "Adult",
+        "Adventure",
+        "Ecchi",
+        "Fantasy",
+        "Manga",
+        "Romance",
+        "Seinen",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 24.1,
+          "u": "?ch=24.1",
+          "d": "2026-10-27",
+          "images": 18
+        },
+        {
+          "n": 24.2,
+          "u": "?ch=24.2",
+          "d": "2026-10-31",
+          "images": 18
+        },
+        {
+          "n": 25.1,
+          "u": "?ch=25.1",
+          "d": "2026-11-21",
+          "images": 18
+        }
+      ],
+      "latest": {
+        "n": 25.1,
+        "u": "?ch=25.1",
+        "d": "2026-11-21"
+      },
+      "upd": "2026-12-11",
+      "total": 28
+    },
+    {
+      "title": "How to Survive as the Villain's Younger Sibling",
+      "link": "https://www.okomikyaki.top/2026/12/how-to-survive-as-villains-younger.html",
+      "slug": "how-to-survive-as-the-villains-younger-sibling",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgz0v_FxfZt8K09I8BEB9KWGJT00B0Lh7M35q4cpzAAAlSpR-x0-sPTD6wQOOog7bVM-SSgFLiHpgdVsuN9Lwd_LR4T6zTn5rYgLZk62wtyf9fdwR5-YKK7EIQutLaJ3CNklkkXH9pydUcW9lqCzVWFvVJfw7NuiT4d-1H_cnxv0ZekgL-Ukxf6FIeuc9oV/s260/cover.png",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Manhwa",
+        "Romance",
+        "Shoujo",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 26,
+          "u": "?ch=26",
+          "d": "2026-11-13",
+          "images": 60
+        },
+        {
+          "n": 27,
+          "u": "?ch=27",
+          "d": "2026-11-13",
+          "images": 55
+        },
+        {
+          "n": 28,
+          "u": "?ch=28",
+          "d": "2026-11-13",
+          "images": 60
+        }
+      ],
+      "latest": {
+        "n": 28,
+        "u": "?ch=28",
+        "d": "2026-11-13"
+      },
+      "upd": "2026-12-11",
+      "total": 28
+    },
     {
       "title": "The Regressor and the Blind Saintess",
       "link": "https://www.okomikyaki.top/2026/12/the-regressor-and-the-blind-saintess.html",
