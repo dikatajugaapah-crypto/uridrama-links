@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 957,
+  "total": 958,
   "series": [
+    {
+      "title": "Blind Devotion",
+      "link": "https://www.okomikyaki.top/2026/12/blind-devotion.html",
+      "slug": "blind-devotion",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0MZy8_s365DONV0UV41TPF9k5T2wKEjeZnZtU78kWdcSdNW7te_oKLWTL_PPZAf4NC16qutQdjYIs8CWeuo2LFFvEWJREeq3b406ZJkBoxz6ECgmUlEI6SA9DwU6OQaEi7WZcbMKKzVL8PtDLGrJAkpk3lWhvUfpwjV5iwR52BTFH6-emIdnC5gyxEzhZ/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Horror",
+        "Josei",
+        "Manhwa",
+        "Supernatural",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 19,
+          "u": "?ch=19",
+          "d": "2026-09-22",
+          "images": 83
+        },
+        {
+          "n": 20,
+          "u": "?ch=20",
+          "d": "2026-09-22",
+          "images": 87
+        },
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-09-25",
+          "images": 71
+        }
+      ],
+      "latest": {
+        "n": 21,
+        "u": "?ch=21",
+        "d": "2026-09-25"
+      },
+      "upd": "2026-12-11",
+      "total": 20
+    },
     {
       "title": "Yami Kakusei Shite Shujinkou ni Bokosareru Kamaseinu ni Hyoui Shita ga Gensaku to Chigaisugite Tomadotteru",
       "link": "https://www.okomikyaki.top/2026/12/yami-kakusei-shite-shujinkou-ni-bokosareru-kamaseinu-ni-hyoui-shita-ga-gensaku-to-chigaisugite-tomadotteru.html",
