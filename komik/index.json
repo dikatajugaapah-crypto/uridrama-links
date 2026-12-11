@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 948,
+  "total": 949,
   "series": [
+    {
+      "title": "Isekai Saikyou: Nihon de JK to Konkatsu Suru",
+      "link": "https://www.okomikyaki.top/2026/12/isekai-saikyou-nihon-de-jk-to-konkatsu-suru.html",
+      "slug": "isekai-saikyou-nihon-de-jk-to-konkatsu-suru",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiimGW04MWiS-JH_m_edTVMoUTaFRF4zutWA9sAJYTpct-LwOdeqd6tkL7w_lDi4KdCmGCGPVDxcSm5XnO0gGa2AwAzjVizkQf4AyK1kjmOARNdNiVfANgIRJCKITknIhBbTPjmP9pXIHiKuJGlxlCag-xnCY47GwuJDAHdej3y8YtlDi4GEb8d65MP-nuo/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "Slice of Life"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-11-14",
+          "images": 23
+        },
+        {
+          "n": 22,
+          "u": "?ch=22",
+          "d": "2026-11-14",
+          "images": 24
+        },
+        {
+          "n": 22.5,
+          "u": "?ch=22.5",
+          "d": "2026-11-14",
+          "images": 27
+        }
+      ],
+      "latest": {
+        "n": 22.5,
+        "u": "?ch=22.5",
+        "d": "2026-11-14"
+      },
+      "upd": "2026-12-11",
+      "total": 23
+    },
     {
       "title": "Ichiokunen Shugyou no Mujikaku Kensei",
       "link": "https://www.okomikyaki.top/2026/12/ichiokunen-shugyou-no-mujikaku-kensei.html",
