@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 971,
+  "total": 972,
   "series": [
+    {
+      "title": "Dokushin Kizoku Danjohi 199: Sekai no Akuyaku Reisoku",
+      "link": "https://www.okomikyaki.top/2026/12/dokushin-kizoku-danjohi-199-sekai-no-akuyaku-reisoku.html",
+      "slug": "dokushin-kizoku-danjohi-199-sekai-no-akuyaku-reisoku",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJv2armi5Ikj2EVq7CZq_b364Q290OqzSKjqrmt2VFZbA3UVfusAegFPMlq4MeWbS6kYuyUGOd7irrdKk7uVY9k3KeHSuH0sJjCQQ4gJ9gylp352XluuorpBOxPEGVxRV-aaIGRK4QfD9HT8G77cJfCvINXRlEIgWxVng-FKtvTrKiW2jDsnsz6CqzrkwS/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Ecchi",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "8.2",
+          "u": "?ch=8.2",
+          "d": "2026-11-28",
+          "images": 18
+        },
+        {
+          "n": "9.1",
+          "u": "?ch=9.1",
+          "d": "2026-11-28",
+          "images": 16
+        },
+        {
+          "n": "9.2",
+          "u": "?ch=9.2",
+          "d": "2026-12-06",
+          "images": 14
+        }
+      ],
+      "latest": {
+        "n": "9.2",
+        "u": "?ch=9.2",
+        "d": "2026-12-06"
+      },
+      "upd": "2026-12-12",
+      "total": 17
+    },
     {
       "title": "Copy Skills With Affinity",
       "link": "https://www.okomikyaki.top/2026/12/copy-skills-with-affinity.html",
