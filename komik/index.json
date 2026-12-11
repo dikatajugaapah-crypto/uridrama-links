@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 961,
+  "total": 962,
   "series": [
+    {
+      "title": "Mamahaha no Kokoroe",
+      "link": "https://www.okomikyaki.top/2026/12/mamahaha-no-kokoroe.html",
+      "slug": "mamahaha-no-kokoroe",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPpwLA1cHektP2rsBXHTspL2ua-woqOn55EurWoGZcpSPOPiRjr4lYjV9MuF48CfEUtOfd4EPRTZi0iin_g43jFwC-KdU9acJiLXLlPbxNFYkhBnuPaKG_E73J5S4fpV-bfj0x4J1OcWpdMGZT0GCoVdIInR7mG5rbXRGyKuBGSHD9d0rKtMI2sHLEiSbG/s260/cover.jpg",
+      "labels": [
+        "Fantasy",
+        "Josei",
+        "Manga",
+        "Romance"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 17,
+          "u": "?ch=17",
+          "d": "2026-08-21",
+          "images": 24
+        },
+        {
+          "n": 18,
+          "u": "?ch=18",
+          "d": "2026-08-22",
+          "images": 28
+        },
+        {
+          "n": 19,
+          "u": "?ch=19",
+          "d": "2026-08-23",
+          "images": 32
+        }
+      ],
+      "latest": {
+        "n": 19,
+        "u": "?ch=19",
+        "d": "2026-08-23"
+      },
+      "upd": "2026-12-12",
+      "total": 19
+    },
     {
       "title": "I Became the Adopted Daughter of the Sea Guardian",
       "link": "https://www.okomikyaki.top/2026/12/i-became-the-adopted-daughter-of-the-sea-guardian.html",
