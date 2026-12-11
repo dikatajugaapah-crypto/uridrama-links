@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 921,
+  "total": 922,
   "series": [
+    {
+      "title": "The Maid Kills Her Master Again Today",
+      "link": "https://www.okomikyaki.top/2026/12/the-maid-kills-her-master-again-today.html",
+      "slug": "the-maid-kills-her-master-again-today",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIDtbINw9UGU8GXDc0hRs-nrX_i-2AaAFN21oEmZj1F-BeFGJSSrP4b1gPCUZ-5ZYvQ2LcT9qbBnCis0wsAIxi-_B3fSx0l6-7fAbJEKnb-ds1YbKcbcZTC7jMjIFe4n0C00O-BTiEuDNZu5Bv46XjIZcxE_Gug5FZfadS7reyqs6aNlbkBi92PiisXbVL/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Manhwa",
+        "Romance",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 28,
+          "u": "?ch=28",
+          "d": "2026-06-17",
+          "images": 47
+        },
+        {
+          "n": 29,
+          "u": "?ch=29",
+          "d": "2026-06-17",
+          "images": 43
+        },
+        {
+          "n": 30,
+          "u": "?ch=30",
+          "d": "2026-06-22",
+          "images": 48
+        }
+      ],
+      "latest": {
+        "n": 30,
+        "u": "?ch=30",
+        "d": "2026-06-22"
+      },
+      "upd": "2026-12-11",
+      "total": 30
+    },
     {
       "title": "The Heavenly Demon's Otherworld Livestream",
       "link": "https://www.okomikyaki.top/2026/12/the-heavenly-demons-otherworld-livestream.html",
