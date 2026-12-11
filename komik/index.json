@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 958,
+  "total": 959,
   "series": [
+    {
+      "title": "Mitame to Urahara",
+      "link": "https://www.okomikyaki.top/2026/12/mitame-to-urahara.html",
+      "slug": "mitame-to-urahara",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAP_GTgeWOB5si-sJL__MC-ru6GxOS7kJgrVliPxeONeJEzGubmfh7bNI6wXxYkQQw-5urKZP9EobT_hGizLcWOOOvT3B3Ze8dLjcdXYn986c3hL18XHtyx_O9O14kHwJhFUQuVdzh7zbSvZSZNkczTgc-5iPytKhjSpWoKPckqAnp8BlCcWq9uy0aPCW_/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "School Life",
+        "Slice of Life"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 18,
+          "u": "?ch=18",
+          "d": "2026-11-21",
+          "images": 15
+        },
+        {
+          "n": 19,
+          "u": "?ch=19",
+          "d": "2026-12-04",
+          "images": 13
+        },
+        {
+          "n": 20,
+          "u": "?ch=20",
+          "d": "2026-12-04",
+          "images": 22
+        }
+      ],
+      "latest": {
+        "n": 20,
+        "u": "?ch=20",
+        "d": "2026-12-04"
+      },
+      "upd": "2026-12-11",
+      "total": 20
+    },
     {
       "title": "Blind Devotion",
       "link": "https://www.okomikyaki.top/2026/12/blind-devotion.html",
