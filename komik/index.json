@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 997,
+  "total": 998,
   "series": [
+    {
+      "title": "Sore wa Furitsumoru Yuki no You na",
+      "link": "https://www.okomikyaki.top/2026/12/sore-wa-furitsumoru-yuki-no-you-na.html",
+      "slug": "sore-wa-furitsumoru-yuki-no-you-na",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMglqcWm1-0irdxl-aCVvFhp_9cbdWEpPlN0rgkm_TXQ_Pz0ssBQvHA1AG-_dGOoB65HGFfP9Uh4y4lxUwwWcJM5XQOrrX6V2L9cZIhP9VALEdwsrgk_Y36ffVhKLm31g7il4O3x9kh3fjjHg7KZILTUlnH_l_2sbQptjmiqGdFP2RkPiyMTS9OTTKdD5k/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Slice of Life"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "6.1",
+          "u": "?ch=6.1",
+          "d": "2026-11-18",
+          "images": 13
+        },
+        {
+          "n": "6.2",
+          "u": "?ch=6.2",
+          "d": "2026-11-26",
+          "images": 13
+        },
+        {
+          "n": "6.3",
+          "u": "?ch=6.3",
+          "d": "2026-12-03",
+          "images": 12
+        }
+      ],
+      "latest": {
+        "n": "6.3",
+        "u": "?ch=6.3",
+        "d": "2026-12-03"
+      },
+      "upd": "2026-12-12",
+      "total": 12
+    },
     {
       "title": "My Favorite Idol Is Protected by the Strongest Fiance",
       "link": "https://www.okomikyaki.top/2026/12/my-favorite-idol-is-protected-by-the-strongest-fiance.html",
