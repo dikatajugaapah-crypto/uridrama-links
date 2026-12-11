@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 981,
+  "total": 982,
   "series": [
+    {
+      "title": "Kagetora-kun wa Modorenai",
+      "link": "https://www.okomikyaki.top/2026/12/kagetora-kun-wa-modorenai.html",
+      "slug": "kagetora-kun-wa-modorenai",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKC-kSOCu89_K_5dozONui2LcOENHTzFY-EgcPSiGEe1xbq8kE2zgy01VnOKD0yVLhLb8i2f_0THMHdvQ-rvPMlccaZj-oWjrDsG2fH5z5vF9XOH371GCVUQI6WknH0yS5uSaAv36NEM4LtdLs6-HLLNL73tvG5yBjy7zpoCCAuXf5SmJqNS0P4hMapWlN/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Gender Bender",
+        "Manga",
+        "School Life",
+        "Sci-fi"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-11-04",
+          "images": 14
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-11-04",
+          "images": 15
+        },
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-11-04",
+          "images": 12
+        }
+      ],
+      "latest": {
+        "n": 13,
+        "u": "?ch=13",
+        "d": "2026-11-04"
+      },
+      "upd": "2026-12-12",
+      "total": 15
+    },
     {
       "title": "K-On! Shuffle",
       "link": "https://www.okomikyaki.top/2026/12/k-on-shuffle.html",
