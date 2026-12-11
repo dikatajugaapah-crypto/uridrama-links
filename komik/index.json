@@ -456,12 +456,6 @@
       "type": "Manhwa",
       "last3": [
         {
-          "n": 25,
-          "u": "?ch=25",
-          "d": "2026-10-28",
-          "images": 46
-        },
-        {
           "n": 26,
           "u": "?ch=26",
           "d": "2026-11-05",
@@ -472,15 +466,21 @@
           "u": "?ch=27",
           "d": "2026-11-27",
           "images": 42
+        },
+        {
+          "n": 28,
+          "u": "?ch=28",
+          "d": "2026-12-11",
+          "images": 45
         }
       ],
       "latest": {
-        "n": 27,
-        "u": "?ch=27",
-        "d": "2026-11-27"
+        "n": 28,
+        "u": "?ch=28",
+        "d": "2026-12-11"
       },
       "upd": "2026-12-11",
-      "total": 27
+      "total": 28
     },
     {
       "title": "Everyone Else Became a Romance Fantasy Heroine, But I Became a Closet Monster",
