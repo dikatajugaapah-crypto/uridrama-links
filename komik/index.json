@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 974,
+  "total": 975,
   "series": [
+    {
+      "title": "Sasayaki Sasaru Sasaki-san",
+      "link": "https://www.okomikyaki.top/2026/12/sasayaki-sasaru-sasaki-san.html",
+      "slug": "sasayaki-sasaru-sasaki-san",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifdBMnNrDE5MtpDdKuPkwFLP89AC3pjbOtSXWoD2eRq_o8aCa3paDCArPIKrQVDQubbJoRNyJm9tsSx0EIRC3b0FVh-0S8UbZegCwZjmJxFvwUJeiJc_93x0UKLw--Qr6ENLF-Z1DjOHusNY4bYuaMeCjZ7KqwyWuW6XuByMYqNfUFHEZ-sdsWOxKwWEGQ/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "School Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-10-25",
+          "images": 27
+        },
+        {
+          "n": 16,
+          "u": "?ch=16",
+          "d": "2026-10-25",
+          "images": 27
+        },
+        {
+          "n": 17,
+          "u": "?ch=17",
+          "d": "2026-10-25",
+          "images": 27
+        }
+      ],
+      "latest": {
+        "n": 17,
+        "u": "?ch=17",
+        "d": "2026-10-25"
+      },
+      "upd": "2026-12-12",
+      "total": 17
+    },
     {
       "title": "Nakama wo Mamotte Shindara 20 Nengo no Onaji Sekai ni Umarekawatta Ken demo Ore Tensei 2 Kaime Nanda Kedo",
       "link": "https://www.okomikyaki.top/2026/12/nakama-wo-mamotte-shindara-20-nengo-no-onaji-sekai-ni-umarekawatta-ken-demo-ore-tensei-2-kaime-nanda-kedo.html",
