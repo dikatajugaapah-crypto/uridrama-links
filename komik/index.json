@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 980,
+  "total": 981,
   "series": [
+    {
+      "title": "K-On! Shuffle",
+      "link": "https://www.okomikyaki.top/2026/12/k-on-shuffle.html",
+      "slug": "k-on-shuffle",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-UrBchRwGC2F_n5BESNtcD3Pt-_qYK5usu8TNq5-nt2ZtyKpJqD2FZEm4-txMQTbrhntnJJWIZxl0Nx-B0X4cL06JU-dzUOEFqXEjNrMikLpnB945hiiRHj9IcCAddBdY8MupJlmlaudr7YkJNQ-dmCL22YFrIrzzCoUrqCNV5fmAWwjto2IQdSzYK1ak/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Music",
+        "School Life",
+        "Slice of Life"
+      ],
+      "rate": "10+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "13.5",
+          "u": "?ch=13.5",
+          "d": "2026-08-30",
+          "images": 6
+        },
+        {
+          "n": 14,
+          "u": "?ch=14",
+          "d": "2026-08-30",
+          "images": 5
+        },
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-08-30",
+          "images": 8
+        }
+      ],
+      "latest": {
+        "n": 15,
+        "u": "?ch=15",
+        "d": "2026-08-30"
+      },
+      "upd": "2026-12-12",
+      "total": 15
+    },
     {
       "title": "Goblin Inc",
       "link": "https://www.okomikyaki.top/2026/12/goblin-inc.html",
