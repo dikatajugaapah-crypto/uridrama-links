@@ -1,8 +1,54 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 947,
+  "total": 948,
   "series": [
+    {
+      "title": "Ichiokunen Shugyou no Mujikaku Kensei",
+      "link": "https://www.okomikyaki.top/2026/12/ichiokunen-shugyou-no-mujikaku-kensei.html",
+      "slug": "ichiokunen-shugyou-no-mujikaku-kensei",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHmifRsnmvzV2vCVjwjoIZ1ufdzfJJWz_QGFRzhvG7ho6TohnntNgdMuS70NZTQzikgPI0TK3U5bPA1BvMpEuN8hPZu75pWDnFiY1fHv4oRhVzC6hhqCaQiqx22vp2qHV5q8j_oIhkzBM8lGjP-3sIih2ui2LU6J5V5Pi0PjO_Coz-V4OQgNoEg6wysC1l/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Manga",
+        "Romance",
+        "Shounen"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-11-28",
+          "images": 20
+        },
+        {
+          "n": 22,
+          "u": "?ch=22",
+          "d": "2026-12-05",
+          "images": 22
+        },
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-12-05",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 23,
+        "u": "?ch=23",
+        "d": "2026-12-05"
+      },
+      "upd": "2026-12-11",
+      "total": 23
+    },
     {
       "title": "Eldmia Ega: The Reincarnated Avenger",
       "link": "https://www.okomikyaki.top/2026/12/eldmia-ega-the-reincarnated-avenger.html",
