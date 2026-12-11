@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 942,
+  "total": 943,
   "series": [
+    {
+      "title": "The Beauty of Class 8",
+      "link": "https://www.okomikyaki.top/2026/12/the-beauty-of-class-8.html",
+      "slug": "the-beauty-of-class-8",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjdg-7shSzc2j5GdEWIRZ4RxPz_LrTLg9s4a2FMPKBM6JPhasbRDT4HsarVuzkLEMwCwacs1fxgWqzAymn96KMk11paxTYLFln-0fvtqaBJyPIVcCUF4aI8bpsqMTqr1m7F3yq5WPevg2vmD6ak84b0xlplur9xYf5As50692gt_3Qd-CxWYJhuEQ3f_i8/s260/cover.jpg",
+      "labels": [
+        "Manhwa",
+        "Romance",
+        "School life",
+        "Shoujo",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-08-10",
+          "images": 46
+        },
+        {
+          "n": 24,
+          "u": "?ch=24",
+          "d": "2026-09-20",
+          "images": 46
+        },
+        {
+          "n": 25,
+          "u": "?ch=25",
+          "d": "2026-09-20",
+          "images": 43
+        }
+      ],
+      "latest": {
+        "n": 25,
+        "u": "?ch=25",
+        "d": "2026-09-20"
+      },
+      "upd": "2026-12-11",
+      "total": 25
+    },
     {
       "title": "Chronicles of the Demon-Slaying Cultivator",
       "link": "https://www.okomikyaki.top/2026/12/chronicles-of-the-demon-slaying-cultivator.html",
