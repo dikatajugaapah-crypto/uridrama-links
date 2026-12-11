@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 967,
+  "total": 968,
   "series": [
+    {
+      "title": "Older Women's Club",
+      "link": "https://www.okomikyaki.top/2026/12/older-womens-club.html",
+      "slug": "older-womens-club",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjd-nHfl8L2zK4JWX7EsC2Kzv8HFIvVK4JICTlg4nUzrT9tmVptpXC0mc9jwcUJrfvFjdjtnUhxSRponfVvMTwqvGpYBoGqlkuMDhJFb4Q2SlXeLVIfV9QjrPg28ps26cjPOV6V9ks9QEoejKYSCZnT7CNVhAGWIbZgzNFMocGOBP1Hskj76hRxMPdCM4Q9/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Josei",
+        "Manhwa",
+        "Romance",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 16,
+          "u": "?ch=16",
+          "d": "2026-09-20",
+          "images": 47
+        },
+        {
+          "n": 17,
+          "u": "?ch=17",
+          "d": "2026-09-20",
+          "images": 42
+        },
+        {
+          "n": 18,
+          "u": "?ch=18",
+          "d": "2026-09-26",
+          "images": 42
+        }
+      ],
+      "latest": {
+        "n": 18,
+        "u": "?ch=18",
+        "d": "2026-09-26"
+      },
+      "upd": "2026-12-12",
+      "total": 18
+    },
     {
       "title": "I Became the Youngest Martial God",
       "link": "https://www.okomikyaki.top/2026/12/i-became-youngest-martial-god.html",
