@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 935,
+  "total": 936,
   "series": [
+    {
+      "title": "Green Skin",
+      "link": "https://www.okomikyaki.top/2026/12/green-skin.html",
+      "slug": "green-skin",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnbIS_MMWLnKPeBArKb2NDtKMo_bPq_d4WoDPCAMBeW7xBati7S7-Z56M9RiXH8IPDIcOjhZ0pxlcFbjahPZevYvWuaXqCT9wBMIBBql_ieHQkHSqYkwubL_W48rsRV3BFEUDdZUOjGKvS-SaeX63w1K6R_am1KOnhp6j3peBI82D7vQV6YtTzcDwylEAk/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Demons",
+        "Ecchi",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 25,
+          "u": "?ch=25",
+          "d": "2026-11-06",
+          "images": 79
+        },
+        {
+          "n": 26,
+          "u": "?ch=26",
+          "d": "2026-11-06",
+          "images": 84
+        },
+        {
+          "n": 27,
+          "u": "?ch=27",
+          "d": "2026-11-11",
+          "images": 86
+        }
+      ],
+      "latest": {
+        "n": 27,
+        "u": "?ch=27",
+        "d": "2026-11-11"
+      },
+      "upd": "2026-12-11",
+      "total": 27
+    },
     {
       "title": "Miss Ji-Hye, The Uncool Adult",
       "link": "https://www.okomikyaki.top/2026/12/miss-ji-hye-the-uncool-adult.html",
