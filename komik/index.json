@@ -1,8 +1,53 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 970,
+  "total": 971,
   "series": [
+    {
+      "title": "Copy Skills With Affinity",
+      "link": "https://www.okomikyaki.top/2026/12/copy-skills-with-affinity.html",
+      "slug": "copy-skills-with-affinity",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhACD6z1LJ30M-jtBIMkPuEjyNIlFL2e89OemEfHCOVPdiAiFcpjDBuOWDIv39-u2foBqQpoS6ICP51-QdX_LPmG4dXWj0SZnPdDF2EA1yUCJo0Rs7UTesfSIISgeLuo78UkJ-oPl49NgZBp44c2xYGYk1Ofe8he6GyLk6fsJnIfyXlhad70vn57gAlS3p3/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Manhwa",
+        "Romance",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-11-21",
+          "images": 93
+        },
+        {
+          "n": 16,
+          "u": "?ch=16",
+          "d": "2026-11-28",
+          "images": 95
+        },
+        {
+          "n": 17,
+          "u": "?ch=17",
+          "d": "2026-12-05",
+          "images": 78
+        }
+      ],
+      "latest": {
+        "n": 17,
+        "u": "?ch=17",
+        "d": "2026-12-05"
+      },
+      "upd": "2026-12-12",
+      "total": 17
+    },
     {
       "title": "Tsuzura-senpai wa Motokano Dakara",
       "link": "https://www.okomikyaki.top/2026/12/tsuzura-senpai-wa-motokano-dakara.html",
