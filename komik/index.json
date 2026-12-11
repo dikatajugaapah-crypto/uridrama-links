@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 991,
+  "total": 992,
   "series": [
+    {
+      "title": "Sofubo wo Tazunete Iede Kyodai ni Nin Tabi Haha to no Wakare Nigiyakana Tabiji",
+      "link": "https://www.okomikyaki.top/2026/12/sofubo-wo-tazunete-iede-kyodai-ni-nin-tabi-haha-to-no-wakare-nigiyakana-tabiji.html",
+      "slug": "sofubo-wo-tazunete-iede-kyodai-ni-nin-tabi-haha-to-no-wakare-nigiyakana-tabiji",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheUXu1jJNwGVNmGx_8ckeDMoTijSRG9zQq-4DgCHDxYZT8I2yEV9kse4VbVsLN7lXxUAYm9sFs9N2CGOJFSwq-8boBt6BbKmn-1UkyQC_SOsjj4FSC02MlkGtA6nPSkOOqZMMgaS0vJF7cfC6_rRITbFQIrIhk-EQo8RCAFEqvz5NDuTakTiPz8VLGPQLv/s260/cover.jpg",
+      "labels": [
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Manga",
+        "Slice of Life"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "7.1",
+          "u": "?ch=7.1",
+          "d": "2026-10-30",
+          "images": 17
+        },
+        {
+          "n": "7.2",
+          "u": "?ch=7.2",
+          "d": "2026-10-31",
+          "images": 18
+        },
+        {
+          "n": "8.1",
+          "u": "?ch=8.1",
+          "d": "2026-11-01",
+          "images": 15
+        }
+      ],
+      "latest": {
+        "n": "8.1",
+        "u": "?ch=8.1",
+        "d": "2026-11-01"
+      },
+      "upd": "2026-12-12",
+      "total": 13
+    },
     {
       "title": "Morino-san Darugaramu",
       "link": "https://www.okomikyaki.top/2026/12/morino-san-darugaramu.html",
