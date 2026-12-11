@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 983,
+  "total": 984,
   "series": [
+    {
+      "title": "Ore wa Bishoujo Vtuber",
+      "link": "https://www.okomikyaki.top/2026/12/ore-wa-bishoujo-vtuber.html",
+      "slug": "ore-wa-bishoujo-vtuber",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNYqJP1oS_vSyUGJdjbMBWLxtB1c34xkbVfgYCwa_Ef5iGOaWGgQxeVyLPv7l0xEuuXds-88CCbHSpQCTUgnllVCD3bmukIixy6OvnkjN5dRJbjLaCUiJJx1Rl_je87bm8h294URqvkBS9KX0lPmcmte_qZsto3-YXJUpFOD-azNpdjIuniGo1D5MjQW-b/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Shounen"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-08-23",
+          "images": 17
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-08-23",
+          "images": 19
+        },
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-08-23",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": 13,
+        "u": "?ch=13",
+        "d": "2026-08-23"
+      },
+      "upd": "2026-12-12",
+      "total": 15
+    },
     {
       "title": "One Day, the Male Lead Fell into Our House",
       "link": "https://www.okomikyaki.top/2026/12/one-day-the-male-lead-fell-into-our-house.html",
