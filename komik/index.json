@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 956,
+  "total": 957,
   "series": [
+    {
+      "title": "Yami Kakusei Shite Shujinkou ni Bokosareru Kamaseinu ni Hyoui Shita ga Gensaku to Chigaisugite Tomadotteru",
+      "link": "https://www.okomikyaki.top/2026/12/yami-kakusei-shite-shujinkou-ni-bokosareru-kamaseinu-ni-hyoui-shita-ga-gensaku-to-chigaisugite-tomadotteru.html",
+      "slug": "yami-kakusei-shite-shujinkou-ni-bokosareru-kamaseinu-ni-hyoui-shita-ga-gensaku-to-chigaisugite-tomadotteru",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgeLNQhUBxI7CfyxU2WvKQs9Vo8Ta1Dxouf3iGd8rdfDdPHcYBu20SE3ERgeQ3Pedaricfa5LL4srgDZXybshRP4U109nWVlcO3uGEPazEgAGpteFrOk05Ku9UCeGhGM5ZRVRF4Q1STcgT4KRElh5ooM9YbJhhO_rRPBHAWoqWk5Zd7nwNJXMPaCijhM_7f/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Manga",
+        "Romance"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-11-26",
+          "images": 22
+        },
+        {
+          "n": 22,
+          "u": "?ch=22",
+          "d": "2026-12-11",
+          "images": 22
+        },
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-12-11",
+          "images": 22
+        }
+      ],
+      "latest": {
+        "n": 23,
+        "u": "?ch=23",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "total": 23
+    },
     {
       "title": "The Seventh Prince Wants to Bail",
       "link": "https://www.okomikyaki.top/2026/12/the-seventh-prince-wants-to-bail.html",
