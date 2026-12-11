@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 922,
+  "total": 923,
   "series": [
+    {
+      "title": "Solo Swordmaster",
+      "link": "https://www.okomikyaki.top/2026/12/solo-swordmaster.html",
+      "slug": "solo-swordmaster",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwTbpFqI0d6Bt3wEJrT_k8HI7lrLuWqJAATmnWOGbhE4hrUlJUUgMkspfTee4AFjmgF_x_RYk5MLy5KEEnNfQOQsgCWGp7WmRxroWEqyJa113D5Y5FajwX_Gq6zLxWs_Zx8dwTCo6L0uuJpiumhmugi6oiGPkyrUG1GzaRcSxPnxemagH1I9PZP1Ok2G3k/s260/cover.png",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 27,
+          "u": "?ch=27",
+          "d": "2026-11-18",
+          "images": 66
+        },
+        {
+          "n": 28,
+          "u": "?ch=28",
+          "d": "2026-11-25",
+          "images": 71
+        },
+        {
+          "n": 29,
+          "u": "?ch=29",
+          "d": "2026-12-02",
+          "images": 60
+        }
+      ],
+      "latest": {
+        "n": 29,
+        "u": "?ch=29",
+        "d": "2026-12-02"
+      },
+      "upd": "2026-12-11",
+      "total": 29
+    },
     {
       "title": "The Maid Kills Her Master Again Today",
       "link": "https://www.okomikyaki.top/2026/12/the-maid-kills-her-master-again-today.html",
