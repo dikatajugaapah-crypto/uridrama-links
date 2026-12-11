@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 944,
+  "total": 945,
   "series": [
+    {
+      "title": "Vote for Your Knight!",
+      "link": "https://www.okomikyaki.top/2026/12/vote-for-your-knight.html",
+      "slug": "vote-for-your-knight",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaxIeIEKlt0GrNEIckQVSsKTKBsLKrfUr8aUU531i41dn9e7IE1WFpEELTUbi19fr3GjKmfSZXxrF2Omm5nIG859nRKqdnL_Aq7MyTH4MXzqhsSv5YbkahxdWLoi_eFPppKAFYGKejl_yhWXsALfkSrRYBAtePrpmCMMbGEHS0CU_cTfZzxiX0hok-wRJ2/s260/cover.jpg",
+      "labels": [
+        "Fantasy",
+        "Harem",
+        "Manhwa",
+        "Romance",
+        "Shoujo",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-09-17",
+          "images": 70
+        },
+        {
+          "n": 24,
+          "u": "?ch=24",
+          "d": "2026-09-20",
+          "images": 81
+        },
+        {
+          "n": 25,
+          "u": "?ch=25",
+          "d": "2026-10-02",
+          "images": 90
+        }
+      ],
+      "latest": {
+        "n": 25,
+        "u": "?ch=25",
+        "d": "2026-10-02"
+      },
+      "upd": "2026-12-11",
+      "total": 25
+    },
     {
       "title": "The Corruption-Immune Swordsman's Calamity Sword",
       "link": "https://www.okomikyaki.top/2026/12/the-corruption-immune-swordsmans-calamity-sword.html",
