@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 917,
+  "total": 918,
   "series": [
+    {
+      "title": "Teto X Egen",
+      "link": "https://www.okomikyaki.top/2026/12/teto-x-egen.html",
+      "slug": "teto-x-egen",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqGqyZjE9i9EvH2PEbonteZ_EJvhK-UVWMZuoijt6qMm1UQpoxAzr6J-uqm2u14Ts0FpXQwhDnvQ1pBz7gCdriCpYUaEhV0BN8hmjehwCsjsotYS_35wu1XND3arf909bq1Y_8-kLB5ySuLa4Ba4eUdM1dMIQHDQk0FUyvTPApHZ0WXYYfN9PRmJmAALrx/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Manhwa",
+        "Romance",
+        "Shoujo",
+        "Slice of Life",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 29,
+          "u": "?ch=29",
+          "d": "2026-11-24",
+          "images": 49
+        },
+        {
+          "n": 30,
+          "u": "?ch=30",
+          "d": "2026-12-01",
+          "images": 55
+        },
+        {
+          "n": 31,
+          "u": "?ch=31",
+          "d": "2026-12-08",
+          "images": 49
+        }
+      ],
+      "latest": {
+        "n": 31,
+        "u": "?ch=31",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-11",
+      "total": 31
+    },
     {
       "title": "Suspicion of Plagiarism",
       "link": "https://www.okomikyaki.top/2026/12/suspicion-of-plagiarism.html",
