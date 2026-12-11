@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 992,
+  "total": 993,
   "series": [
+    {
+      "title": "The Efficiency Freak's Isekai Speedrun",
+      "link": "https://www.okomikyaki.top/2026/12/the-efficiency-freaks-isekai-speedrun.html",
+      "slug": "the-efficiency-freaks-isekai-speedrun",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg79K4mvmbuh5auTFEy_eeih2YwhET8PD-IzX21I8Fs3lWorDajdSaGtHJGokENYyfdtu7l-7mKiq_99WK2GSe7FVF9Ae4pQlIQ5RmNzjyHYzN3orEuJdrHq0yOP7ZbVzl-GH0ClEVhLKJ0VHwnundJ9ZsXwhIsDkoAI5sw-QZEcZ6JUSj17wxC0bde37i3/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Manga",
+        "Romance"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-11-24",
+          "images": 68
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-11-24",
+          "images": 65
+        },
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-11-24",
+          "images": 66
+        }
+      ],
+      "latest": {
+        "n": 13,
+        "u": "?ch=13",
+        "d": "2026-11-24"
+      },
+      "upd": "2026-12-12",
+      "total": 13
+    },
     {
       "title": "Sofubo wo Tazunete Iede Kyodai ni Nin Tabi Haha to no Wakare Nigiyakana Tabiji",
       "link": "https://www.okomikyaki.top/2026/12/sofubo-wo-tazunete-iede-kyodai-ni-nin-tabi-haha-to-no-wakare-nigiyakana-tabiji.html",
