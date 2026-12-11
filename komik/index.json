@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 909,
+  "total": 910,
   "series": [
+    {
+      "title": "The Sword Emperor's Path To Namgung",
+      "link": "https://www.okomikyaki.top/2026/12/the-sword-emperors-path-to-namgung.html",
+      "slug": "the-sword-emperors-path-to-namgung",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0Y7Ab5Quixpr1Uw0a_alAI8tK0Nc2g6k0gbnibPzefMY1VVyOO6HzTs82fZ9KKibR3I7nqbMWwSpA7gd8S6YVekJHtuylSZi1dhA-0Tzdv__fyUhkuk3W3wuuFOVOQd0QiqJrx-w0B2LPK27cmqNnEVT6yFD2OCQ68M1_enA-jwjJQ9zHOaHGm6FGZBly/s260/cover.png",
+      "labels": [
+        "Action",
+        "Demon",
+        "Manhwa",
+        "Martial Arts",
+        "Murim",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 31,
+          "u": "?ch=31",
+          "d": "2026-10-15",
+          "images": 71
+        },
+        {
+          "n": 32,
+          "u": "?ch=32",
+          "d": "2026-10-23",
+          "images": 70
+        },
+        {
+          "n": 33,
+          "u": "?ch=33",
+          "d": "2026-10-29",
+          "images": 65
+        }
+      ],
+      "latest": {
+        "n": 33,
+        "u": "?ch=33",
+        "d": "2026-10-29"
+      },
+      "upd": "2026-12-11",
+      "total": 33
+    },
     {
       "title": "The Return of the Scorned Genius",
       "link": "https://www.okomikyaki.top/2026/12/the-return-of-the-scorned-genius.html",
