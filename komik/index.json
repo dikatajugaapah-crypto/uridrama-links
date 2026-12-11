@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 910,
+  "total": 911,
   "series": [
+    {
+      "title": "Lemon Tree Forest",
+      "link": "https://www.okomikyaki.top/2026/12/lemon-tree-forest.html",
+      "slug": "lemon-tree-forest",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQV_Kk5Vl_c-v9u-wnvoKbqUnQcIRYdgop2zgcnYY5riMiQeZAWfLbyQV94s6rrClgksD7i0YFo6n0ocOy-AjLM-Rk1Yjtcco38l9X9sYU8kva2ev3eZqJFamv-GTmn4EDv6bMecR95yAcmp_S5UZ7GSUs3F53ONc-SBw5kd7nm3SKYQrNZWi5TCC5ARGP/s260/cover.jpg",
+      "labels": [
+        "Comic",
+        "Drama",
+        "Historical",
+        "Josei",
+        "Romance",
+        "Webtoons"
+      ],
+      "rate": null,
+      "type": "Comic",
+      "last3": [
+        {
+          "n": 30,
+          "u": "?ch=30",
+          "d": "2026-09-09",
+          "images": 46
+        },
+        {
+          "n": 31,
+          "u": "?ch=31",
+          "d": "2026-09-13",
+          "images": 59
+        },
+        {
+          "n": 32,
+          "u": "?ch=32",
+          "d": "2026-09-27",
+          "images": 68
+        }
+      ],
+      "latest": {
+        "n": 32,
+        "u": "?ch=32",
+        "d": "2026-09-27"
+      },
+      "upd": "2026-12-11",
+      "total": 32
+    },
     {
       "title": "The Sword Emperor's Path To Namgung",
       "link": "https://www.okomikyaki.top/2026/12/the-sword-emperors-path-to-namgung.html",
