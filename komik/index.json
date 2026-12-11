@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 994,
+  "total": 995,
   "series": [
+    {
+      "title": "Gyaru mo Yasai mo Kuwazugirai",
+      "link": "https://www.okomikyaki.top/2026/12/gyaru-mo-yasai-mo-kuwazugirai.html",
+      "slug": "gyaru-mo-yasai-mo-kuwazugirai",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisroiBKxWKHSblVTeh6oK2dNrZrX57L48XAP0SAWilTNlNPZQiCjEMkSGnY_IF45XMeLUcoKPpA8ZgdGrMm52frA-vMr8s2dw6ANH54rxt0lkTcb38HrCrZiJBqDOIMv10-uREXKAjX5LCpJ3_lK473NSp0T_dUo6TfD-m8tplQe2fZ9_Ozx897YEeY-uK/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Gyaru",
+        "Manga",
+        "Romance",
+        "Slice of Life"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-11-14",
+          "images": 16
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-11-17",
+          "images": 23
+        },
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-11-19",
+          "images": 24
+        }
+      ],
+      "latest": {
+        "n": 13,
+        "u": "?ch=13",
+        "d": "2026-11-19"
+      },
+      "upd": "2026-12-12",
+      "total": 13
+    },
     {
       "title": "Zero Degrees",
       "link": "https://www.okomikyaki.top/2026/12/zero-degrees.html",
