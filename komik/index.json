@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 998,
+  "total": 999,
   "series": [
+    {
+      "title": "Tsuki no Joou no Nekashitsukekata",
+      "link": "https://www.okomikyaki.top/2026/12/tsuki-no-joou-no-nekashitsukekata.html",
+      "slug": "tsuki-no-joou-no-nekashitsukekata",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKRfE6fsIUHZo6HGRfE98OYQfsW2eu3sX4yS_qcnF2Rt6d5gBJ48esCq8SyJ79xGGrNWYjox9_6zWAP6B4w1_GqJuDQf3HZqLuAEEiez05ibHwT1dZoum62XNsDPOBEzppCLtACC84ek_JG_YBBaC1mStS64JCnnIB-W5Dm2OHhmB2QJtdjM0_HMsg2wYn/s260/cover.jpg",
+      "labels": [
+        "Adult",
+        "Comedy",
+        "Ecchi",
+        "Manga",
+        "Romance",
+        "Seinen"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "6.1",
+          "u": "?ch=6.1",
+          "d": "2026-10-27",
+          "images": 19
+        },
+        {
+          "n": "6.2",
+          "u": "?ch=6.2",
+          "d": "2026-11-07",
+          "images": 25
+        },
+        {
+          "n": "7.1",
+          "u": "?ch=7.1",
+          "d": "2026-11-22",
+          "images": 26
+        }
+      ],
+      "latest": {
+        "n": "7.1",
+        "u": "?ch=7.1",
+        "d": "2026-11-22"
+      },
+      "upd": "2026-12-12",
+      "total": 12
+    },
     {
       "title": "Sore wa Furitsumoru Yuki no You na",
       "link": "https://www.okomikyaki.top/2026/12/sore-wa-furitsumoru-yuki-no-you-na.html",
