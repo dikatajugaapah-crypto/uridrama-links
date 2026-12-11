@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 936,
+  "total": 937,
   "series": [
+    {
+      "title": "I Married the Dragon I Killed",
+      "link": "https://www.okomikyaki.top/2026/12/i-married-the-dragon-i-killed.html",
+      "slug": "i-married-the-dragon-i-killed",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyO5dS8Zx5s_lLfvg8sRFp2rIF6TybdCgipDbBJRLfyazuSxRk0IyIrUHi5giGHK2ql5Cz3DhOxuo-tYB_XOX_Mr9kFwYFFM8HXRneoDTTNc4BThxKnYLZ80Sls8PrGeesEbRShmb1JCUqqKOsD4sbJHzofnle7sD2r00i4PIWuetrjmFXqrk-5RLiCBWB/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Magic",
+        "Manhwa",
+        "Shounen",
+        "Webtoons"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 25,
+          "u": "?ch=25",
+          "d": "2026-11-24",
+          "images": 79
+        },
+        {
+          "n": 26,
+          "u": "?ch=26",
+          "d": "2026-12-03",
+          "images": 70
+        },
+        {
+          "n": 27,
+          "u": "?ch=27",
+          "d": "2026-12-10",
+          "images": 21
+        }
+      ],
+      "latest": {
+        "n": 27,
+        "u": "?ch=27",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-11",
+      "total": 27
+    },
     {
       "title": "Green Skin",
       "link": "https://www.okomikyaki.top/2026/12/green-skin.html",
