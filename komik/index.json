@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 985,
+  "total": 986,
   "series": [
+    {
+      "title": "Shinkon Dakedo Captain no Kanojo to wa Mada Yarenai",
+      "link": "https://www.okomikyaki.top/2026/12/shinkon-dakedo-captain-no-kanojo-to-wa-mada-yarenai.html",
+      "slug": "shinkon-dakedo-captain-no-kanojo-to-wa-mada-yarenai",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6M9HrirD6j8rWEHv_BGzblreg0-KG2wZEGL0O7-zXw9lEgsZvqLfkf6z9BoEH5cLiASu3QdLrMWQ9E5vXRQNbdN6sZcg3-5WZFmzx7QE7izEu09K2LoYg99uUi030cXCl4HKo5jeeLoOB97bIzat1_hXhoFtpyDp6U-rxh78jFVHtCiDKM8-3X5apYdRr/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Manga",
+        "Romance",
+        "Slice of Life",
+        "Sports"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "7.1",
+          "u": "?ch=7.1",
+          "d": "2026-10-03",
+          "images": 12
+        },
+        {
+          "n": "7.2",
+          "u": "?ch=7.2",
+          "d": "2026-10-11",
+          "images": 11
+        },
+        {
+          "n": "7.5",
+          "u": "?ch=7.5",
+          "d": "2026-10-17",
+          "images": 1
+        }
+      ],
+      "latest": {
+        "n": "7.5",
+        "u": "?ch=7.5",
+        "d": "2026-10-17"
+      },
+      "upd": "2026-12-12",
+      "total": 15
+    },
     {
       "title": "Sakisome Complex",
       "link": "https://www.okomikyaki.top/2026/12/sakisome-complex.html",
