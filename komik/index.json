@@ -1,8 +1,53 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 941,
+  "total": 942,
   "series": [
+    {
+      "title": "Chronicles of the Demon-Slaying Cultivator",
+      "link": "https://www.okomikyaki.top/2026/12/chronicles-of-the-demon-slaying-cultivator.html",
+      "slug": "chronicles-of-the-demon-slaying-cultivator",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi75WvRq8agKbPbuwEG4QHiKvv7RzHAwMTYiXoglCL4xCBZf0w4ESphckgzTn4s2GgTGlkHsX8Muy96PmcTu7JRThZLhqGi-BfZoNFZtSOAeskLvK-ssYLfjPPQ7dtUJ1VMT3daIAqBSui2dWIiHoiA_BYFGv2s7yiXXRvmY44bkq-GvBzSk6v0ai6ALSk-/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Demon",
+        "Fantasy",
+        "Manhwa",
+        "Martial Arts",
+        "Murim",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 24,
+          "u": "?ch=24",
+          "d": "2026-11-25",
+          "images": 74
+        },
+        {
+          "n": 25,
+          "u": "?ch=25",
+          "d": "2026-12-02",
+          "images": 69
+        },
+        {
+          "n": 26,
+          "u": "?ch=26",
+          "d": "2026-12-10",
+          "images": 62
+        }
+      ],
+      "latest": {
+        "n": 26,
+        "u": "?ch=26",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-11",
+      "total": 26
+    },
     {
       "title": "The Chaebol Family's Genius Monster",
       "link": "https://www.okomikyaki.top/2026/12/the-chaebol-familys-genius-monster.html",
