@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 949,
+  "total": 950,
   "series": [
+    {
+      "title": "The Villainess Gets Her Sponsorship",
+      "link": "https://www.okomikyaki.top/2026/12/the-villainess-gets-her-sponsorship.html",
+      "slug": "the-villainess-gets-her-sponsorship",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTF-8H5foz5WIsKLQ14nbiWtfy2sI5BsnP90rsUpaknBW8-qn7pi94pDjZtmeXScFn2MDc5zG6Aww8dfiMB0jJQCB8s0ikHXccKbrWypGhZSUIBrKQ9VH2U-1epr9C-rHVjlU4zDjfW6vaT09d0uTYbt6lm_gPQoYcFxUao1h0uCRuoy4AAY8VUQ6wCf3U/s260/cover.jpg",
+      "labels": [
+        "Fantasy",
+        "Manhwa",
+        "Romance",
+        "Shoujo",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-08-18",
+          "images": 61
+        },
+        {
+          "n": 22,
+          "u": "?ch=22",
+          "d": "2026-08-21",
+          "images": 62
+        },
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-08-21",
+          "images": 62
+        }
+      ],
+      "latest": {
+        "n": 23,
+        "u": "?ch=23",
+        "d": "2026-08-21"
+      },
+      "upd": "2026-12-11",
+      "total": 23
+    },
     {
       "title": "Isekai Saikyou: Nihon de JK to Konkatsu Suru",
       "link": "https://www.okomikyaki.top/2026/12/isekai-saikyou-nihon-de-jk-to-konkatsu-suru.html",
