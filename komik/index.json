@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 975,
+  "total": 976,
   "series": [
+    {
+      "title": "Tenmaku no Jaadugar",
+      "link": "https://www.okomikyaki.top/2026/12/tenmaku-no-jaadugar.html",
+      "slug": "tenmaku-no-jaadugar",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY2mEQh7ynXDUZh52rjGgmLFbHhW1h_CoWZMAr99qmXIaSaqB1ahAAqTvGiJ0swi29rbjuy2jNnHj6FXm0WUkT_9sLZ5grgR2i1IbBPVF5mcibcAeA8_aejf3E2YtAx-x9NuFqu-iUJHpe6qF5cRmem8Zm7D477KjJ5z2MM_cPNDMoJBVfIiRl_UUMuiGB/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Historical",
+        "Josei",
+        "Manga",
+        "Military"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 18,
+          "u": "?ch=18",
+          "d": "2026-11-18",
+          "images": 26
+        },
+        {
+          "n": 19,
+          "u": "?ch=19",
+          "d": "2026-11-29",
+          "images": 28
+        },
+        {
+          "n": 20,
+          "u": "?ch=20",
+          "d": "2026-12-08",
+          "images": 28
+        }
+      ],
+      "latest": {
+        "n": 20,
+        "u": "?ch=20",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-12",
+      "total": 20
+    },
     {
       "title": "Sasayaki Sasaru Sasaki-san",
       "link": "https://www.okomikyaki.top/2026/12/sasayaki-sasaru-sasaki-san.html",
