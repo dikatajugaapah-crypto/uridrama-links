@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 938,
+  "total": 939,
   "series": [
+    {
+      "title": "Return of the Namgung Clan's Granddaughter",
+      "link": "https://www.okomikyaki.top/2026/12/return-of-the-namgung-clans-granddaughter.html",
+      "slug": "return-of-the-namgung-clans-granddaughter",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgekhYiqelPwiUNmmxXCPkPZUOvt0sOZV6KzD_VaEWy_ruZKSfcDuJ0UrPbCgK6bwqK61M4gK1KgZPsKgjECcyyPdb2D67b8rZ6CXRQ1j46aHrIBQSbsp1Ji9CWVC-GkqMgqzUGDetKn2rkp_Wm8TQYcFWbQmdLMv9FGKZN1fGG45xxNIo9-vaxCZ2_GOln/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 24,
+          "u": "?ch=24",
+          "d": "2026-08-30",
+          "images": 54
+        },
+        {
+          "n": 25,
+          "u": "?ch=25",
+          "d": "2026-08-30",
+          "images": 54
+        },
+        {
+          "n": 26,
+          "u": "?ch=26",
+          "d": "2026-08-30",
+          "images": 57
+        }
+      ],
+      "latest": {
+        "n": 26,
+        "u": "?ch=26",
+        "d": "2026-08-30"
+      },
+      "upd": "2026-12-11",
+      "total": 26
+    },
     {
       "title": "Looking for a Top-Tier Combat Coach",
       "link": "https://www.okomikyaki.top/2026/12/looking-for-a-top-tier-combat-coach.html",
