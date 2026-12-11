@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 986,
+  "total": 987,
   "series": [
+    {
+      "title": "The Outcast Loser Necromancer",
+      "link": "https://www.okomikyaki.top/2026/12/the-outcast-loser-necromancer.html",
+      "slug": "the-outcast-loser-necromancer",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoVEx-FCDo4jWdHiiVzCCWAdKLqYqRkLFYOnzsxzMbBPDIv8ifZV0g7ghtgkzxtWDdJxr0wfl10-7E3O0TEiX8Ad_iSkgpEUyD3IL6-CcOsfg4SPPOYxT6a84svIUWFe1p2wYWsbNNCjmc5YrydNvZfHyuJrraSd7Pjh1rBiy0g-L7jWsh7LPivhurMD98/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Harem",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-11-08",
+          "images": 71
+        },
+        {
+          "n": 14,
+          "u": "?ch=14",
+          "d": "2026-11-09",
+          "images": 72
+        },
+        {
+          "n": 114,
+          "u": "?ch=114",
+          "d": "2026-11-28",
+          "images": 67
+        }
+      ],
+      "latest": {
+        "n": 114,
+        "u": "?ch=114",
+        "d": "2026-11-28"
+      },
+      "upd": "2026-12-12",
+      "total": 15
+    },
     {
       "title": "Shinkon Dakedo Captain no Kanojo to wa Mada Yarenai",
       "link": "https://www.okomikyaki.top/2026/12/shinkon-dakedo-captain-no-kanojo-to-wa-mada-yarenai.html",
