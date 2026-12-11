@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 914,
+  "total": 915,
   "series": [
+    {
+      "title": "The Overly Competent Junior Employee",
+      "link": "https://www.okomikyaki.top/2026/12/the-overly-competent-junior-employee.html",
+      "slug": "the-overly-competent-junior-employee",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGxdB6uLC2oidSGiBANGqx2_we_DkBMA8ScrhpIE1KKKqQ1PtFG7KSHaPCc8luZUM6nB-fjH4ZaVROuHEepKILILHlDcRIkJmtQPdkaPk5EOYfMp1zn_IUUVn2qhwFxbs26VTyLd2Hav_QoGrMDRorCIecI_vDEwo8xJ9-rog2FZNWfFZevupFwAFv8t0x/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Manhwa",
+        "Shounen",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 29,
+          "u": "?ch=29",
+          "d": "2026-09-18",
+          "images": 67
+        },
+        {
+          "n": 30,
+          "u": "?ch=30",
+          "d": "2026-10-26",
+          "images": 76
+        },
+        {
+          "n": 31,
+          "u": "?ch=31",
+          "d": "2026-10-27",
+          "images": 42
+        }
+      ],
+      "latest": {
+        "n": 31,
+        "u": "?ch=31",
+        "d": "2026-10-27"
+      },
+      "upd": "2026-12-11",
+      "total": 31
+    },
     {
       "title": "Kidnapped The Youngest Daughter of The Sichuan Tang Family",
       "link": "https://www.okomikyaki.top/2026/12/kidnapped-the-youngest-daughter-of-the-sichuan-tang-family.html",
