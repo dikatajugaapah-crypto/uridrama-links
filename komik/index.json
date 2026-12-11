@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 946,
+  "total": 947,
   "series": [
+    {
+      "title": "Eldmia Ega: The Reincarnated Avenger",
+      "link": "https://www.okomikyaki.top/2026/12/eldmia-ega-the-reincarnated-avenger.html",
+      "slug": "eldmia-ega-the-reincarnated-avenger",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMoANExtLM7EPo6BYX-w6mRlsoeJl2o2VCwhdR4DITE1l2pp3wdyqMNr2WrnhFQgcxYKB700wJmw2dGHFrlkB_Ftonb863pMmWHEobEkhIQ2cGYKcPJbZVxbty8dfBLBHGoZK9novjC_niDEfoBdZ7hhoXglqk-6FEAXejqh7NouM2HA-y9mBTWTS4iP_S/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-06-03",
+          "images": 84
+        },
+        {
+          "n": 22,
+          "u": "?ch=22",
+          "d": "2026-06-03",
+          "images": 90
+        },
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-06-10",
+          "images": 54
+        }
+      ],
+      "latest": {
+        "n": 23,
+        "u": "?ch=23",
+        "d": "2026-06-10"
+      },
+      "upd": "2026-12-11",
+      "total": 23
+    },
     {
       "title": "Now It's Your Turn to Regret",
       "link": "https://www.okomikyaki.top/2026/12/now-its-your-turn-to-regret.html",
