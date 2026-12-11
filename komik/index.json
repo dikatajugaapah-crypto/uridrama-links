@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 943,
+  "total": 944,
   "series": [
+    {
+      "title": "The Corruption-Immune Swordsman's Calamity Sword",
+      "link": "https://www.okomikyaki.top/2026/12/the-corruption-immune-swordsmans-calamity-sword.html",
+      "slug": "the-corruption-immune-swordsmans-calamity-sword",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvs6Zt0CS7T9D8eRR6UXaePyvp0E7kg4Gt_x0NSWYaKvrcnLTw-OqzZYWAT7f9ogovonSovxCnVP-i2x9jeQquPuD5mefNxPg94XAQX1YtN0rNNAkoVAEQTJDd8QMwLMbwlYlwaAr0TyD9nuXxdctTDBZyYoJUl2v5ednTCasBh_6p-G3t-nSh9mSBVBo4/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-11-24",
+          "images": 74
+        },
+        {
+          "n": 24,
+          "u": "?ch=24",
+          "d": "2026-11-28",
+          "images": 64
+        },
+        {
+          "n": 25,
+          "u": "?ch=25",
+          "d": "2026-12-07",
+          "images": 71
+        }
+      ],
+      "latest": {
+        "n": 25,
+        "u": "?ch=25",
+        "d": "2026-12-07"
+      },
+      "upd": "2026-12-11",
+      "total": 25
+    },
     {
       "title": "The Beauty of Class 8",
       "link": "https://www.okomikyaki.top/2026/12/the-beauty-of-class-8.html",
