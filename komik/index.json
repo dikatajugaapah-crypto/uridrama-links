@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 924,
+  "total": 925,
   "series": [
+    {
+      "title": "30 Years Have Passed Since The Prologue",
+      "link": "https://www.okomikyaki.top/2026/12/30-years-have-passed-since-the-prologue.html",
+      "slug": "30-years-have-passed-since-the-prologue",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_xJsVxm96gws93hCI3wTNnqbSM1S_PSVmfy4ciCE-WNUoqDa5zRUGCkSxeqii_Tv3YM3eXiNOXJs7xBGMuEZaEHptIPCpeCw06zpvxO-5GowYSHgqQq12MN6hnPz1juJV3kIR2tqGysNMIMFA5m4wGf7E7TkiPez_Im56Av2VsE4EAOwRz2Yz4RS2F3PR/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 26,
+          "u": "?ch=26",
+          "d": "2026-11-23",
+          "images": 89
+        },
+        {
+          "n": 27,
+          "u": "?ch=27",
+          "d": "2026-11-30",
+          "images": 110
+        },
+        {
+          "n": 28,
+          "u": "?ch=28",
+          "d": "2026-12-06",
+          "images": 104
+        }
+      ],
+      "latest": {
+        "n": 28,
+        "u": "?ch=28",
+        "d": "2026-12-06"
+      },
+      "upd": "2026-12-11",
+      "total": 28
+    },
     {
       "title": "Whirlpool in Vernal Reverie",
       "link": "https://www.okomikyaki.top/2026/12/whirlpool-in-vernal-reverie.html",
