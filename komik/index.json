@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1000,
+  "total": 1001,
   "series": [
+    {
+      "title": "Kamen Rider Kuuga",
+      "link": "https://www.okomikyaki.top/2026/12/kamen-rider-kuuga.html",
+      "slug": "kamen-rider-kuuga",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVoVPnUTmjZZkkC2SxdC5iMZ0GAW-vDhWU9yaMtsfBhglptKaQSIORN165vPRkXn9BEMwvn4JwCcX7WDo6RjIahOWHaP4lDoU6HufoR3mziWqC0uTcH43oauj1SQc_6EMdpdrJA9AwtJG3ZECDmNL3Nim1IuFXe7gwfYjxZ1q8vyW3FkOmb9IzptgYWuA0/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Manga",
+        "Super Power"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-10-12",
+          "images": 46
+        },
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-10-13",
+          "images": 46
+        },
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-11-16",
+          "images": 14
+        }
+      ],
+      "latest": {
+        "n": 11,
+        "u": "?ch=11",
+        "d": "2026-11-16"
+      },
+      "upd": "2026-12-12",
+      "total": 11
+    },
     {
       "title": "Inma mo Nigedasu Kuroe-san",
       "link": "https://www.okomikyaki.top/2026/12/inma-mo-nigedasu-kuroe-san.html",
