@@ -1,8 +1,53 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 915,
+  "total": 916,
   "series": [
+    {
+      "title": "Isekai de Mizu no Dai Seirei Yattemasu.",
+      "link": "https://www.okomikyaki.top/2026/12/isekai-de-mizu-no-dai-seirei-yattemasu.html",
+      "slug": "isekai-de-mizu-no-dai-seirei-yattemasu",
+      "date": "2026-12-11",
+      "img": "",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Manga",
+        "Martial Art",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 28,
+          "u": "?ch=28",
+          "d": "2026-09-16",
+          "images": 23
+        },
+        {
+          "n": 29,
+          "u": "?ch=29",
+          "d": "2026-09-16",
+          "images": 24
+        },
+        {
+          "n": 30,
+          "u": "?ch=30",
+          "d": "2026-09-16",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": 30,
+        "u": "?ch=30",
+        "d": "2026-09-16"
+      },
+      "upd": "2026-12-11",
+      "total": 30
+    },
     {
       "title": "The Overly Competent Junior Employee",
       "link": "https://www.okomikyaki.top/2026/12/the-overly-competent-junior-employee.html",
