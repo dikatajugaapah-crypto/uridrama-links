@@ -1,8 +1,55 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 988,
+  "total": 989,
   "series": [
+    {
+      "title": "Homunculus",
+      "link": "https://www.okomikyaki.top/2026/12/homunculus.html",
+      "slug": "homunculus",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_4qZbt4BfqJ0CoJfaeNxIeaPxjZnVyQwhpWEOcJDyVyZ928-uMy17WB4HbKMwMWt1Wl0Pha7R_IBP8TAWi2lJl6oYpv_Dvt4_HMeFI4Av9_SSquA-F8IhLJ_da0LbnD8KIa5JK6kbHT2zIVOOiCEn4MsNGAjwN8O0N_koOvNwD2GDXEI6_0P5xu9enV7W/s260/cover.jpg",
+      "labels": [
+        "Adult",
+        "Drama",
+        "Ecchi",
+        "Gore",
+        "Horror",
+        "Manga",
+        "Mystery",
+        "Psychological",
+        "Tragedy"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-11-15",
+          "images": 32
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-11-15",
+          "images": 53
+        },
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-11-15",
+          "images": 51
+        }
+      ],
+      "latest": {
+        "n": 13,
+        "u": "?ch=13",
+        "d": "2026-11-15"
+      },
+      "upd": "2026-12-12",
+      "total": 13
+    },
     {
       "title": "The Fake Saintess of a Reverse Harem Game",
       "link": "https://www.okomikyaki.top/2026/12/the-fake-saintess-of-a-reverse-harem-game.html",
