@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 990,
+  "total": 991,
   "series": [
+    {
+      "title": "Morino-san Darugaramu",
+      "link": "https://www.okomikyaki.top/2026/12/morino-san-darugaramu.html",
+      "slug": "morino-san-darugaramu",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGH_T9nrt9lJ5VE3MP2flz-rswtD9JctJ44Z6mVlkVgzPaf5CZ-zghVbYsddeFl3ax-5M2EB-VIbNrm8KWB2z_KC_RIO8SH3UITwQqZpC5l40L3Y-exb4ed8LcgPEsG6rijMtRWaZKrXvSaGy5ZVEia_1DPefqVLl0FMZQXBVmmZQRDZ_a18deLWqmFyWZ/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "Seinen"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-11-26",
+          "images": 14
+        },
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-12-02",
+          "images": 12
+        },
+        {
+          "n": 14,
+          "u": "?ch=14",
+          "d": "2026-12-09",
+          "images": 12
+        }
+      ],
+      "latest": {
+        "n": 14,
+        "u": "?ch=14",
+        "d": "2026-12-09"
+      },
+      "upd": "2026-12-12",
+      "total": 14
+    },
     {
       "title": "Killing Guard",
       "link": "https://www.okomikyaki.top/2026/12/killing-guard.html",
