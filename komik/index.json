@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 929,
+  "total": 930,
   "series": [
+    {
+      "title": "The Regressor and the Blind Saintess",
+      "link": "https://www.okomikyaki.top/2026/12/the-regressor-and-the-blind-saintess.html",
+      "slug": "the-regressor-and-the-blind-saintess",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjoYm4qBvL1hdLPd3otVe5a5BN55rRHu7HObaHgl3xq7etorHVgJmg8iCSuFYGEOD-F73ryhHMveDRcJwHYeDspi5uucZx5zxchPDEz3mdtcml6SWVRJk2Pf6Ltjr35Bgerdj0PAq_3v-cPJyMqGrnxkJLtZPa3QFxighnDfgrOMsHfSZkII0B6yTs8tcn/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Manhwa",
+        "Romance",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 27,
+          "u": "?ch=27",
+          "d": "2026-11-24",
+          "images": 67
+        },
+        {
+          "n": 28,
+          "u": "?ch=28",
+          "d": "2026-12-01",
+          "images": 63
+        },
+        {
+          "n": 29,
+          "u": "?ch=29",
+          "d": "2026-12-08",
+          "images": 76
+        }
+      ],
+      "latest": {
+        "n": 29,
+        "u": "?ch=29",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-11",
+      "total": 29
+    },
     {
       "title": "The Eldest Daughter of the Tang Clan of Sacheon Protects the Family",
       "link": "https://www.okomikyaki.top/2026/12/the-eldest-daughter-of-the-tang-clan-of-sacheon-protects-the-family.html",
