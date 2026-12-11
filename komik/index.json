@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 989,
+  "total": 990,
   "series": [
+    {
+      "title": "Killing Guard",
+      "link": "https://www.okomikyaki.top/2026/12/killing-guard.html",
+      "slug": "killing-guard",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTrWUumoUlafpTYj_DNQ4t_2pxapx2_ToQo9z1fTKzGNEoOtoJApPoaq-HxMUYg8mqukh6V0fJWcsl_iBDdDsHLahxy7llnbx9aPRGQAxSTjff-t2csVCg8XajhYcP7d-JFMYSWd-jru5qGbHVP7WoklSk5hstnNPZb6TnJuNAClrfM9ccaLF7ET_vOC_l/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-06-27",
+          "images": 67
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-07-04",
+          "images": 76
+        },
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-08-18",
+          "images": 64
+        }
+      ],
+      "latest": {
+        "n": 13,
+        "u": "?ch=13",
+        "d": "2026-08-18"
+      },
+      "upd": "2026-12-12",
+      "total": 13
+    },
     {
       "title": "Homunculus",
       "link": "https://www.okomikyaki.top/2026/12/homunculus.html",
