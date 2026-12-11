@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 911,
+  "total": 912,
   "series": [
+    {
+      "title": "Contract Killer Enrollment",
+      "link": "https://www.okomikyaki.top/2026/12/contract-killer-enrollment.html",
+      "slug": "contract-killer-enrollment",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEih1JaHhnEWmH5NW3tLS5CKIFFQo2DzX39MkL8m4NA_vYc3-rfkqr8nd32ZxEwEjBfFtMdrlr-pAXIMbHFiJd6m-nj69zao5KYZ-2IZjOFA2UBNsGe-kfM4Gbyy0O7qBTK0epLIghDkurJH2hAl3NKUFp1MqMBuDqtI3Al14bLuuuQvaPSpAPI7RNIJfymE/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Fight",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 29,
+          "u": "?ch=29",
+          "d": "2026-11-24",
+          "images": 100
+        },
+        {
+          "n": 30,
+          "u": "?ch=30",
+          "d": "2026-12-01",
+          "images": 103
+        },
+        {
+          "n": 31,
+          "u": "?ch=31",
+          "d": "2026-12-07",
+          "images": 95
+        }
+      ],
+      "latest": {
+        "n": 31,
+        "u": "?ch=31",
+        "d": "2026-12-07"
+      },
+      "upd": "2026-12-11",
+      "total": 31
+    },
     {
       "title": "Lemon Tree Forest",
       "link": "https://www.okomikyaki.top/2026/12/lemon-tree-forest.html",
