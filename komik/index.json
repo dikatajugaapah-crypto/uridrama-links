@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 923,
+  "total": 924,
   "series": [
+    {
+      "title": "Whirlpool in Vernal Reverie",
+      "link": "https://www.okomikyaki.top/2026/12/whirlpool-in-vernal-reverie.html",
+      "slug": "whirlpool-in-vernal-reverie",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6f1VN4n18g5RVgNpDTLpd3evRzAPsx51u04QQGzfdCaHxW4b_WuKScP3GTUKl3bj9964DTDuxu-QU46X9SrnqClfa25Pp8_JDvsImavPztzIolFGafIeif_4wJapnCnhPMJjl2YuGPUZvvueLszYgs9jWytk13n38AqtzL5h5ds_HoOTtXh27kGwUTyLO/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Manhwa",
+        "Romance",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 27,
+          "u": "?ch=27",
+          "d": "2026-10-30",
+          "images": 23
+        },
+        {
+          "n": 28,
+          "u": "?ch=28",
+          "d": "2026-10-30",
+          "images": 23
+        },
+        {
+          "n": 28.5,
+          "u": "?ch=28.5",
+          "d": "2026-10-30",
+          "images": 9
+        }
+      ],
+      "latest": {
+        "n": 28.5,
+        "u": "?ch=28.5",
+        "d": "2026-10-30"
+      },
+      "upd": "2026-12-11",
+      "total": 29
+    },
     {
       "title": "Solo Swordmaster",
       "link": "https://www.okomikyaki.top/2026/12/solo-swordmaster.html",
