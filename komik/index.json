@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 916,
+  "total": 917,
   "series": [
+    {
+      "title": "Suspicion of Plagiarism",
+      "link": "https://www.okomikyaki.top/2026/12/suspicion-of-plagiarism.html",
+      "slug": "suspicion-of-plagiarism",
+      "date": "2026-12-11",
+      "img": "",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Manhwa",
+        "Supernatural",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 29,
+          "u": "?ch=29",
+          "d": "2026-11-26",
+          "images": 69
+        },
+        {
+          "n": 30,
+          "u": "?ch=30",
+          "d": "2026-12-01",
+          "images": 58
+        },
+        {
+          "n": 31,
+          "u": "?ch=31",
+          "d": "2026-12-07",
+          "images": 61
+        }
+      ],
+      "latest": {
+        "n": 31,
+        "u": "?ch=31",
+        "d": "2026-12-07"
+      },
+      "upd": "2026-12-11",
+      "total": 31
+    },
     {
       "title": "Isekai de Mizu no Dai Seirei Yattemasu.",
       "link": "https://www.okomikyaki.top/2026/12/isekai-de-mizu-no-dai-seirei-yattemasu.html",
