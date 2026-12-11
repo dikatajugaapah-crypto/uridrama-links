@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 950,
+  "total": 951,
   "series": [
+    {
+      "title": "Hell Login",
+      "link": "https://www.okomikyaki.top/2026/12/hell-login.html",
+      "slug": "hell-login",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJXGymhqDqSvocRU7cBlLVK_Cwy-MHr1jtkTsU0hURIC4xZH4RW7QBOOuXZPRaRd5VemINgRV1KuSNWYp63oxjZlXVjTgK8K4k9kooTN-fXmm16twXb-i8L0Kdh84pfE91vQ1QGi54aDbTDwiS1hl3So_VRU4ENC4lhlDL2Rk21eqcadxaywXw-9NBIrnA/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 20,
+          "u": "?ch=20",
+          "d": "2026-11-27",
+          "images": 61
+        },
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-11-28",
+          "images": 77
+        },
+        {
+          "n": 22,
+          "u": "?ch=22",
+          "d": "2026-12-04",
+          "images": 63
+        }
+      ],
+      "latest": {
+        "n": 22,
+        "u": "?ch=22",
+        "d": "2026-12-04"
+      },
+      "upd": "2026-12-11",
+      "total": 22
+    },
     {
       "title": "The Villainess Gets Her Sponsorship",
       "link": "https://www.okomikyaki.top/2026/12/the-villainess-gets-her-sponsorship.html",
