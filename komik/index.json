@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 955,
+  "total": 956,
   "series": [
+    {
+      "title": "The Seventh Prince Wants to Bail",
+      "link": "https://www.okomikyaki.top/2026/12/the-seventh-prince-wants-to-bail.html",
+      "slug": "the-seventh-prince-wants-to-bail",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWSzRdcobSX9OYHS5o7w1qBXsgg29hVVvtRwqC9gAD92Cu-gBq4s22bwYMRiJBu-GtACdlhq67e3hflBM4e2V63a9VmAYJksGKr2Sw_6GNK48zXSiCrVxmNIlVduEfCFsiai3iiR4Xv1oHlBtcwsZtv0ECM-mGniACfg7HykHUaYJnnpfo9dgRb8AP8PQY/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manhwa",
+        "Mystery",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 19,
+          "u": "?ch=19",
+          "d": "2026-08-28",
+          "images": 81
+        },
+        {
+          "n": 20,
+          "u": "?ch=20",
+          "d": "2026-09-04",
+          "images": 79
+        },
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-09-11",
+          "images": 75
+        }
+      ],
+      "latest": {
+        "n": 21,
+        "u": "?ch=21",
+        "d": "2026-09-11"
+      },
+      "upd": "2026-12-11",
+      "total": 21
+    },
     {
       "title": "Are You Saying I'm Going to Become the Favorite Daughter-in-Law",
       "link": "https://www.okomikyaki.top/2026/12/are-you-saying-im-going-to-become-the-favorite-daughter-in-law.html",
