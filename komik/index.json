@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 984,
+  "total": 985,
   "series": [
+    {
+      "title": "Sakisome Complex",
+      "link": "https://www.okomikyaki.top/2026/12/sakisome-complex.html",
+      "slug": "sakisome-complex",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2-XzREa2OJEcGhMRecboKp8hRRGUBwGf_Efa41e33GHSiwJhgc1SWWxwGFcbAJ_FM3mAmTlHvHXn5j8EnQQSsLb_pO-0ShlVyjdk-qQTLZae5VtLgYb7TABZyTCk2cSfhfdMg5c885xArRBcaGSzwTfByUQcwmaBoRzxImwY4S5JGk7VrJ_JROWCVqmNb/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Yuri"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-11-09",
+          "images": 36
+        },
+        {
+          "n": 14,
+          "u": "?ch=14",
+          "d": "2026-11-09",
+          "images": 37
+        },
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-12-02",
+          "images": 35
+        }
+      ],
+      "latest": {
+        "n": 15,
+        "u": "?ch=15",
+        "d": "2026-12-02"
+      },
+      "upd": "2026-12-12",
+      "total": 15
+    },
     {
       "title": "Ore wa Bishoujo Vtuber",
       "link": "https://www.okomikyaki.top/2026/12/ore-wa-bishoujo-vtuber.html",
