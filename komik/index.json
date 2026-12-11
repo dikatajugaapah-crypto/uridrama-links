@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 993,
+  "total": 994,
   "series": [
+    {
+      "title": "Zero Degrees",
+      "link": "https://www.okomikyaki.top/2026/12/zero-degrees.html",
+      "slug": "zero-degrees",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYKa_aNkpoCbOGLtyWU_Nk8cbW4tZwQzg-JLaLYkOvEdkZ69KLojPv_h2OvGba-dhlWYHf9Fm7o1evUg_xdEEd-dGOH9a08In1zHAEq-a9Bt7eaYmGRCQpvXJ7tC9jsq6Nvg3eROSA_OMbeNky3K8SBFh4Hhww1JGHPbamo5niirS9dTcmp-ufu3J7ddgF/s260/cover.jpg",
+      "labels": [
+        "Josei",
+        "Manhwa",
+        "Mystery",
+        "Romance",
+        "School Life",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-07-07",
+          "images": 33
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-07-31",
+          "images": 43
+        },
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-08-01",
+          "images": 42
+        }
+      ],
+      "latest": {
+        "n": 13,
+        "u": "?ch=13",
+        "d": "2026-08-01"
+      },
+      "upd": "2026-12-12",
+      "total": 13
+    },
     {
       "title": "The Efficiency Freak's Isekai Speedrun",
       "link": "https://www.okomikyaki.top/2026/12/the-efficiency-freaks-isekai-speedrun.html",
