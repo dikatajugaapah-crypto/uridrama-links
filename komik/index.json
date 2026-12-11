@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 953,
+  "total": 954,
   "series": [
+    {
+      "title": "A Barbarian from the Medieval Era",
+      "link": "https://www.okomikyaki.top/2026/12/a-barbarian-from-the-medieval-era.html",
+      "slug": "a-barbarian-from-the-medieval-era",
+      "date": "2026-12-11",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQ0kzndnTjko99NeH4Klx3pHDjn1vwDbxkbpKRZfndwiuR6g9H9h0Hw0vNOEi2SwY-jdv-GqqgSqRo-nyBGpPhJZWhqope7tTWavc3V1xY41Dj9VvRaAEI6NazL-XxKeu2mRiN3qamccy0PVdfctQEvoBz-UwSetEEx4oXDD5INj0x_uB8jwKVxsdKdg0b/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 20,
+          "u": "?ch=20",
+          "d": "2026-09-25",
+          "images": 68
+        },
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-09-25",
+          "images": 68
+        },
+        {
+          "n": 22,
+          "u": "?ch=22",
+          "d": "2026-09-25",
+          "images": 15
+        }
+      ],
+      "latest": {
+        "n": 22,
+        "u": "?ch=22",
+        "d": "2026-09-25"
+      },
+      "upd": "2026-12-11",
+      "total": 22
+    },
     {
       "title": "Legend of the Low-Level Martial Artist",
       "link": "https://www.okomikyaki.top/2026/12/legend-of-the-low-level-martial-artist.html",
