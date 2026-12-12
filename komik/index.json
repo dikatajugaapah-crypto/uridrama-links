@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1041,
+  "total": 1042,
   "series": [
+    {
+      "title": "Kakenai node Yatte Mita",
+      "link": "https://www.okomikyaki.top/2026/12/kakenai-node-yatte-mita.html",
+      "slug": "kakenai-node-yatte-mita",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTwAe5Bl2ACQ3svkA99qVB5dTu6X8SB3CywehQKfxXtRoCYdOSIm2BJLN5iJATISqeGnjtZEwfWsapKOd1yAFEgHKL0Qiz51UQ9_l2S9UsSolfcFP5DaguPYv-Lin1HOxFPkMSgpkfHjd5QdDWLN7jL9s-XVRfefywcj0HgIjl9v7GJHW4BuX5P8_7yE4Q/s260/cover.jpg",
+      "labels": [
+        "Adult",
+        "Comedy",
+        "Ecchi",
+        "Manga",
+        "Romance"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "5.1",
+          "u": "?ch=5.1",
+          "d": "2026-11-22",
+          "images": 17
+        },
+        {
+          "n": "5.2",
+          "u": "?ch=5.2",
+          "d": "2026-11-28",
+          "images": 15
+        },
+        {
+          "n": "6.1",
+          "u": "?ch=6.1",
+          "d": "2026-11-28",
+          "images": 14
+        }
+      ],
+      "latest": {
+        "n": "6.1",
+        "u": "?ch=6.1",
+        "d": "2026-11-28"
+      },
+      "upd": "2026-12-12",
+      "total": 7
+    },
     {
       "title": "Junjou gyaru wa kanojo janai no ni",
       "link": "https://www.okomikyaki.top/2026/12/junjou-gyaru-wa-kanojo-janai-no-ni.html",
