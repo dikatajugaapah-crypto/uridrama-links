@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1072,
+  "total": 1073,
   "series": [
+    {
+      "title": "Kaijuu 8-gou: Relax",
+      "link": "https://www.okomikyaki.top/2026/12/kaijuu-8-gou-relax.html",
+      "slug": "kaijuu-8-gou-relax",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhb-Oz8FLqQsT_SK12-yNfnZdGbJ5ZKGhnKcP1QCG7-aHETHrss0hhM7IFPzSVS8CgfWM7yuHMb1jbGMX59Hh-KlsYEoPno4OAleDo4OsmvnhAzdTLtPz1hxMk2eJTcZdOnaPxzifE-HOjz8-nDQwurPReaFueBmZY8pyt7D5JGg970hzxcT6wiYJdxg4V2/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Sci-fi",
+        "Shounen",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "2.1",
+          "u": "?ch=2.1",
+          "d": "2026-08-30",
+          "images": 16
+        },
+        {
+          "n": "2.2",
+          "u": "?ch=2.2",
+          "d": "2026-09-02",
+          "images": 18
+        },
+        {
+          "n": "3.1",
+          "u": "?ch=3.1",
+          "d": "2026-09-02",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": "3.1",
+        "u": "?ch=3.1",
+        "d": "2026-09-02"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "Human Table",
       "link": "https://www.okomikyaki.top/2026/12/human-table.html",
