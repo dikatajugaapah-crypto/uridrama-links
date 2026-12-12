@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1101,
+  "total": 1102,
   "series": [
+    {
+      "title": "Koke kara Hajimaru Isekai Life",
+      "link": "https://www.okomikyaki.top/2026/12/koke-kara-hajimaru-isekai-life.html",
+      "slug": "koke-kara-hajimaru-isekai-life",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjX5-vo5FziTosMTPeA_0xt-5VpM2Siom6Z8ow9styIrWkOJnbm292EjvQYeyEQUWwEMoPIPfGYGhK3weA8VqMa_8lqmZRY_iZUsgZqOTDshtq98FoQ9ylq4xxFhu44L5nnlM2leF3huiXU1F79fwYOfDk_Rj1n6ItVx1xoU0ytbM7GkQQFLUUUEngu9exj/s260/cover.jpg",
+      "labels": [
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "1",
+          "u": "?ch=1",
+          "d": "2026-08-02",
+          "images": 26
+        },
+        {
+          "n": "2",
+          "u": "?ch=2",
+          "d": "2026-10-14",
+          "images": 21
+        },
+        {
+          "n": "2.1",
+          "u": "?ch=2.1",
+          "d": "2026-10-18",
+          "images": 12
+        }
+      ],
+      "latest": {
+        "n": "2.1",
+        "u": "?ch=2.1",
+        "d": "2026-10-18"
+      },
+      "upd": "2026-12-12",
+      "total": 3
+    },
     {
       "title": "Karisome Seijo wa Kyou mo Otaishi (Oshi) ni Kyuukon Sareru Watashi to no Kekkon wa Kaishaku Chigai Nano de Okotowarishimasu!",
       "link": "https://www.okomikyaki.top/2026/12/karisome-seijo-wa-kyou-mo-otaishi-oshi-ni-kyuukon-sareru-watashi-to-no-kekkon-wa-kaishaku-chigai-nano-de-okotowarishimasu.html",
