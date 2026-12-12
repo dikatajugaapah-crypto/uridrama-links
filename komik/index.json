@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1084,
+  "total": 1085,
   "series": [
+    {
+      "title": "The King (SEMO)",
+      "link": "https://www.okomikyaki.top/2026/12/the-king-semo.html",
+      "slug": "the-king-semo",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBh9Gg5hqDNCIms7i7xwCutvWnM_Hx67OG6tV5_bUAixx9wXcSHUCnGpP-kyagyWqT6JDgkmdn_xW8yWThkpT8BEV7bHPXlsJmybU9FYqZz5_w_7E6n1Jfwd0yI6x_J_yj0rs4gSvgWrCV_AmjI-a3olIcsLC3WtWyApxpbVq3JvA4NCFrCvnc0aCJVdHN/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Manhwa",
+        "Shoujo",
+        "Sports",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-06-20",
+          "images": 74
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-06-20",
+          "images": 66
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-06-20",
+          "images": 62
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-06-20"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "Shichijou-ke no Ito Tsukai ~ Futsuu ni Ikitai Tensai Jutsusha, Oshikake Deshi to Youkai Taiji Hajimemasu ~",
       "link": "https://www.okomikyaki.top/2026/12/shichijou-ke-no-ito-tsukai-futsuu-ni-ikitai-tensai-jutsusha-oshikake-deshi-to-youkai-taiji-hajimemasu.html",
