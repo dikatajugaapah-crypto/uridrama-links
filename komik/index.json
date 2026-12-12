@@ -1,8 +1,53 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1074,
+  "total": 1075,
   "series": [
+    {
+      "title": "Machigatta ko wo Mahou Shoujo ni Shite Shimatta",
+      "link": "https://www.okomikyaki.top/2026/12/machigatta-ko-wo-mahou-shoujo-ni-shite-shimatta.html",
+      "slug": "machigatta-ko-wo-mahou-shoujo-ni-shite-shimatta",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgeuiO1e4woOiKe23x3gDn5Gb4kqCreWwwGYEJJacb-BA0hcIozRqKFX36EHgwlqaJhidtb3fANjPLbwY68Cp4MkX6mXVRAkkN2YIavlINMUdaLD4w3fhJuTlMJRQpKQLUM27csqx5jpASc-COfStg-_2cNP8Zf-f1HOsZIRFIpfgw8jCn7eliSoRMftRSH/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Ecchi",
+        "Manga",
+        "Seinen",
+        "Supernatural"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2022-09-16",
+          "images": 18
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2022-09-16",
+          "images": 17
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-07-31",
+          "images": 12
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-07-31"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "Kokou na Kanojo to, Kanojo no Heya de Shiteru Koto",
       "link": "https://www.okomikyaki.top/2026/12/kokou-na-kanojo-to-kanojo-no-heya-de-shiteru-koto.html",
