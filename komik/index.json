@@ -1,8 +1,53 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1013,
+  "total": 1014,
   "series": [
+    {
+      "title": "Nani no Torie mo Nai Heibon na Ore ga Bijin Futago Shimai wo Inochigake de Tasuketa Kekka, Jitsu wa Yandere Datta Futari wo Gachi Bore Sasete Shimatta",
+      "link": "https://www.okomikyaki.top/2026/12/nani-no-torie-mo-nai-heibon-na-ore-ga-bijin-futago-shimai-wo-inochigake-de-tasuketa-kekka-jitsu-wa-yandere-datta-futari-wo-gachi-bore-sasete-shimatta.html",
+      "slug": "nani-no-torie-mo-nai-heibon-na-ore-ga-bijin-futago-shimai-wo-inochigake-de-tasuketa-kekka-jitsu-wa-yandere-datta-futari-wo-gachi-bore-sasete-shimatta",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7QK9mrDNT11g-7-YPZv57p5duKFFpUipJMKMSghLfbtH8dTFhfC7KlxGwBG2qNQuPPchNl6eNGiDX5E7cofCMtwgQ76BVV68bmwH9zlrx9vFe31vhNzsFcK1TT_-5cv9zv6H6AOJPXtmtBSt0rNaG1c3l4BAaH7N_bqO517_p_8AJdS6-sT_OIh1XaufU/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Harem",
+        "Manga",
+        "Psychological",
+        "Romance",
+        "School Life"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "6.1",
+          "u": "?ch=6.1",
+          "d": "2026-11-06",
+          "images": 12
+        },
+        {
+          "n": "6.2",
+          "u": "?ch=6.2",
+          "d": "2026-11-20",
+          "images": 16
+        },
+        {
+          "n": "7.1",
+          "u": "?ch=7.1",
+          "d": "2026-12-04",
+          "images": 13
+        }
+      ],
+      "latest": {
+        "n": "7.1",
+        "u": "?ch=7.1",
+        "d": "2026-12-04"
+      },
+      "upd": "2026-12-12",
+      "total": 10
+    },
     {
       "title": "Mobile Suit Gundam Wing 0.5 Point Half Preventer 7",
       "link": "https://www.okomikyaki.top/2026/12/mobile-suit-gundam-wing-0-5-point-half-preventer-7.html",
