@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1030,
+  "total": 1031,
   "series": [
+    {
+      "title": "What Can't Kill Me",
+      "link": "https://www.okomikyaki.top/2026/12/what-cant-kill-me.html",
+      "slug": "what-cant-kill-me",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDrKZ2Br594b5dPlCfNH4I5CYDZv0LgFiNLJTKcDPzbmTfV8TVdPjmoRboh1urPE3tIPpOtfE4adUoqTaPMBygSkGimvIOAzSy7bycrYsRTBugUh7KviszDtzgeK9LHiGoTx1u_ow0N9VGtJi3UiQTpAJi_Isl5qyX-V9PRk6lSsuSfjrULG5VJ8RCfJ1P/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Manhwa",
+        "Seinen",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-07-01",
+          "images": 46
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-07-01",
+          "images": 44
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-07-01",
+          "images": 48
+        }
+      ],
+      "latest": {
+        "n": 9,
+        "u": "?ch=9",
+        "d": "2026-07-01"
+      },
+      "upd": "2026-12-12",
+      "total": 9
+    },
     {
       "title": "Tomodachi to Koibito, Docchi ga Daiji nano?",
       "link": "https://www.okomikyaki.top/2026/12/tomodachi-to-koibito-docchi-ga-daiji-nano.html",
