@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1024,
+  "total": 1025,
   "series": [
+    {
+      "title": "Senrihin Reijou Sheryl wa Jibun Okorosu Otto wo Kago Shitai",
+      "link": "https://www.okomikyaki.top/2026/12/senrihin-reijou-sheryl-wa-jibun-okorosu-otto-wo-kago-shitai.html",
+      "slug": "senrihin-reijou-sheryl-wa-jibun-okorosu-otto-wo-kago-shitai",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-NT7uqcAFGK7vCDPllxzYFb7DAXxZ94C-rYBxqaoGZxvk-m6KewrHzV93REq8sq2ovQlwZBzcFOmEBLJnktbaTwzwlWwpwNgR93C2qSXyZY8DtapEuxerFxE5V3cDb3LH5VwbqrgFdv-TYbRAEU9F5netgrgJxTu7NrARfO_woLk_TxYKd7G9rwWPBkSF/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Manga",
+        "Romance"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "5.1",
+          "u": "?ch=5.1",
+          "d": "2026-10-31",
+          "images": 11
+        },
+        {
+          "n": "5.2",
+          "u": "?ch=5.2",
+          "d": "2026-10-31",
+          "images": 9
+        },
+        {
+          "n": "5.3",
+          "u": "?ch=5.3",
+          "d": "2026-11-05",
+          "images": 13
+        }
+      ],
+      "latest": {
+        "n": "5.3",
+        "u": "?ch=5.3",
+        "d": "2026-11-05"
+      },
+      "upd": "2026-12-12",
+      "total": 9
+    },
     {
       "title": "Sekkaku Nouka ni Tensei shitanode Yuusha wa Mezashimasen",
       "link": "https://www.okomikyaki.top/2026/12/sekkaku-nouka-ni-tensei-shitanode-yuusha-wa-mezashimasen.html",
