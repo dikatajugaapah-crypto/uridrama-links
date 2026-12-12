@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1047,
+  "total": 1048,
   "series": [
+    {
+      "title": "Ashita mo Ii Hi de Arimasu you ni",
+      "link": "https://www.okomikyaki.top/2026/12/ashita-mo-ii-hi-de-arimasu-you-ni.html",
+      "slug": "ashita-mo-ii-hi-de-arimasu-you-ni",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSnMTp1uqKP-4LKK7pk4LWU1yzbeiKfVaa9kLM8M5SOpl0XkfU5iHJfL8zW5U0mzdJAKgmU2LBgH_RIKtLZdLTwyr15VandgCIs77BwSUhvNOBGfCSt1nzOsVKcdonrjQsrHNIkAX4X_iJ9g44HUTviijeJTfnegxZxnFji83OBMXWuh4AjeMH9rIvnNo9/s260/cover.jpg",
+      "labels": [
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Magic",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-06-29",
+          "images": 42
+        },
+        {
+          "n": "5.1",
+          "u": "?ch=5.1",
+          "d": "2026-06-29",
+          "images": 17
+        },
+        {
+          "n": "5.2",
+          "u": "?ch=5.2",
+          "d": "2026-07-04",
+          "images": 18
+        }
+      ],
+      "latest": {
+        "n": "5.2",
+        "u": "?ch=5.2",
+        "d": "2026-07-04"
+      },
+      "upd": "2026-12-12",
+      "total": 6
+    },
     {
       "title": "The Possessed Grappler",
       "link": "https://www.okomikyaki.top/2026/12/the-possessed-grappler.html",
