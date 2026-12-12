@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1100,
+  "total": 1101,
   "series": [
+    {
+      "title": "Karisome Seijo wa Kyou mo Otaishi (Oshi) ni Kyuukon Sareru Watashi to no Kekkon wa Kaishaku Chigai Nano de Okotowarishimasu!",
+      "link": "https://www.okomikyaki.top/2026/12/karisome-seijo-wa-kyou-mo-otaishi-oshi-ni-kyuukon-sareru-watashi-to-no-kekkon-wa-kaishaku-chigai-nano-de-okotowarishimasu.html",
+      "slug": "karisome-seijo-wa-kyou-mo-otaishi-oshi-ni-kyuukon-sareru-watashi-to-no-kekkon-wa-kaishaku-chigai-nano-de-okotowarishimasu",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKAnwhRiqHmcdPEKNqQFZF9wLU54z8cBLVwnRXBV2PbSv2_Xo5nxw_dMGSm_CY0IZnye4OMgzIZ2cgFMgNLuTFlERT7C21BttG8o5UfATPNAkQ28yL_Fm87rjhfNgCkeBHAN-7EME0SpyfAd96yjP99buYz-KtQJTpTJRA_tus59XR3YG-KYaMMnyzcMpP/s260/cover.jpg",
+      "labels": [
+        "Fantasy",
+        "Manga",
+        "Romance",
+        "Shoujo"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "1",
+          "u": "?ch=1",
+          "d": "2026-06-17",
+          "images": 27
+        },
+        {
+          "n": "2",
+          "u": "?ch=2",
+          "d": "2026-06-29",
+          "images": 28
+        },
+        {
+          "n": "3.1",
+          "u": "?ch=3.1",
+          "d": "2026-07-08",
+          "images": 17
+        }
+      ],
+      "latest": {
+        "n": "3.1",
+        "u": "?ch=3.1",
+        "d": "2026-07-08"
+      },
+      "upd": "2026-12-12",
+      "total": 3
+    },
     {
       "title": "Jikanwari no Soto",
       "link": "https://www.okomikyaki.top/2026/12/jikanwari-no-soto.html",
