@@ -1,8 +1,53 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1003,
+  "total": 1004,
   "series": [
+    {
+      "title": "Maryokuryou Rekidai Saikyou na Tensei Seijo-sama no Gakuen Seikatsu wa Haran ni Michiafureteiru You Desu",
+      "link": "https://www.okomikyaki.top/2026/12/maryokuryou-rekidai-saikyou-na-tensei-seijo-sama-no-gakuen-seikatsu-wa-haran-ni-michiafureteiru-you-desu.html",
+      "slug": "maryokuryou-rekidai-saikyou-na-tensei-seijo-sama-no-gakuen-seikatsu-wa-haran-ni-michiafureteiru-you-desu",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_f4GayftHm_i8eA3pk2xfHNANhOeeyqOxmcUD9gR3Xhf25sx5ARGmlM26nSuNAGsuODymfNv807A2jQLQs6sWnzENFtocXFS-kzbJaZXMdFOyWjFb2yoLywO2PPdL1fhMRH1pVrkayfK5rjamYnZXH26WTItasJyaNl3y9V-RfJROdCVnuH8b3AkxD0Xm/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Shoujo"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-10-17",
+          "images": 25
+        },
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-10-17",
+          "images": 25
+        },
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-11-12",
+          "images": 35
+        }
+      ],
+      "latest": {
+        "n": 11,
+        "u": "?ch=11",
+        "d": "2026-11-12"
+      },
+      "upd": "2026-12-12",
+      "total": 11
+    },
     {
       "title": "Kudan no Ken ni Tsuite",
       "link": "https://www.okomikyaki.top/2026/12/kudan-no-ken-ni-tsuite.html",
