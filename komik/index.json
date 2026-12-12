@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1043,
+  "total": 1044,
   "series": [
+    {
+      "title": "Seyakate Tamayo-chan wa Koi ga shitai",
+      "link": "https://www.okomikyaki.top/2026/12/seyakate-tamayo-chan-wa-koi-ga-shitai.html",
+      "slug": "seyakate-tamayo-chan-wa-koi-ga-shitai",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVJ5WRDSZZ094Y4K9lHxY3uaFuRGDQwMnf9nR0BgiIMz0kZL5oRFTI0dE8Bu6caYDlxAHS_LeVtopokxjyu0ibMPNMMQxytzH6hVkQML2f2iRkIxJGg_WJJk11BaHlLOzjfqRP9zY4kQ9hSTUpWI0sq2kjOpUvjA8dLrVQ0-LouaBA-UchLuhvtHQwJyog/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-09-24",
+          "images": 13
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-10-07",
+          "images": 15
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-10-19",
+          "images": 15
+        }
+      ],
+      "latest": {
+        "n": 7,
+        "u": "?ch=7",
+        "d": "2026-10-19"
+      },
+      "upd": "2026-12-12",
+      "total": 7
+    },
     {
       "title": "Koi wa Neiru ja Kakusenai",
       "link": "https://www.okomikyaki.top/2026/12/koi-wa-neiru-ja-kakusenai.html",
