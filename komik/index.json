@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1105,
+  "total": 1106,
   "series": [
+    {
+      "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
+      "link": "https://www.okomikyaki.top/2026/12/osananajimi-wa-sasoeba-itsu-demo-dekiru-kankei.html",
+      "slug": "osananajimi-wa-sasoeba-itsu-demo-dekiru-kankei",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjE3ZrxWOaZ0rzdp7CndyTJ3_4euccvBEqZ5BnA7aoYBpvkZqvcMqPU2bNxNBijXyb2zxONuDD0cdcWxZVYV9IgA_3Fbm7wHXxxjzvKyNIfNEc6UawbjwWp4XafcuY3ZR4WGt7jviuMuh7sh1IkjYBLsP7PUMrClr4E57iIrYETmZZprAXmDOCSQ0fwb8qp/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Manga",
+        "Romance",
+        "Shounen"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "1",
+          "u": "?ch=1",
+          "d": "2026-10-03",
+          "images": 49
+        },
+        {
+          "n": "2",
+          "u": "?ch=2",
+          "d": "2026-11-01",
+          "images": 35
+        },
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-12-04",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": "3",
+        "u": "?ch=3",
+        "d": "2026-12-04"
+      },
+      "upd": "2026-12-12",
+      "total": 3
+    },
     {
       "title": "MuMuMu",
       "link": "https://www.okomikyaki.top/2026/12/mumumu.html",
