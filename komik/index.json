@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1062,
+  "total": 1063,
   "series": [
+    {
+      "title": "100 Days of Nahong",
+      "link": "https://www.okomikyaki.top/2026/12/100-days-of-nahong.html",
+      "slug": "100-days-of-nahong",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFflPc9X5Dco3AJOEDsdO3wHrk2YV2Mz0r88kfWa8x7KGA2XCfO7VJTgO43AR6kv3xPY3pOSqXdpiWLHc_jgOUp09IuaK888uCyVIyaHuobpzrHiImJ1RHcqgy6I6-nJnk4evx622K3IudTmAWlsHZacv3jYT-6UgUFfxix5dTlbZgz98g7DUsIaDx2Rfd/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Manhwa",
+        "Romance",
+        "Shoujo",
+        "Webtoons"
+      ],
+      "rate": "10+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-08-02",
+          "images": 48
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-08-02",
+          "images": 53
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-08-02",
+          "images": 55
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-08-02"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "Yuusha ni Narenakatta Ossan Kyuuhei, Jinrui no Shugosha to Naru",
       "link": "https://www.okomikyaki.top/2026/12/yuusha-ni-narenakatta-ossan-kyuuhei-jinrui-no-shugosha-to-naru.html",
