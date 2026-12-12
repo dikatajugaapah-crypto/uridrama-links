@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1067,
+  "total": 1068,
   "series": [
+    {
+      "title": "Devil Princess",
+      "link": "https://www.okomikyaki.top/2026/12/devil-princess.html",
+      "slug": "devil-princess",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAkiaiwdaGYecB-HqMIdrMF4k9EMeqLLcGWgn-eieYJvaHNr5oYWcvngN4HeRFVqeoqWHKgewP_WYKXykrgGX9R_C0neqcIYVDeWWhEBbEPrXghQ6M6VAPPeuGJVdEEEMArEL1BvQIZ1KRpGXkWSLWRBCqPi2Cw-M3K6wflbBTukxeKly4okBqKLI8WOU8/s260/cover.jpg",
+      "labels": [
+        "Manhwa",
+        "Romance",
+        "Supernatural",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-07-21",
+          "images": 86
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-07-21",
+          "images": 48
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-07-21",
+          "images": 74
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-07-21"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "Deochi Mitaina Settei wo Fuyo Shite Kuru Henshuu no Aira-senpai",
       "link": "https://www.okomikyaki.top/2026/12/deochi-mitaina-settei-wo-fuyo-shite-kuru-henshuu-no-aira-senpai.html",
