@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1045,
+  "total": 1046,
   "series": [
+    {
+      "title": "Tensei Teido de Mune no Ana wa Umaranai",
+      "link": "https://www.okomikyaki.top/2026/12/tensei-teido-de-mune-no-ana-wa-umaranai.html",
+      "slug": "tensei-teido-de-mune-no-ana-wa-umaranai",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKhT_wamaN3UstGY0x8gG-cfEDZAt4D8lfDLTYfGJ2r64Csh20qF3uckJ12WzYK0veHjpFBLfILk9b5bCU0VssVRggQeAtOW4SnZMsSlDOXI_QsIFGfdVfdFZ4XUQyaVMsg6eiQ4Da-p_m1ShHxZTP36yBF1Z_0Fy7ZW8vucHA2R9leXBuwltuAAGyCRwV/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Isekai",
+        "Magic",
+        "Manga",
+        "Reincarnation",
+        "Romance"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "3.2",
+          "u": "?ch=3.2",
+          "d": "2026-09-11",
+          "images": 16
+        },
+        {
+          "n": "4.1",
+          "u": "?ch=4.1",
+          "d": "2026-10-09",
+          "images": 15
+        },
+        {
+          "n": "4.2",
+          "u": "?ch=4.2",
+          "d": "2026-10-09",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": "4.2",
+        "u": "?ch=4.2",
+        "d": "2026-10-09"
+      },
+      "upd": "2026-12-12",
+      "total": 7
+    },
     {
       "title": "Shadow Sovereign: Leveling Up with Monsters",
       "link": "https://www.okomikyaki.top/2026/12/shadow-sovereign-leveling-up-with-monsters.html",
