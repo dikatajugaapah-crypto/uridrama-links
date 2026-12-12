@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1015,
+  "total": 1016,
   "series": [
+    {
+      "title": "Please Help Princess Deokhye",
+      "link": "https://www.okomikyaki.top/2026/12/please-help-princess-deokhye.html",
+      "slug": "please-help-princess-deokhye",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhscUsuXNVHudD_5f1RUFGaplKAyntfrcS9WMYrmwD_CN1JoaNbm6CXZGvuz2CE6LDUDzqbQRP5rW8wPjJ8wnRCw-g01DWsoeTgK3TvvdMXoPEAcG5M3NYN_NHQ0yTHS0qm3rZpjr3I6dJvXF3xfMPcxId0jlxZmSXYJtdawD0Ge-n5wy9VOGier2oZL5Lv/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Historical",
+        "Manhwa",
+        "Slice of Life",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-08-01",
+          "images": 80
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-08-04",
+          "images": 64
+        },
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-08-04",
+          "images": 67
+        }
+      ],
+      "latest": {
+        "n": 10,
+        "u": "?ch=10",
+        "d": "2026-08-04"
+      },
+      "upd": "2026-12-12",
+      "total": 10
+    },
     {
       "title": "\"Ato de Oitsuku kara, Saki ni Ike!\" to Itte Dungeon ni Nokori Gonen. Outo ni Modoru to Nazeka Taizainin ni Natteita node, Inkyo Suru Koto ni Shimasu. demo, Ketsubutsu-tachi ga Atsumatterukuru ndesu kedo...",
       "link": "https://www.okomikyaki.top/2026/12/ato-de-oitsuku-kara.html",
