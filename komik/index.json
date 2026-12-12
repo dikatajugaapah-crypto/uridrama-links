@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1057,
+  "total": 1058,
   "series": [
+    {
+      "title": "Shujinkou-sama no Imouto ni Aisarete Iru Kedo, Shikkari Yandere",
+      "link": "https://www.okomikyaki.top/2026/12/shujinkou-sama-no-imouto-ni-aisarete-iru-kedo-shikkari-yandere.html",
+      "slug": "shujinkou-sama-no-imouto-ni-aisarete-iru-kedo-shikkari-yandere",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEo4nn8cQOF7hHAZqwgN_Ks76209B7yqtNQ6yfHAQWciIKqWuvjGiXfFhin_6U29gfRKgrBGu26VCaa9WzrCMu4XTt1JDLt67g0Pr__vvjQSuS9Yiqqtw1cU1n-nbTnzdvXTCM0VgtSwaFRqFp83Gf9ExhdrS13gSDLsIokVzs-UPKuZSrSuSZMyHaADHw/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Manga",
+        "Mystery",
+        "Psychological"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 4,
+          "u": "?ch=4",
+          "d": "2026-09-26",
+          "images": 39
+        },
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-10-27",
+          "images": 33
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-11-27",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 6,
+        "u": "?ch=6",
+        "d": "2026-11-27"
+      },
+      "upd": "2026-12-12",
+      "total": 6
+    },
     {
       "title": "Shujinkou no Osananajimi ga, Wakiyaku no Ore ni Gui Gui Kuru",
       "link": "https://www.okomikyaki.top/2026/12/shujinkou-no-osananajimi-ga-wakiyaku-no-ore-ni-gui-gui-kuru.html",
