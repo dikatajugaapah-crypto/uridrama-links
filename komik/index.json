@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1099,
+  "total": 1100,
   "series": [
+    {
+      "title": "Jikanwari no Soto",
+      "link": "https://www.okomikyaki.top/2026/12/jikanwari-no-soto.html",
+      "slug": "jikanwari-no-soto",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5xyxiwkenZOsnyQILczbr8fGchZlloqu8IfxCvHcY2icqdevCQhIYJzxAHe0__mNPwT78rIVEEY5PVnAUHO_LzMdyzcb5LmY3Q1rEYp8HETKT_SQ8AE29gWw7douMHwtptJhZTEKTO_yhfLp3o6eygpjcXwE2Rw3F5D6i4gsyZuGhIUbbwZ1iSqAdYCee/s260/cover.jpg",
+      "labels": [
+        "Manga",
+        "Romance",
+        "School Life",
+        "Shounen",
+        "Slice of Life"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "1",
+          "u": "?ch=1",
+          "d": "2026-09-06",
+          "images": 17
+        },
+        {
+          "n": "2",
+          "u": "?ch=2",
+          "d": "2026-09-06",
+          "images": 17
+        },
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-09-06",
+          "images": 17
+        }
+      ],
+      "latest": {
+        "n": "3",
+        "u": "?ch=3",
+        "d": "2026-09-06"
+      },
+      "upd": "2026-12-12",
+      "total": 3
+    },
     {
       "title": "Game Kaishi Mae ni Shini Mob Akuyaku Ouji ni Tensei shita Ore",
       "link": "https://www.okomikyaki.top/2026/12/game-kaishi-mae-ni-shini-mob-akuyaku-ouji-ni-tensei-shita-ore.html",
