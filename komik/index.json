@@ -1,8 +1,53 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1061,
+  "total": 1062,
   "series": [
+    {
+      "title": "Yuusha ni Narenakatta Ossan Kyuuhei, Jinrui no Shugosha to Naru",
+      "link": "https://www.okomikyaki.top/2026/12/yuusha-ni-narenakatta-ossan-kyuuhei-jinrui-no-shugosha-to-naru.html",
+      "slug": "yuusha-ni-narenakatta-ossan-kyuuhei-jinrui-no-shugosha-to-naru",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi98aOdDUabJViwMCu0QJLUPSy2FDEfx5L46gmi1IwvfB1C6ra0vkZrWl9lissvMLwmQHXIkhGIPkTdnxzXki5AlmGtuO3kpv-Kg0cmcWTybQ4ulYBbii83LRUEhWSjMVNQAan_1KMMVJ7kWNV3q_7bHm77swUs_zux5Z3Euvw2t6vWcg7ZVhMQarAIPp25/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Ecchi",
+        "Fantasy",
+        "Manga",
+        "Seinen"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "2.1",
+          "u": "?ch=2.1",
+          "d": "2026-09-06",
+          "images": 16
+        },
+        {
+          "n": "2.2",
+          "u": "?ch=2.2",
+          "d": "2026-09-06",
+          "images": 17
+        },
+        {
+          "n": "2.3",
+          "u": "?ch=2.3",
+          "d": "2026-09-06",
+          "images": 13
+        }
+      ],
+      "latest": {
+        "n": "2.3",
+        "u": "?ch=2.3",
+        "d": "2026-09-06"
+      },
+      "upd": "2026-12-12",
+      "total": 6
+    },
     {
       "title": "Yonige Seijo no Nidome no Kekkon",
       "link": "https://www.okomikyaki.top/2026/12/yonige-seijo-no-nidome-no-kekkon.html",
