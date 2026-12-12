@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1079,
+  "total": 1080,
   "series": [
+    {
+      "title": "Ore no Osananajimi ga Dekkkkaku Narisugita",
+      "link": "https://www.okomikyaki.top/2026/12/ore-no-osananajimi-ga-dekkkkaku-narisugita.html",
+      "slug": "ore-no-osananajimi-ga-dekkkkaku-narisugita",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhICFZpCO1a5PXCfcOg3AYJ8xGbOkYXsk5QSGBzIj8mSS8RK1nX2yFr99P9TLo9u-zEJ1Dq-AhhDP46892GRdzO2JE8KVJ647upPXiY0gixgo9MQK3AN_xAL9f-heONAdPpEjtpOSsp9wfdxvIg4V5GYAaLwEeD3aPjboBgK29aZpmKB23liEuXUXNGGwh3/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Slice of Life"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-08-05",
+          "images": 34
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-08-12",
+          "images": 31
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-10-29",
+          "images": 32
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-10-29"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "Ogamida-san wa Hetare-Gao ga Mitai",
       "link": "https://www.okomikyaki.top/2026/12/ogamida-san-wa-hetare-gao-ga-mitai.html",
