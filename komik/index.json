@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1075,
+  "total": 1076,
   "series": [
+    {
+      "title": "Mahou Shoujo x Haiboku Saiban",
+      "link": "https://www.okomikyaki.top/2026/12/mahou-shoujo-x-haiboku-saiban.html",
+      "slug": "mahou-shoujo-x-haiboku-saiban",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVWY1Mcnx_XJS92gD10F-zYIShFs8qSx4vLCgPJ-33Nsm-mSTKAuk-kxQcivuSPwUHQEkyRBqT6szNckanlE7QPrUBjGRdMpNQX5aDprAHgyCRZlZkLRSaJrZz08SVQxmqjugkmXrxbvqXNC7yBbuHI-aFXyPzQH1yRk31_3xrad4VB9CHhXoMaxkgLHjj/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Ecchi",
+        "Gender Bender",
+        "Magic",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-04-17",
+          "images": 39
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-06-08",
+          "images": 27
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-09-01",
+          "images": 26
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-09-01"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "Machigatta ko wo Mahou Shoujo ni Shite Shimatta",
       "link": "https://www.okomikyaki.top/2026/12/machigatta-ko-wo-mahou-shoujo-ni-shite-shimatta.html",
