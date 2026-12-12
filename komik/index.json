@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1001,
+  "total": 1002,
   "series": [
+    {
+      "title": "Kemuri no Mukou ni Koe ga Kikoeru",
+      "link": "https://www.okomikyaki.top/2026/12/kemuri-no-mukou-ni-koe-ga-kikoeru.html",
+      "slug": "kemuri-no-mukou-ni-koe-ga-kikoeru",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-RuuRglvKFZrx9q6Cpw9qblDuffvVpcsqt1_G1lCdDWwW2XM_3qMAzNajLVkjAJOZwJjHVxgYbqIzuAAaEngGft-Ud6W9YI-4enJA80XzHkotXrvqm4AwRS_dAWlfBsh0SH4Mk5DqqFycp0fCtqp32nRd6C-OzIaLZYcReqfw1xBi8Dxv1uzuuHQgA-p8/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Manga",
+        "Seinen",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-08-25",
+          "images": 32
+        },
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-08-25",
+          "images": 22
+        },
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-10-18",
+          "images": 29
+        }
+      ],
+      "latest": {
+        "n": 11,
+        "u": "?ch=11",
+        "d": "2026-10-18"
+      },
+      "upd": "2026-12-12",
+      "total": 11
+    },
     {
       "title": "Kamen Rider Kuuga",
       "link": "https://www.okomikyaki.top/2026/12/kamen-rider-kuuga.html",
