@@ -1,8 +1,49 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1023,
+  "total": 1024,
   "series": [
+    {
+      "title": "Sekkaku Nouka ni Tensei shitanode Yuusha wa Mezashimasen",
+      "link": "https://www.okomikyaki.top/2026/12/sekkaku-nouka-ni-tensei-shitanode-yuusha-wa-mezashimasen.html",
+      "slug": "sekkaku-nouka-ni-tensei-shitanode-yuusha-wa-mezashimasen",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcflDrk4b3KzRfHqeK7U8h1W89hbGvQLstORkJHAeRMFLsQTguI8CGwk_Z7aDpgD4v0Vlbuk_6RCKw5vBXOh8g_FU7UQhCbg23J_6ZpnztxYz3UDqK7oIwN8MPp4CyyFD7MyRTjHsOzJxkHJUDZhV2HDmqWlrWmi4irUoe30dJ798STujjAqaZv76AiS1F/s260/cover.jpg",
+      "labels": [
+        "Fantasy",
+        "Manga",
+        "Shounen"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "5.4",
+          "u": "?ch=5.4",
+          "d": "2026-08-07",
+          "images": 9
+        },
+        {
+          "n": "5.5",
+          "u": "?ch=5.5",
+          "d": "2026-08-07",
+          "images": 7
+        },
+        {
+          "n": "6.1",
+          "u": "?ch=6.1",
+          "d": "2026-08-07",
+          "images": 10
+        }
+      ],
+      "latest": {
+        "n": "6.1",
+        "u": "?ch=6.1",
+        "d": "2026-08-07"
+      },
+      "upd": "2026-12-12",
+      "total": 9
+    },
     {
       "title": "My Twin Stole My Place as His Wife",
       "link": "https://www.okomikyaki.top/2026/12/my-twin-stole-my-place-as-his-wife.html",
