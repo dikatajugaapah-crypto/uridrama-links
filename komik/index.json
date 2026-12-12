@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1071,
+  "total": 1072,
   "series": [
+    {
+      "title": "Human Table",
+      "link": "https://www.okomikyaki.top/2026/12/human-table.html",
+      "slug": "human-table",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHZWNN6IF9dl0DWx1T5NtIJ9TJ6MWE5A7y0jhNWGdHmQX3thttvVNOAdVf-r0Nd-Rd8BRS8OoaBqy3ibjAzRBJWfGXKxtjflXlcQeD0GhgD-vLogsl74AEGVkmZ5GyLcBPWuOOdpsHoNpjVdcuMB59JO5-ZsuijaujPgIOmpr_LeXrHJ-U4CI06s4qyu83/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Manhwa",
+        "Mystery",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-08-02",
+          "images": 67
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-08-02",
+          "images": 72
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-08-02",
+          "images": 69
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-08-02"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "Hoshikita Kirara wa Kiramekitai!",
       "link": "https://www.okomikyaki.top/2026/12/hoshikita-kirara-wa-kiramekitai.html",
