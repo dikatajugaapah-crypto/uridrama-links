@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1026,
+  "total": 1027,
   "series": [
+    {
+      "title": "The Academy's New Student Is the Hidden Disciple of a Legendary School",
+      "link": "https://www.okomikyaki.top/2026/12/the-academys-new-student-is-the-hidden-disciple-of-a-legendary-school.html",
+      "slug": "the-academys-new-student-is-the-hidden-disciple-of-a-legendary-school",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOqndyQsVHEQt4VxcyKePM1wX6qSnuEbV7uANbRdIxBRuRdYgZchIRXgizGkmzB_b2B3K2ydfPq4EmbzBRrvcmvZ1W3J86MDCL9sbSrdUNFs8AaY5vA5NtK9je0XZzb4Ln5roQOlgE3Avnq939_mJv02HZvjUBI6KFCDGWf58_5ffQmSsmnfQ2vNcwS1su/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Magic",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-11-24",
+          "images": 64
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-11-24",
+          "images": 64
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-11-24",
+          "images": 60
+        }
+      ],
+      "latest": {
+        "n": 9,
+        "u": "?ch=9",
+        "d": "2026-11-24"
+      },
+      "upd": "2026-12-12",
+      "total": 9
+    },
     {
       "title": "Slime Master-chan no VRMMO",
       "link": "https://www.okomikyaki.top/2026/12/slime-master-chan-no-vrmmo.html",
