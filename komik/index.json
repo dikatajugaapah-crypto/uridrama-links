@@ -1,8 +1,48 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1094,
+  "total": 1095,
   "series": [
+    {
+      "title": "TS Aruka-chan to Kinin Shimai no Nichijou",
+      "link": "https://www.okomikyaki.top/2026/12/ts-aruka-chan-to-kinin-shimai-no-nichijou.html",
+      "slug": "ts-aruka-chan-to-kinin-shimai-no-nichijou",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgelB4MKYl13Ss97uRNJxs4RUXtuZv1i4eOEUVM7uf25KCOgmZXsGaZkFskba0iwMMUZwcmDMZA-Jwzb6pxfpGzsAo11MOPb9zDgUuJXwqjUIRJ5fWYuEDHd5teJM1shS1LSPPVapV4hPXwUa2QliWZKJgj2CN2STUUobpVwkkSVhR2fGF1cass2zsZtkMt/s260/cover.jpg",
+      "labels": [
+        "Gender Bender",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "2",
+          "u": "?ch=2",
+          "d": "2026-07-08",
+          "images": 16
+        },
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-07-08",
+          "images": 14
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-11-07",
+          "images": 15
+        }
+      ],
+      "latest": {
+        "n": "4",
+        "u": "?ch=4",
+        "d": "2026-11-07"
+      },
+      "upd": "2026-12-12",
+      "total": 4
+    },
     {
       "title": "The Subcontractor’s Blueprint",
       "link": "https://www.okomikyaki.top/2026/12/the-subcontractors-blueprint.html",
