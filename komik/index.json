@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1066,
+  "total": 1067,
   "series": [
+    {
+      "title": "Deochi Mitaina Settei wo Fuyo Shite Kuru Henshuu no Aira-senpai",
+      "link": "https://www.okomikyaki.top/2026/12/deochi-mitaina-settei-wo-fuyo-shite-kuru-henshuu-no-aira-senpai.html",
+      "slug": "deochi-mitaina-settei-wo-fuyo-shite-kuru-henshuu-no-aira-senpai",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisGt__cQFSJ4U2oAW3x2EERVf2JYMt0ZUwzrTEdzx33mj939lTgWSESPVrk2OXGMdRJyYDxO8kJxeIpNTI9Uo38sh7ngefDGId-au0frNQQLcGBxm4kE40WCylJ1wpeF6OaeLUbWzAHc2uDd5xkTkc8iUPCnlmFzhh_hswUDdAxnIccFeydouNucW-YCsP/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Slice of Life"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-09-18",
+          "images": 30
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-11-12",
+          "images": 30
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-11-12",
+          "images": 31
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-11-12"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "Cool na Eikoku Bishoujo wa Orenchi ni Homestay Shitairashii",
       "link": "https://www.okomikyaki.top/2026/12/cool-na-eikoku-bishoujo-wa-orenchi-ni-homestay-shitairashii.html",
