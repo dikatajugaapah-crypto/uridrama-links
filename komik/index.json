@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1035,
+  "total": 1036,
   "series": [
+    {
+      "title": "Seishun Matching Appli",
+      "link": "https://www.okomikyaki.top/2026/12/seishun-matching-appli.html",
+      "slug": "seishun-matching-appli",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMekhInRO9SK8fpYNDQ7EmB2tl9FmAmpxbSsiKQ7rc4maRIp5YG9YLfVrbIYfFJ3HJeqc9st8RMySm9kQhr3TRSUEq5eQ1YnzAfm7V7o5LZXj40GPgqvwST4QRaYc2XyEJPNWFiiziUxSSPnxFv4Sw_CKomMxMesy5oOV91yex1BF2pEIAP3M4MDGWeVH/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-12-07",
+          "images": 27
+        },
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-12-11",
+          "images": 17
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-12-11",
+          "images": 27
+        }
+      ],
+      "latest": {
+        "n": 12,
+        "u": "?ch=12",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-12",
+      "total": 12
+    },
     {
       "title": "Saenai Ossan, Jitsu wa Saikyou",
       "link": "https://www.okomikyaki.top/2026/12/saenai-ossan-jitsu-wa-saikyou.html",
