@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1065,
+  "total": 1066,
   "series": [
+    {
+      "title": "Cool na Eikoku Bishoujo wa Orenchi ni Homestay Shitairashii",
+      "link": "https://www.okomikyaki.top/2026/12/cool-na-eikoku-bishoujo-wa-orenchi-ni-homestay-shitairashii.html",
+      "slug": "cool-na-eikoku-bishoujo-wa-orenchi-ni-homestay-shitairashii",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh5xjQmqLd1wNqWRwGKYDeXHXwSCXI8YNWUkPtLM464r2Zat3p1MBNWyZwb1zuQBROC9cMoHQcbvPsDFX8-YE89IxvkBuaGlcySJjq3PjqBD_eiv6oMp02D9EKJese20GFSvrgwVDhpLu3kvXUH9H_lJM0mMZzpj_D2OxR3iZ1jqMUOnP3JAsvM_neGG6I/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Slice of Life"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-10-17",
+          "images": 28
+        },
+        {
+          "n": "3.5",
+          "u": "?ch=3.5",
+          "d": "2026-11-15",
+          "images": 1
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-11-20",
+          "images": 26
+        }
+      ],
+      "latest": {
+        "n": "4",
+        "u": "?ch=4",
+        "d": "2026-11-20"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "Class no Tenshi ni Kokutta Kekka",
       "link": "https://www.okomikyaki.top/2026/12/class-no-tenshi-ni-kokutta-kekka.html",
