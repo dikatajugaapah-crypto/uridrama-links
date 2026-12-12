@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1032,
+  "total": 1033,
   "series": [
+    {
+      "title": "Hakkou Shounen no Shiawase na Majutsu Kakumei",
+      "link": "https://www.okomikyaki.top/2026/12/hakkou-shounen-no-shiawase-na-majutsu-kakumei.html",
+      "slug": "hakkou-shounen-no-shiawase-na-majutsu-kakumei",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMW9qFCaPNycYxCuLIWflqnAiaf1ML8KVxkRS-Wsj4N8kKHsCcoSha7xLaj1ivxP7JKULayxqum68MtGaums5lcavi9hGI3QrEsymnt7D8wh7zkTT40dB1E1nOYQDO3lFBlN7ahUeFxes0s1rGAF5jO2Ee0DNSqe9h0FCY6ma1y2iguLCb9gHuBlqJmhPQ/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Magic",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-08-19",
+          "images": 13
+        },
+        {
+          "n": "4.5",
+          "u": "?ch=4.5",
+          "d": "2026-08-20",
+          "images": 13
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-08-21",
+          "images": 12
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-08-21"
+      },
+      "upd": "2026-12-12",
+      "total": 8
+    },
     {
       "title": "After the Possessor Left",
       "link": "https://www.okomikyaki.top/2026/12/after-the-possessor-left.html",
