@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1095,
+  "total": 1096,
   "series": [
+    {
+      "title": "Akuyaku Reijou Gloria von Caldwell no Danzai to Fukushuu",
+      "link": "https://www.okomikyaki.top/2026/12/akuyaku-reijou-gloria-von-caldwell-no-danzai-to-fukushuu.html",
+      "slug": "akuyaku-reijou-gloria-von-caldwell-no-danzai-to-fukushuu",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJXJax2uU2EsR0Y9nCpzFCAcazTBZ6GeN1mtVUMEmAZ-3d5IR6W3WGSreGd-klWdy-0flOLhh0U4JJJHl1h8YWVpeeWb5aUxTU9VtUlUNzAVk_SvTzfWFQ2ZvWB-6gc3tZPZPqAsHBZ3G7CaL94w1RgsNkEBkx-X68YCMtF6I38U_Z9Df1Rlu_n6BMEOM5/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "1",
+          "u": "?ch=1",
+          "d": "2026-07-21",
+          "images": 36
+        },
+        {
+          "n": "2",
+          "u": "?ch=2",
+          "d": "2026-07-21",
+          "images": 27
+        },
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-07-23",
+          "images": 24
+        }
+      ],
+      "latest": {
+        "n": "3",
+        "u": "?ch=3",
+        "d": "2026-07-23"
+      },
+      "upd": "2026-12-12",
+      "total": 3
+    },
     {
       "title": "TS Aruka-chan to Kinin Shimai no Nichijou",
       "link": "https://www.okomikyaki.top/2026/12/ts-aruka-chan-to-kinin-shimai-no-nichijou.html",
