@@ -1,8 +1,49 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1093,
+  "total": 1094,
   "series": [
+    {
+      "title": "The Subcontractor’s Blueprint",
+      "link": "https://www.okomikyaki.top/2026/12/the-subcontractors-blueprint.html",
+      "slug": "the-subcontractors-blueprint",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhu3VXtql6GSGnnwRIRHcuY7Gig9CLlFl2_-ubMFAjpA6Uq1hLgETNKbuvpHfp8mjwvqk_yCqD5LMwn2-G_PBLRvCcsEVQocj3c9BqCo3Tg3K6da-Br2DPfdKU20J8jG_M6lqEi8I7UXWtVlYfAG3Sfo6N9LTzv7HAu1-RC7g8JTnWGGHOnwhpr_rxOwDT9/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": "2",
+          "u": "?ch=2",
+          "d": "2026-11-12",
+          "images": 27
+        },
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-11-19",
+          "images": 24
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-11-26",
+          "images": 24
+        }
+      ],
+      "latest": {
+        "n": "4",
+        "u": "?ch=4",
+        "d": "2026-11-26"
+      },
+      "upd": "2026-12-12",
+      "total": 4
+    },
     {
       "title": "Sumisaka-san Mousouchu!",
       "link": "https://www.okomikyaki.top/2026/12/sumisaka-san-mousouchu.html",
