@@ -1,8 +1,53 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1007,
+  "total": 1008,
   "series": [
+    {
+      "title": "Real demo Shiawase ni Shitekudasai ne",
+      "link": "https://www.okomikyaki.top/2026/12/real-demo-shiawase-ni-shitekudasai-ne.html",
+      "slug": "real-demo-shiawase-ni-shitekudasai-ne",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnldIQWwSGveGiMlc6twQLE1i3e0wfgp2J5xVQ1NpAeTCDjGRnZ51UcRbZdTYmf-xQkgkNgAP3yhn1aQWZa6RrH8zO88uBKTjHTJWKtc1eEbQHZuVIoxHLXtaMyR3OAl-9uRHORXp_7K3ZrMhggGj6jV4KJrC1uGK0AB-b8-04u2swYmrP3aAXuYuVKGgV/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Manga",
+        "Romance",
+        "Yuri"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-09-08",
+          "images": 33
+        },
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-09-08",
+          "images": 24
+        },
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-10-17",
+          "images": 38
+        }
+      ],
+      "latest": {
+        "n": 11,
+        "u": "?ch=11",
+        "d": "2026-10-17"
+      },
+      "upd": "2026-12-12",
+      "total": 12
+    },
     {
       "title": "Ore wa Gimai ni Uso wo Tsuku: Chi no Tsunaganai Imouto wo Ore ga Hikitoru Koto ni Shita",
       "link": "https://www.okomikyaki.top/2026/12/ore-wa-gimai-ni-uso-wo-tsuku-chi-no-tsunaganai-imouto-wo-ore-ga-hikitoru-koto-ni-shita.html",
