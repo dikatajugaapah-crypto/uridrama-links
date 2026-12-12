@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1058,
+  "total": 1059,
   "series": [
+    {
+      "title": "The Saint Who Blooms Beyond Time",
+      "link": "https://www.okomikyaki.top/2026/12/the-saint-who-blooms-beyond-time.html",
+      "slug": "the-saint-who-blooms-beyond-time",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiMCy4URmt3qwaoc8rnFHz2ISSo1CYbN0H17DRDDTjLOiPG6ZTADlMDFrxPQrLOmy04vK1Pgolh8CSZvkcbCavdCLUKqo3C6Pe11P7AJikSP0sopb9fEaRT164sg696TQi_ZNJxr7MKV-6GiLalAurOyhhU8hy0C_vud2-TbVX1TzNaAU7hndMfsSQI145/s260/cover.jpg",
+      "labels": [
+        "Fantasy",
+        "Manhwa",
+        "Shoujo",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 4,
+          "u": "?ch=4",
+          "d": "2026-08-02",
+          "images": 63
+        },
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-08-02",
+          "images": 62
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-08-02",
+          "images": 64
+        }
+      ],
+      "latest": {
+        "n": 6,
+        "u": "?ch=6",
+        "d": "2026-08-02"
+      },
+      "upd": "2026-12-12",
+      "total": 6
+    },
     {
       "title": "Shujinkou-sama no Imouto ni Aisarete Iru Kedo, Shikkari Yandere",
       "link": "https://www.okomikyaki.top/2026/12/shujinkou-sama-no-imouto-ni-aisarete-iru-kedo-shikkari-yandere.html",
