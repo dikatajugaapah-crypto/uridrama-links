@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1021,
+  "total": 1022,
   "series": [
+    {
+      "title": "Misuterareta Trap Master no Nariagari",
+      "link": "https://www.okomikyaki.top/2026/12/misuterareta-trap-master-no-nariagari.html",
+      "slug": "misuterareta-trap-master-no-nariagari",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAwLRkgy4-nZqotHocqicWpUe_z7UYPAGk3BRczZEmq8vKS0iTpbFT6w2E8YSRsxhABsjVuhKAUnM2bFpvxLPT12pjprn-ua5BNgU6g79subzusDHgot7CkJTUFeKhO0sssgcwT9LP-U_Wi2SISxbsNAG3rLl3Ymz1RwIMuZupLf2XywNQDN7Q-0F9GRDW/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-10-11",
+          "images": 33
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-11-05",
+          "images": 34
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-11-27",
+          "images": 33
+        }
+      ],
+      "latest": {
+        "n": 9,
+        "u": "?ch=9",
+        "d": "2026-11-27"
+      },
+      "upd": "2026-12-12",
+      "total": 9
+    },
     {
       "title": "Juumonji-kun shika mienai!!",
       "link": "https://www.okomikyaki.top/2026/12/juumonji-kun-shika-mienai.html",
