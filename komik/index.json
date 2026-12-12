@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1073,
+  "total": 1074,
   "series": [
+    {
+      "title": "Kokou na Kanojo to, Kanojo no Heya de Shiteru Koto",
+      "link": "https://www.okomikyaki.top/2026/12/kokou-na-kanojo-to-kanojo-no-heya-de-shiteru-koto.html",
+      "slug": "kokou-na-kanojo-to-kanojo-no-heya-de-shiteru-koto",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxpVKhrZHJrFNJ0w0ea3J5Xdfl1K6i0eVnVWal1fOH1-ytCP_vvUHlAG-E6cbgVOiLr2dWC9aHKhrBIo4VSukKrr1XN95f0Bv6aHDVpST3SiPQzd64n50EoasHjdIMX7E9RsFWjWFLya3BOsw4ak7QUa1y0xu4SR1VML_C4F1wztBHnbr2-fab2Z_B5oHZ/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Manga",
+        "Romance",
+        "School Life"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-09-12",
+          "images": 40
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-10-07",
+          "images": 36
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-10-29",
+          "images": 36
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-10-29"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "Kaijuu 8-gou: Relax",
       "link": "https://www.okomikyaki.top/2026/12/kaijuu-8-gou-relax.html",
