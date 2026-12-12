@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1078,
+  "total": 1079,
   "series": [
+    {
+      "title": "Ogamida-san wa Hetare-Gao ga Mitai",
+      "link": "https://www.okomikyaki.top/2026/12/ogamida-san-wa-hetare-gao-ga-mitai.html",
+      "slug": "ogamida-san-wa-hetare-gao-ga-mitai",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyywoshIZqU9wEW1RqWbuzAQICeJAzX_yNDu2kQ7Aa5DYr6I67INjHJ1FJH7kOyt5pxX0oe-cGW6R9yk9S6rrd1xSp3Z_L1qQBcXdiGeolAm_5lVhDih6qUHDyg_9Y67-vSBBtICVxPWVXTl4hAXOS4q6qfU2Q7sYyMDlAgxXlHCAEm2iEqpIg6caNFMjR/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Manga",
+        "Romance",
+        "Slice of Life"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-09-13",
+          "images": 17
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-09-16",
+          "images": 18
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-11-20",
+          "images": 17
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-11-20"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "Minikui Orc no Gyakushuu - Doujin Eroge no Kichiku Koutaishi ni Tensei Shita mo Otoko no Junan",
       "link": "https://www.okomikyaki.top/2026/12/minikui-orc-no-gyakushuu-doujin-eroge-no-kichiku-koutaishi-ni-tensei-shita-mo-otoko-no-junan.html",
