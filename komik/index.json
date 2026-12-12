@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1060,
+  "total": 1061,
   "series": [
+    {
+      "title": "Yonige Seijo no Nidome no Kekkon",
+      "link": "https://www.okomikyaki.top/2026/12/yonige-seijo-no-nidome-no-kekkon.html",
+      "slug": "yonige-seijo-no-nidome-no-kekkon",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGDq0x7k3Ct9rlpqCb8OGhsb-5aGhzh5bkE5I61nDDEw4I5UAyV84pvYmVrEreboXR9T-lYxdc6BLoQB8ESWPdSPE8Dc7H4T3QEuPms5qIWpXSayx2qEgHGgUjfAwSYHhntE9Gu6awmW4Ay1Ny0QgnIwg3L2XXpLMG8L0EcSyP8pS0xQ2pqHKXDG_Q9sjv/s260/cover.jpg",
+      "labels": [
+        "Fantasy",
+        "Manga",
+        "Romance",
+        "Seinen"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "3.1",
+          "u": "?ch=3.1",
+          "d": "2026-07-09",
+          "images": 22
+        },
+        {
+          "n": "3.2",
+          "u": "?ch=3.2",
+          "d": "2026-09-14",
+          "images": 20
+        },
+        {
+          "n": "4.1",
+          "u": "?ch=4.1",
+          "d": "2026-09-14",
+          "images": 15
+        }
+      ],
+      "latest": {
+        "n": "4.1",
+        "u": "?ch=4.1",
+        "d": "2026-09-14"
+      },
+      "upd": "2026-12-12",
+      "total": 6
+    },
     {
       "title": "Yoimiya Nagi ga Mane ni Yashoku wo Tsukuru Wake",
       "link": "https://www.okomikyaki.top/2026/12/yoimiya-nagi-ga-mane-ni-yashoku-wo-tsukuru-wake.html",
