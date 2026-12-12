@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1011,
+  "total": 1012,
   "series": [
+    {
+      "title": "Isekai Tensei Reijou Shuppon Suru",
+      "link": "https://www.okomikyaki.top/2026/12/isekai-tensei-reijou-shuppon-suru.html",
+      "slug": "isekai-tensei-reijou-shuppon-suru",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivVE9tnEa_EydwnEjYB5xEJi7zCiU_6PtKn_pjFKaWurvy1pdXBSNi6PlEslDlgxZyel4GfGR6U9Evj_BSmllVEtPB6K9xcE6IP6YkRP8bSvrX_J7-81TAdCP5l1qG45SGdpmqc8cxowj5uid4Q2X4djKtRycdfYjam1LmGUqlIwr27hzdocL7fFs-7q9a/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Manga",
+        "Romance",
+        "Shoujo",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-08-06",
+          "images": 26
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-08-10",
+          "images": 30
+        },
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-08-20",
+          "images": 25
+        }
+      ],
+      "latest": {
+        "n": 10,
+        "u": "?ch=10",
+        "d": "2026-08-20"
+      },
+      "upd": "2026-12-12",
+      "total": 10
+    },
     {
       "title": "I'm a Condemned Witch But I'm Being Loved After My Regression",
       "link": "https://www.okomikyaki.top/2026/12/im-a-condemned-witch-but-im-being-loved-after-my-regression.html",
