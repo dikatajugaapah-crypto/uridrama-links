@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1050,
+  "total": 1051,
   "series": [
+    {
+      "title": "How to Love Ma Do-Ae",
+      "link": "https://www.okomikyaki.top/2026/12/how-to-love-ma-do-ae.html",
+      "slug": "how-to-love-ma-do-ae",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRuFlqfjDu7B2Mukdq0N3Y3sNJCpDVGW6rOkJ27jfERKAaLPhq2WrwGHtdAP_PH382rzCsyL5OtGWGVEOvHXgV7hfV6Wu2jpGwMnm3NzlaV6oP68hwRFyV64Wtc5WQbQvwZER51Y9Pid81dwlx9QE2RPfsSp9ZTNDMc2rKoLy53_TDUNzv9xlsKbqKny_7/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Josei",
+        "Manhwa",
+        "Psychological",
+        "Romance",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 4,
+          "u": "?ch=4",
+          "d": "2026-06-02",
+          "images": 67
+        },
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-06-02",
+          "images": 80
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-06-03",
+          "images": 80
+        }
+      ],
+      "latest": {
+        "n": 6,
+        "u": "?ch=6",
+        "d": "2026-06-03"
+      },
+      "upd": "2026-12-12",
+      "total": 6
+    },
     {
       "title": "Hissatsu Reijou Liese ~Tensei Shita Saikyou no Koroshiya wa, Yami wo Matou Akuyaku Reijou to Naru~",
       "link": "https://www.okomikyaki.top/2026/12/hissatsu-reijou-liese-tensei-shita-saikyou-no-koroshiya-wa-yami-wo-matou-akuyaku-reijou-to-naru.html",
