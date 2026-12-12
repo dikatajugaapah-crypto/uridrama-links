@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1069,
+  "total": 1070,
   "series": [
+    {
+      "title": "Guild no Uketsuke-jou Lilina-san wa Ore ni Dake Tsumetai",
+      "link": "https://www.okomikyaki.top/2026/12/guild-no-uketsuke-jou-lilina-san-wa-ore-ni-dake-tsumetai.html",
+      "slug": "guild-no-uketsuke-jou-lilina-san-wa-ore-ni-dake-tsumetai",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqvlLkkME-G6aw2N_bxrmBzPtbh1Orwh5GVMnVH2iaCCrS0ZJhnTnEOa--3_9GA4fcPjDOChZrtEfSUQWVNFb6ueD6FW1ITMV6WYix8DtbDeXYg29gUDfBp0NcEflfjb0qDUmX288xclaXlIm3WRgRJ7X1zKkYXCnYJO6GsvtEprDp6IZe84j_iCB2ac7f/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Manga",
+        "Romance",
+        "Shounen"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "3.1",
+          "u": "?ch=3.1",
+          "d": "2026-11-10",
+          "images": 17
+        },
+        {
+          "n": "3.2",
+          "u": "?ch=3.2",
+          "d": "2026-11-24",
+          "images": 11
+        },
+        {
+          "n": "4.1",
+          "u": "?ch=4.1",
+          "d": "2026-12-08",
+          "images": 17
+        }
+      ],
+      "latest": {
+        "n": "4.1",
+        "u": "?ch=4.1",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-12",
+      "total": 6
+    },
     {
       "title": "Don't Act Like We're Strangers",
       "link": "https://www.okomikyaki.top/2026/12/dont-act-like-were-strangers.html",
