@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1038,
+  "total": 1039,
   "series": [
+    {
+      "title": "Hiiragi-chan to Tomikawa-chan",
+      "link": "https://www.okomikyaki.top/2026/12/hiiragi-chan-to-tomikawa-chan.html",
+      "slug": "hiiragi-chan-to-tomikawa-chan",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHfNf9E7vXiGhP7QrmqiUNgDa0nWq2882XNn8Y40DwSLSTySIqw5uHhm6DBGBJ8rc92HEUEYHzX6mrEaJQYdFzMH14aP6OnWNiJD2NkBggDKOHaP5gVFE-Mau6OCXVOJBPVHVIsow6PChx1KsAy-K9YMPWUuQMQybfnBvVC0Bs8tzRutsNv5Z1AMZic2w_/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Psychological",
+        "Slice of Life",
+        "Yuri"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-09-04",
+          "images": 3
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-09-05",
+          "images": 3
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-09-05",
+          "images": 3
+        }
+      ],
+      "latest": {
+        "n": 7,
+        "u": "?ch=7",
+        "d": "2026-09-05"
+      },
+      "upd": "2026-12-12",
+      "total": 7
+    },
     {
       "title": "Cool na Doukyuusei no 10 Nengo",
       "link": "https://www.okomikyaki.top/2026/12/cool-na-doukyuusei-no-10-nengo.html",
