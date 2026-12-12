@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1055,
+  "total": 1056,
   "series": [
+    {
+      "title": "Saijaku to Yobareta Kentoushi no Game Chisiki musou",
+      "link": "https://www.okomikyaki.top/2026/12/saijaku-to-yobareta-kentoushi-no-game-chisiki-musou.html",
+      "slug": "saijaku-to-yobareta-kentoushi-no-game-chisiki-musou",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFOLVNN--7uUC6S5OqSsii6Iu1XtQ77aXN7zElmhNLOj2L8hQ1_JwjQTQLLNQPUUyuwwHdcCf-oHgtNQlYqUFm2_4I9KOHEfDOqqht0dl1ocHXyVk0uJB9hnvAIDtTNgFXCXa4tqAxeCvw6AFSiCwjwk6H2WmcAq0hJ7MNlj0DEcP2P9ETz_zxmUZw0s_z/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-09-01",
+          "images": 26
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-11-06",
+          "images": 28
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-11-10",
+          "images": 16
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-11-10"
+      },
+      "upd": "2026-12-12",
+      "total": 6
+    },
     {
       "title": "Okitsune-sama ni Onegai! ~Haison ni Nokotteta Kami-sama ga Fantasy-ka Shita Gendaishakai ni Hourikomaretara Saikyou Datta~",
       "link": "https://www.okomikyaki.top/2026/12/okitsune-sama-ni-onegai-haison-ni-nokotteta-kami-sama-ga-fantasy-ka-shita-gendaishakai-ni-hourikomaretara-saikyou-datta.html",
