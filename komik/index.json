@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1103,
+  "total": 1104,
   "series": [
+    {
+      "title": "Maou-sama, Re Re Revenge!",
+      "link": "https://www.okomikyaki.top/2026/12/maou-sama-re-re-revenge.html",
+      "slug": "maou-sama-re-re-revenge",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCl0TiT5D2tiJEDAcad4dIG7GovFAaHfEbilOKn5xYlEyvNSbSqpNPmfEQT7ktnu4nqveu9Rm9-ydfnsz7aB586Lv-XnRE5FAM5jNj3FEozd6JXV-p7RPtT2GqUsPGlKq1LS_PXndaGHUhSiS3lItXZ4bAFo3kP2RQqLcLfu34_fCWdKS0CiCh0x_VQwXW/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Gender Bender",
+        "Isekai",
+        "Manga",
+        "Romance"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "1",
+          "u": "?ch=1",
+          "d": "2026-06-30",
+          "images": 36
+        },
+        {
+          "n": "2",
+          "u": "?ch=2",
+          "d": "2026-06-30",
+          "images": 29
+        },
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-07-01",
+          "images": 21
+        }
+      ],
+      "latest": {
+        "n": "3",
+        "u": "?ch=3",
+        "d": "2026-07-01"
+      },
+      "upd": "2026-12-12",
+      "total": 3
+    },
     {
       "title": "Kyoukai no Melody",
       "link": "https://www.okomikyaki.top/2026/12/kyoukai-no-melody.html",
