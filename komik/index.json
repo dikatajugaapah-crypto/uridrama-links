@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1102,
+  "total": 1103,
   "series": [
+    {
+      "title": "Kyoukai no Melody",
+      "link": "https://www.okomikyaki.top/2026/12/kyoukai-no-melody.html",
+      "slug": "kyoukai-no-melody",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSrwcFbmrFkToRVKYG7E1kgr0No8LpkliUQuEUJdlbzNRUYinRpKurGTnneXW4eZOCzwYOLG9S2P6Vb4I3YG5ijdUDeJ9qmy9IjsXponl-o86IqmEjZAj7QuIKy6jXPLtzr1QSaPHw5ogrcCHU1mXYn8J9uHnluUInyK4veL7Ps0eDlGBKr1o8Oq3Ur9EH/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Manga",
+        "Music",
+        "School Life",
+        "Seinen"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "1",
+          "u": "?ch=1",
+          "d": "2026-07-27",
+          "images": 36
+        },
+        {
+          "n": "2",
+          "u": "?ch=2",
+          "d": "2026-08-05",
+          "images": 33
+        },
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-08-10",
+          "images": 13
+        }
+      ],
+      "latest": {
+        "n": "3",
+        "u": "?ch=3",
+        "d": "2026-08-10"
+      },
+      "upd": "2026-12-12",
+      "total": 3
+    },
     {
       "title": "Koke kara Hajimaru Isekai Life",
       "link": "https://www.okomikyaki.top/2026/12/koke-kara-hajimaru-isekai-life.html",
