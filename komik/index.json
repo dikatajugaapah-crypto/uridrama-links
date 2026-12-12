@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1027,
+  "total": 1028,
   "series": [
+    {
+      "title": "The Timing of Falling in Love",
+      "link": "https://www.okomikyaki.top/2026/12/the-timing-of-falling-in-love.html",
+      "slug": "the-timing-of-falling-in-love",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrR46cjbXdNjwjcYLqrr9BcLsnXuQC6-1LLH5Vq_sxaTGTXZcTcw0lSIQvA4LhTsmFKux64Y-kbULjyXV8f7cV12RgyadDuDfjpfom-f5DdkvNjSaabR6DIIXzy4bLq5P7JclZQylOcuuOw_cinxOSdD71B_APK0G6o0qkWBBJPESJTIvkuBtFcV7BXCGF/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manhwa",
+        "Romance",
+        "Shoujo",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-08-01",
+          "images": 32
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-08-01",
+          "images": 53
+        },
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-08-04",
+          "images": 54
+        }
+      ],
+      "latest": {
+        "n": 10,
+        "u": "?ch=10",
+        "d": "2026-08-04"
+      },
+      "upd": "2026-12-12",
+      "total": 10
+    },
     {
       "title": "The Academy's New Student Is the Hidden Disciple of a Legendary School",
       "link": "https://www.okomikyaki.top/2026/12/the-academys-new-student-is-the-hidden-disciple-of-a-legendary-school.html",
