@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1005,
+  "total": 1006,
   "series": [
+    {
+      "title": "Ore wa Benkyo ga Shitai Dake Nanoni",
+      "link": "https://www.okomikyaki.top/2026/12/ore-wa-benkyo-ga-shitai-dake-nanoni.html",
+      "slug": "ore-wa-benkyo-ga-shitai-dake-nanoni",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRJa9IQJdF6n48kJpV8Zs0XWMYxc2FD8LR7ErvSNMvovjyCfEpvoF4vYvvt0ddzpz_gCz4dvEajW_Dz1fYfz2SKS2BPrlfXdMLhI7ND0Kf_wFx-m0bQe9fjF978uRJRkAdlwrvcvkFTFPx-oDuHpRN3PsK3EbVUA9L-mWQJ09pkMNdozsIdNUDnPT5IsxF/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "School Life"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-11-23",
+          "images": 20
+        },
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-11-29",
+          "images": 20
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-12-07",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 12,
+        "u": "?ch=12",
+        "d": "2026-12-07"
+      },
+      "upd": "2026-12-12",
+      "total": 12
+    },
     {
       "title": "Neko to Ryuu",
       "link": "https://www.okomikyaki.top/2026/12/neko-to-ryuu.html",
