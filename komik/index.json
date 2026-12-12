@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1028,
+  "total": 1029,
   "series": [
+    {
+      "title": "The Wizard's Notes",
+      "link": "https://www.okomikyaki.top/2026/12/the-wizards-notes.html",
+      "slug": "the-wizards-notes",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCTvX3Y3_QkvOSCxJWqxYKF0C8M75I-Aw6g3LrS2uvXPnM3NKIfaVKqeU20z_bd-ytStGgTweyhKNbDZDinCRIN_x0Tn4j0cI4WNuFv-MyDPpk3mwleFUfillP4_tIw3QYZV4cdKt5ixqCLlKczuksbjpgA_a1SzR47nOElkP3V-ycTUcBpPx-kTYfTNAi/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manhwa",
+        "Shounen",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-11-16",
+          "images": 88
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-11-27",
+          "images": 96
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-12-04",
+          "images": 93
+        }
+      ],
+      "latest": {
+        "n": 9,
+        "u": "?ch=9",
+        "d": "2026-12-04"
+      },
+      "upd": "2026-12-12",
+      "total": 9
+    },
     {
       "title": "The Timing of Falling in Love",
       "link": "https://www.okomikyaki.top/2026/12/the-timing-of-falling-in-love.html",
