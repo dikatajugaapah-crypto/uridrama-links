@@ -1,8 +1,53 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1033,
+  "total": 1034,
   "series": [
+    {
+      "title": "Isekai Ni Kitakedo, Seikatsu Maho Shika Tsukaemasen",
+      "link": "https://www.okomikyaki.top/2026/12/isekai-ni-kitakedo-seikatsu-maho-shika-tsukaemasen.html",
+      "slug": "isekai-ni-kitakedo-seikatsu-maho-shika-tsukaemasen",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhp-aihjqGwIBAJ4JMA3uRRaQB9Eeu3YgYePS7SjOAb98xxFNPIKQ0G3UMCNv5ML2uOa7fWOtdHMlhWUTj-vl1qgUTpIstkM9ZMLLau1aHYlp3-2eKkxOslT0P1PQ7By_KNOx9Rfeq7ZJyPrFLfjEh3s3UDBCn9UKbD-eWk71YhXG3G4kDuxcjtVCmYKzZH/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Isekai",
+        "Manga",
+        "Reincarnation",
+        "School Life",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-08-08",
+          "images": 35
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-08-08",
+          "images": 30
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-08-08",
+          "images": 31
+        }
+      ],
+      "latest": {
+        "n": 8,
+        "u": "?ch=8",
+        "d": "2026-08-08"
+      },
+      "upd": "2026-12-12",
+      "total": 8
+    },
     {
       "title": "Hakkou Shounen no Shiawase na Majutsu Kakumei",
       "link": "https://www.okomikyaki.top/2026/12/hakkou-shounen-no-shiawase-na-majutsu-kakumei.html",
