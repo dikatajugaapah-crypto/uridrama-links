@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1029,
+  "total": 1030,
   "series": [
+    {
+      "title": "Tomodachi to Koibito, Docchi ga Daiji nano?",
+      "link": "https://www.okomikyaki.top/2026/12/tomodachi-to-koibito-docchi-ga-daiji-nano.html",
+      "slug": "tomodachi-to-koibito-docchi-ga-daiji-nano",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcyQbtO2nQ_WkL53jI_K7wEuvk_0H0v187yvd-HC1VxUFMhooMhp16MX9d1Ingvj5hmYRMIrAU7-4z8YUVvXbp6iZ8oqrsg0yQ4VIYBXJFZT2-bhyiGT0yD-bo_TkisB5mdyp6ekbnOR9ofXMu0DW5i8Y_qsQgZ_-elg7iKWiZ0LkUfFVWUgIJ0mGgYawB/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Cooking",
+        "Manga",
+        "Romance",
+        "Slice of Life"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-10-10",
+          "images": 15
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-11-06",
+          "images": 19
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-11-14",
+          "images": 21
+        }
+      ],
+      "latest": {
+        "n": 9,
+        "u": "?ch=9",
+        "d": "2026-11-14"
+      },
+      "upd": "2026-12-12",
+      "total": 9
+    },
     {
       "title": "The Wizard's Notes",
       "link": "https://www.okomikyaki.top/2026/12/the-wizards-notes.html",
