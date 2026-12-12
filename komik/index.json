@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1098,
+  "total": 1099,
   "series": [
+    {
+      "title": "Game Kaishi Mae ni Shini Mob Akuyaku Ouji ni Tensei shita Ore",
+      "link": "https://www.okomikyaki.top/2026/12/game-kaishi-mae-ni-shini-mob-akuyaku-ouji-ni-tensei-shita-ore.html",
+      "slug": "game-kaishi-mae-ni-shini-mob-akuyaku-ouji-ni-tensei-shita-ore",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJoUnTyegtQULD2f_WIvWhypXGyc2B54Dfnq-Zt_uB_aZffCVf6T4jnWip39fUkIWVRydLHHWDDeBZEhxK9LmjQRMKtLoR1fWbsrc-Si4BV-YcquHyHtuQl_QsP3IJmaDlILREX_i1CqhmM7KvcyYfw-_Ck6ht684Fcks-9gJcWhwpPpMRO27HvHCJdnoN/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "1",
+          "u": "?ch=1",
+          "d": "2026-06-29",
+          "images": 68
+        },
+        {
+          "n": "2",
+          "u": "?ch=2",
+          "d": "2026-07-08",
+          "images": 30
+        },
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-07-19",
+          "images": 22
+        }
+      ],
+      "latest": {
+        "n": "3",
+        "u": "?ch=3",
+        "d": "2026-07-19"
+      },
+      "upd": "2026-12-12",
+      "total": 3
+    },
     {
       "title": "Doutei Dakedo Akuyaku Kizoku ni Tensei Shitanode Harem wo Tsukuru... Hazu Datta no ni Nazeka Sekai wo Sukuu Seijin ni Nattemashita (Namida)",
       "link": "https://www.okomikyaki.top/2026/12/doutei-dakedo-akuyaku-kizoku-ni-tensei-shitanode-harem-wo-tsukuru-hazu-datta-no-ni-nazeka-sekai-wo-sukuu-seijin-ni-nattemashita-namida.html",
