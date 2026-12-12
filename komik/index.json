@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1017,
+  "total": 1018,
   "series": [
+    {
+      "title": "You Are at the End of the Downfall",
+      "link": "https://www.okomikyaki.top/2026/12/you-are-at-the-end-of-the-downfall.html",
+      "slug": "you-are-at-the-end-of-the-downfall",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimet0E8aVYBwBz9cTzOkL056ElXKr4d7ZA24H0Xwg5F-5xi7wFBC8EVi74QU2iDYcGyJWLXu2uSoUagWw_mjVyGPp7wDhKf2O54728cMSGaGiTNd6dcoJ7aGyTsA5tQV6W6l8xmR2RIFfalHoC9VQwALYaZP1fm48sm7S6to6LGtvAySr_eDS8vmI2WEXy/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Josei",
+        "Manhwa",
+        "Romance",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-06-08",
+          "images": 49
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-06-18",
+          "images": 54
+        },
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-06-22",
+          "images": 51
+        }
+      ],
+      "latest": {
+        "n": 10,
+        "u": "?ch=10",
+        "d": "2026-06-22"
+      },
+      "upd": "2026-12-12",
+      "total": 10
+    },
     {
       "title": "Tsuihou-kei no Akuyaku Party no Leader ni Tensei shita node, Zamaa sareru mae ni Jibun wo Tsuihou shimashita. ~Skill wo Ubau 'Steal' tte Akuyaku-sugiru kedo Tsuyosugiru~",
       "link": "https://www.okomikyaki.top/2026/12/tsuihou-kei-no-akuyaku-party-no-leader-ni-tensei-shita-node-zamaa-sareru-mae-ni-jibun-wo-tsuihou-shimashita-skill-wo-ubau-steal-tte-akuyaku-sugiru-kedo-tsuyosugiru.html",
