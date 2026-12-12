@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1081,
+  "total": 1082,
   "series": [
+    {
+      "title": "Seiken-chan wa Kojirasete Iru",
+      "link": "https://www.okomikyaki.top/2026/12/seiken-chan-wa-kojirasete-iru.html",
+      "slug": "seiken-chan-wa-kojirasete-iru",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgppq_iy3Hnr9r_CM1P0ta43MODxrAl2VFJyP22VJtmAbKBhSocIvio5Wb9PAbDGUxS9hv950mNltVJrfaaJTdqHd-rVx2OT90RB6Qex5sxBRhb3V1uNb-r9-LgxnWHyPp366UyMKk4tEjIS6WSiab5iRAqZd7mfBpgAsEUJy19h9ZHf_PKxnZhkeNZhPCA/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-09-14",
+          "images": 37
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-10-10",
+          "images": 37
+        },
+        {
+          "n": "6",
+          "u": "?ch=6",
+          "d": "2026-12-11",
+          "images": 17
+        }
+      ],
+      "latest": {
+        "n": "6",
+        "u": "?ch=6",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-12",
+      "total": 6
+    },
     {
       "title": "Osananajimi to no Yakusoku wo Hatasu Tame ni Hyakunen Shugyo Shita Rouyuusha, Nokori no Jumyou de Maou wo Utsu",
       "link": "https://www.okomikyaki.top/2026/12/osananajimi-to-no-yakusoku-wo-hatasu-tame-ni-hyakunen-shugyo-shita-rouyuusha-nokori-no-jumyou-de-maou-wo-utsu.html",
