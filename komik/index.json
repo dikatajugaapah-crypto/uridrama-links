@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1048,
+  "total": 1049,
   "series": [
+    {
+      "title": "Hatsukoi Algorithm",
+      "link": "https://www.okomikyaki.top/2026/12/hatsukoi-algorithm.html",
+      "slug": "hatsukoi-algorithm",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTAGgkwh8dLjhBXFEKyqIiyoN0aup39W3zaNxOghA7nmNDYBFLJr7WijPawMmEcU61xzDXqtcFgTV9JuYHIp2moyJOpJMR-d1K8-E8YWT44SJYfOpeB9Xg0UbEmiSC-QGLB16C-vJvOiqaZtkuRHVXE80sNnF6XuPS7Cc_9YfDjo2Pm6nHXOH7T0LdDT1P/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "School Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-10-15",
+          "images": 20
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-10-17",
+          "images": 22
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-11-06",
+          "images": 23
+        }
+      ],
+      "latest": {
+        "n": 7,
+        "u": "?ch=7",
+        "d": "2026-11-06"
+      },
+      "upd": "2026-12-12",
+      "total": 7
+    },
     {
       "title": "Ashita mo Ii Hi de Arimasu you ni",
       "link": "https://www.okomikyaki.top/2026/12/ashita-mo-ii-hi-de-arimasu-you-ni.html",
