@@ -1,8 +1,55 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1083,
+  "total": 1084,
   "series": [
+    {
+      "title": "Shichijou-ke no Ito Tsukai ~ Futsuu ni Ikitai Tensai Jutsusha, Oshikake Deshi to Youkai Taiji Hajimemasu ~",
+      "link": "https://www.okomikyaki.top/2026/12/shichijou-ke-no-ito-tsukai-futsuu-ni-ikitai-tensai-jutsusha-oshikake-deshi-to-youkai-taiji-hajimemasu.html",
+      "slug": "shichijou-ke-no-ito-tsukai-futsuu-ni-ikitai-tensai-jutsusha-oshikake-deshi-to-youkai-taiji-hajimemasu",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbrlbe8LSJwx0yyMPNGn_J5mk74892QI9rArAwAi65Bmb3PKHUsEyPq1TNGdR-qIbv9yLPbicFRpZdCjxDRX-p6f2go0HcW4heA5TgkahRyFYMrHWtEdvahfh1hDbiEtIRw1iVRJIk6iuRmGyFI4QNh0QRO0bJDPprSfdZpGPFm_stnmzKa8pRqJdg8MFG/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Horror",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Seinen",
+        "Supernatural"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-09-21",
+          "images": 43
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-12-05",
+          "images": 43
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-12-05",
+          "images": 21
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-12-05"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "Sekai Saikyou no Honnou Mahoutsukai",
       "link": "https://www.okomikyaki.top/2026/12/sekai-saikyou-no-honnou-mahoutsukai.html",
