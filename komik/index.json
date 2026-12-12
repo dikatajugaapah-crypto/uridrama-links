@@ -1,8 +1,53 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1037,
+  "total": 1038,
   "series": [
+    {
+      "title": "Cool na Doukyuusei no 10 Nengo",
+      "link": "https://www.okomikyaki.top/2026/12/cool-na-doukyuusei-no-10-nengo.html",
+      "slug": "cool-na-doukyuusei-no-10-nengo",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhulSdjcNSL5JUcb1Yct3wj7RudzOOAIuOtee2WnugxoyD5qhSThKQE9_Id7GcZC-k-hZIVxLvOZ-hbhLUBlva7mlSohsRAFHjXhwskNp5-zdthGNT7hdprcvpbwcRzThCGIBCc3reHbADh0AaygHAylc2AI0GWzxFYpqzdvloreDtscC4xvT0wXIp_uVUU/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Shounen",
+        "Slice of Life"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "3.2",
+          "u": "?ch=3.2",
+          "d": "2026-10-09",
+          "images": 15
+        },
+        {
+          "n": "4.1",
+          "u": "?ch=4.1",
+          "d": "2026-10-29",
+          "images": 13
+        },
+        {
+          "n": "4.2",
+          "u": "?ch=4.2",
+          "d": "2026-11-13",
+          "images": 13
+        }
+      ],
+      "latest": {
+        "n": "4.2",
+        "u": "?ch=4.2",
+        "d": "2026-11-13"
+      },
+      "upd": "2026-12-12",
+      "total": 7
+    },
     {
       "title": "Shin no Jitsuryoku wo Kakushiteiru to Omowareteru Seireishi, Jitsuwa Itsumo Meccha Honki de Tatakattemasu",
       "link": "https://www.okomikyaki.top/2026/12/shin-no-jitsuryoku-wo-kakushiteiru-to-omowareteru-seireishi-jitsuwa-itsumo-meccha-honki-de-tatakattemasu.html",
