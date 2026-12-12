@@ -1,8 +1,53 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1052,
+  "total": 1053,
   "series": [
+    {
+      "title": "Love Bullet",
+      "link": "https://www.okomikyaki.top/2026/12/love-bullet.html",
+      "slug": "love-bullet",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiFH-bYrnUuiFLcHeXf-gNQIrB0myypckDDBDRCc2NL3Pou6v7D5M03CGYwmEmtJu1fzbCGx3Q__LO8IdfGgRx6qH3WuYSYqKrJMos8fygjPbZfXhsd5JXU6ta4uTsTEYYhviQxBKoLppWmjUmHQjXit4IRfXD1ZBab8wppN1Mzu6B_KMqxxDMlM4Gcv2H/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Manga",
+        "Reincarnation",
+        "Romance",
+        "Supernatural",
+        "Yuri"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-09-06",
+          "images": 18
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-09-06",
+          "images": 26
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-11-08",
+          "images": 62
+        }
+      ],
+      "latest": {
+        "n": 7,
+        "u": "?ch=7",
+        "d": "2026-11-08"
+      },
+      "upd": "2026-12-12",
+      "total": 7
+    },
     {
       "title": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
       "link": "https://www.okomikyaki.top/2026/12/kamiina-botan-yoeru-sugata-wa-yuri-no-hana.html",
