@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1086,
+  "total": 1087,
   "series": [
+    {
+      "title": "Dachou Juujin no Hachamecha Musou: Aho Kawaii Saikyou Shuzoku no Leader ni Narimashita",
+      "link": "https://www.okomikyaki.top/2026/12/dachou-juujin-no-hachamecha-musou-aho-kawaii-saikyou-shuzoku-no-leader-ni-narimashita.html",
+      "slug": "dachou-juujin-no-hachamecha-musou-aho-kawaii-saikyou-shuzoku-no-leader-ni-narimashita",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw-FHdx0T1QHj0iBeO-YpU40JLoRT1wB6wY6BpPfBUL42RbFFmWdjkXVh_BGTmylT989-gvo6_c5vRSbsnmZkUkrwx3Tat1ATGH-BC-JBmg9tzwpZEBIdqnIm5Jk8c6wmkrSh8rBPikzuI2FbM3hBm5uXlLLld5Le1raKyzjBt7MsCNjiOcAYgrizyjGHT/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Gender Bender",
+        "Manga",
+        "Shounen"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "2",
+          "u": "?ch=2",
+          "d": "2026-08-04",
+          "images": 36
+        },
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-09-06",
+          "images": 35
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-09-06",
+          "images": 33
+        }
+      ],
+      "latest": {
+        "n": "4",
+        "u": "?ch=4",
+        "d": "2026-09-06"
+      },
+      "upd": "2026-12-12",
+      "total": 4
+    },
     {
       "title": "Tsun na Kanojo no Futomomo",
       "link": "https://www.okomikyaki.top/2026/12/tsun-na-kanojo-no-futomomo.html",
