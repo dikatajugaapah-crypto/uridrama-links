@@ -1,8 +1,45 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1014,
+  "total": 1015,
   "series": [
+    {
+      "title": "\"Ato de Oitsuku kara, Saki ni Ike!\" to Itte Dungeon ni Nokori Gonen. Outo ni Modoru to Nazeka Taizainin ni Natteita node, Inkyo Suru Koto ni Shimasu. demo, Ketsubutsu-tachi ga Atsumatterukuru ndesu kedo...",
+      "link": "https://www.okomikyaki.top/2026/12/ato-de-oitsuku-kara.html",
+      "slug": "ato-de-oitsuku-kara",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEis0AJ3BoS5MDQrYieAYFYjaPFXuEOqfRJ9iM2dTcSOH4sXt9_htEen0urNxZE22gk-rNFgI1OUBHnVG5y4vWwxZfbTY_jfZRRGS8LngIzkrobTkjAarpkU_QFo8Kl09Od-00vzu-GyxrjMaIxnwAcF_7-i28GK6Ojr6K2h_j3_iCox8gE-vek4GLTeXv2Q/s260/ato-193x278.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manga",
+        "Slice of Life"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-11-23",
+          "images": 62
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-11-23",
+          "images": 42
+        }
+      ],
+      "latest": {
+        "n": 2,
+        "u": "?ch=2",
+        "d": "2026-11-23"
+      },
+      "upd": "2026-12-12",
+      "total": 2
+    },
     {
       "title": "Nani no Torie mo Nai Heibon na Ore ga Bijin Futago Shimai wo Inochigake de Tasuketa Kekka, Jitsu wa Yandere Datta Futari wo Gachi Bore Sasete Shimatta",
       "link": "https://www.okomikyaki.top/2026/12/nani-no-torie-mo-nai-heibon-na-ore-ga-bijin-futago-shimai-wo-inochigake-de-tasuketa-kekka-jitsu-wa-yandere-datta-futari-wo-gachi-bore-sasete-shimatta.html",
