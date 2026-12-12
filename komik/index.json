@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1068,
+  "total": 1069,
   "series": [
+    {
+      "title": "Don't Act Like We're Strangers",
+      "link": "https://www.okomikyaki.top/2026/12/dont-act-like-were-strangers.html",
+      "slug": "dont-act-like-were-strangers",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadwz5XAkAj91bIiaffguUkI2qqZwjYvNlTxTWlnBSXLbAVURaIliYlJS24xFQsA69uolXF_dJAyRHodncrpPcSFqtSB781XFc_JinDBsZSL0tKg8Xf9rKCOaBL0Eb8l82y2DaSLT1GagAUJ5kYFut3dEHCjKw3xmJw2TckRgv2d_dw0CThL_JxaNpDoDl/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Manhwa",
+        "Romance",
+        "Shoujo",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-11-29",
+          "images": 62
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-12-01",
+          "images": 88
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-12-03",
+          "images": 61
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-12-03"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "Devil Princess",
       "link": "https://www.okomikyaki.top/2026/12/devil-princess.html",
