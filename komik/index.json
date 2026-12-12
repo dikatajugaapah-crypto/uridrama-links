@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1104,
+  "total": 1105,
   "series": [
+    {
+      "title": "MuMuMu",
+      "link": "https://www.okomikyaki.top/2026/12/mumumu.html",
+      "slug": "mumumu",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8rFGFuH2dHbFxbh2s90tTMzieXdBxgheZB7wTZMVhHoP8Q3-bY-7dewqxXf9j5jwXv087e3cuMDDcamsN8uZfQriOfskHKoe6cy4wWPjrOnpuf0poVNKvpFk_lZNqCjMqkSYbFoajzYbE3oj2oOw1qVhNb-Xo0JoUC7bDLLoWeTCtMRPVT7PFbt9HYnfH/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Historical",
+        "Manhwa",
+        "Martial Arts",
+        "Shounen",
+        "Webtoons"
+      ],
+      "rate": "10+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": "1",
+          "u": "?ch=1",
+          "d": "2026-05-29",
+          "images": 506
+        },
+        {
+          "n": "2.1",
+          "u": "?ch=2.1",
+          "d": "2026-05-29",
+          "images": 216
+        },
+        {
+          "n": "2.2",
+          "u": "?ch=2.2",
+          "d": "2026-05-31",
+          "images": 209
+        }
+      ],
+      "latest": {
+        "n": "2.2",
+        "u": "?ch=2.2",
+        "d": "2026-05-31"
+      },
+      "upd": "2026-12-12",
+      "total": 3
+    },
     {
       "title": "Maou-sama, Re Re Revenge!",
       "link": "https://www.okomikyaki.top/2026/12/maou-sama-re-re-revenge.html",
