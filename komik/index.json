@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1046,
+  "total": 1047,
   "series": [
+    {
+      "title": "The Possessed Grappler",
+      "link": "https://www.okomikyaki.top/2026/12/the-possessed-grappler.html",
+      "slug": "the-possessed-grappler",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiC8veM2cwQ2laCc-tPwGdNaD-9KYOxQa-Sb9g5Mz40XiAJ64joCnui2C95-ICIjey5YDrAeupoRHVX6IaSfwpVLJTjrJi2BjUwaNOgRmdLCuCOzzqBvmz-I0QSJrMjhMh_fDLSF0g8IPtb4nKoQ-a2aHweFUHV0yMcXGzUhnXrFlqyvXPHmdcox7sdMy-U/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Manhwa",
+        "Martial Arts",
+        "Mystery",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-08-03",
+          "images": 62
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-08-03",
+          "images": 57
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-08-10",
+          "images": 52
+        }
+      ],
+      "latest": {
+        "n": 7,
+        "u": "?ch=7",
+        "d": "2026-08-10"
+      },
+      "upd": "2026-12-12",
+      "total": 7
+    },
     {
       "title": "Tensei Teido de Mune no Ana wa Umaranai",
       "link": "https://www.okomikyaki.top/2026/12/tensei-teido-de-mune-no-ana-wa-umaranai.html",
