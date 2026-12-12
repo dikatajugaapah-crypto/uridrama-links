@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1054,
+  "total": 1055,
   "series": [
+    {
+      "title": "Okitsune-sama ni Onegai! ~Haison ni Nokotteta Kami-sama ga Fantasy-ka Shita Gendaishakai ni Hourikomaretara Saikyou Datta~",
+      "link": "https://www.okomikyaki.top/2026/12/okitsune-sama-ni-onegai-haison-ni-nokotteta-kami-sama-ga-fantasy-ka-shita-gendaishakai-ni-hourikomaretara-saikyou-datta.html",
+      "slug": "okitsune-sama-ni-onegai-haison-ni-nokotteta-kami-sama-ga-fantasy-ka-shita-gendaishakai-ni-hourikomaretara-saikyou-datta",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDmHHHoqZsHNIeQvtg6CuMqWjGNmCnHyMVFG7Tk9y5rN9GKeNnxC6c-UDQJVVKF_l7MgZI6271veFPjh4mJ9OpTyPqpFroZyEtD8OjVbN-SMhF-BbGVd-tSDUZfOUrGcQJgAQRnPtUToBab-q_RLRW3K4ktK9Jm2bEPVcnMoA4PutUw1Y6TXuzmThASzsk/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Manga",
+        "Shounen",
+        "Slice of Life"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-07-21",
+          "images": 29
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-07-21",
+          "images": 26
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-07-21",
+          "images": 28
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-07-21"
+      },
+      "upd": "2026-12-12",
+      "total": 6
+    },
     {
       "title": "Naannimo Dekinai Gal ga Yuiitsu Dekiru Koto",
       "link": "https://www.okomikyaki.top/2026/12/naannimo-dekinai-gal-ga-yuiitsu-dekiru-koto.html",
