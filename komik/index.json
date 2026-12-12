@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1009,
+  "total": 1010,
   "series": [
+    {
+      "title": "Hito no Kokoro ga Yomeru Kanojo no Hanashi",
+      "link": "https://www.okomikyaki.top/2026/12/hito-no-kokoro-ga-yomeru-kanojo-no-hanashi.html",
+      "slug": "hito-no-kokoro-ga-yomeru-kanojo-no-hanashi",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNVuC8uXS1rDuJ767JeVllUKctmNlMxNhRlKmZh45yoMXyq-HPX9MCSHeylXAc8_V5fnRMSAfXpRxda3D174kTAWMrgQsQzDO6Gm0NrZqTO14K5mf6jGjFCnZuMZuLNWe5NEE5n3du5iE9Imnbp0oxemDVY1z1p3qXcTAwb_IMoYRwEnSgqNMT9qUW3trg/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Manga",
+        "Romance",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-10-04",
+          "images": 10
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-10-15",
+          "images": 9
+        },
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-10-17",
+          "images": 9
+        }
+      ],
+      "latest": {
+        "n": 10,
+        "u": "?ch=10",
+        "d": "2026-10-17"
+      },
+      "upd": "2026-12-12",
+      "total": 10
+    },
     {
       "title": "Don't Touch My Ears",
       "link": "https://www.okomikyaki.top/2026/12/dont-touch-my-ears.html",
