@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1053,
+  "total": 1054,
   "series": [
+    {
+      "title": "Naannimo Dekinai Gal ga Yuiitsu Dekiru Koto",
+      "link": "https://www.okomikyaki.top/2026/12/naannimo-dekinai-gal-ga-yuiitsu-dekiru-koto.html",
+      "slug": "naannimo-dekinai-gal-ga-yuiitsu-dekiru-koto",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSUBwf-L_N3kby4XRU-1_P4H5lZLs6OXEhjfpORnePHca0-kHxPVx9cdgWTrps7kMuA3y8-0D96OzdkF5TggcMG_7VRcgF5z2PtKJN87JR-jBJhdR1H4elmJFhDfLxDi8KiksGIRolgLsKUsaZjGMRN1z8KiDl_s4WTBIES2SQ_CZaDQ4Uwk24tgPDeLWh/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "School Life",
+        "Shounen",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 4,
+          "u": "?ch=4",
+          "d": "2026-08-20",
+          "images": 32
+        },
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-11-12",
+          "images": 64
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-11-12",
+          "images": 34
+        }
+      ],
+      "latest": {
+        "n": 6,
+        "u": "?ch=6",
+        "d": "2026-11-12"
+      },
+      "upd": "2026-12-12",
+      "total": 6
+    },
     {
       "title": "Love Bullet",
       "link": "https://www.okomikyaki.top/2026/12/love-bullet.html",
