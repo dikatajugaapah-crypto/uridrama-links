@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1020,
+  "total": 1021,
   "series": [
+    {
+      "title": "Juumonji-kun shika mienai!!",
+      "link": "https://www.okomikyaki.top/2026/12/juumonji-kun-shika-mienai.html",
+      "slug": "juumonji-kun-shika-mienai",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXYKfNNGCVsfkd7O3cZlcBw6ULyuyQMClZZGGWStcji-C-dkIdsXiOWZULRr16kLyWq42-hj13cDw6xhHaGe0wOnL2OOFtKFnRu-KP2Osnz2pmAPRlJF1rr2seierNiY2x2owPH4ugay31SuByoDJysOUUrH2nWD4p9DFXl0UvgYMv8vDta7fzSnaqhhuT/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Shounen",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "6.2",
+          "u": "?ch=6.2",
+          "d": "2026-10-30",
+          "images": 13
+        },
+        {
+          "n": "7.1",
+          "u": "?ch=7.1",
+          "d": "2026-11-10",
+          "images": 18
+        },
+        {
+          "n": "7.2",
+          "u": "?ch=7.2",
+          "d": "2026-11-25",
+          "images": 14
+        }
+      ],
+      "latest": {
+        "n": "7.2",
+        "u": "?ch=7.2",
+        "d": "2026-11-25"
+      },
+      "upd": "2026-12-12",
+      "total": 9
+    },
     {
       "title": "I Will Remarry the Ex-Husband I Killed",
       "link": "https://www.okomikyaki.top/2026/12/i-will-remarry-the-ex-husband-i-killed.html",
