@@ -1,8 +1,53 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1096,
+  "total": 1097,
   "series": [
+    {
+      "title": "Daremo ga Urayamu Tonari no Cool Bishoujo, Jitsu wa Nounai Pink Sugiru",
+      "link": "https://www.okomikyaki.top/2026/12/daremo-ga-urayamu-tonari-no-cool-bishoujo-jitsu-wa-nounai-pink-sugiru.html",
+      "slug": "daremo-ga-urayamu-tonari-no-cool-bishoujo-jitsu-wa-nounai-pink-sugiru",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirboj5cuWiY2xAc_jpCqZV-ea9rK4kxa5LrdZ-aOrrgLrMHY31RaX5WtySd0CBG47OY8o4hYbKT64Btx7k8VjmfTd4piL07ncspyGpPgjAwXz8xqU_lnbst9rN4fGxDHOuiLIFXEjBQ2UXmeGGbS8qaFyzbeoHo65To54IKjoS5MAY4B539lf3kdwFOb4Y/s260/cover.jpg",
+      "labels": [
+        "Adult",
+        "Comedy",
+        "Ecchi",
+        "Manga",
+        "Romance",
+        "Seinen",
+        "Supernatural"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "2",
+          "u": "?ch=2",
+          "d": "2026-09-17",
+          "images": 24
+        },
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-11-15",
+          "images": 27
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-11-24",
+          "images": 29
+        }
+      ],
+      "latest": {
+        "n": "4",
+        "u": "?ch=4",
+        "d": "2026-11-24"
+      },
+      "upd": "2026-12-12",
+      "total": 4
+    },
     {
       "title": "Akuyaku Reijou Gloria von Caldwell no Danzai to Fukushuu",
       "link": "https://www.okomikyaki.top/2026/12/akuyaku-reijou-gloria-von-caldwell-no-danzai-to-fukushuu.html",
