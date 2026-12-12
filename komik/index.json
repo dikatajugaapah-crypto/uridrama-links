@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1018,
+  "total": 1019,
   "series": [
+    {
+      "title": "Hacking Ghost: Karada ni Shika Kachi no Nai Gakuen",
+      "link": "https://www.okomikyaki.top/2026/12/hacking-ghost-karada-ni-shika-kachi-no-nai-gakuen.html",
+      "slug": "hacking-ghost-karada-ni-shika-kachi-no-nai-gakuen",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOjtl05AevVYPrbysTIzmhpVBKN3n46KJmcsjeJ3BY0MB1g2txNLfd9FigyF47mIPsCK4Q-2EW2ICQP1R6Gwg8yOAfQasUi8TKyu9IxYpimH0DugVBN2OymSKgYVGXPSA7ry-vxWMb7Eyt3eb5NfgxwjnQkWA8jyjtRnkeIMvUg_8utkEaRsLuIoUJs1HR/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Manga",
+        "Psychological"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-04-15",
+          "images": 18
+        },
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-09-27",
+          "images": 16
+        },
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-09-27",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": 11,
+        "u": "?ch=11",
+        "d": "2026-09-27"
+      },
+      "upd": "2026-12-12",
+      "total": 11
+    },
     {
       "title": "You Are at the End of the Downfall",
       "link": "https://www.okomikyaki.top/2026/12/you-are-at-the-end-of-the-downfall.html",
