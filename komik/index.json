@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1016,
+  "total": 1017,
   "series": [
+    {
+      "title": "Tsuihou-kei no Akuyaku Party no Leader ni Tensei shita node, Zamaa sareru mae ni Jibun wo Tsuihou shimashita. ~Skill wo Ubau 'Steal' tte Akuyaku-sugiru kedo Tsuyosugiru~",
+      "link": "https://www.okomikyaki.top/2026/12/tsuihou-kei-no-akuyaku-party-no-leader-ni-tensei-shita-node-zamaa-sareru-mae-ni-jibun-wo-tsuihou-shimashita-skill-wo-ubau-steal-tte-akuyaku-sugiru-kedo-tsuyosugiru.html",
+      "slug": "tsuihou-kei-no-akuyaku-party-no-leader-ni-tensei-shita-node-zamaa-sareru-mae-ni-jibun-wo-tsuihou-shimashita-skill-wo-ubau-steal-tte-akuyaku-sugiru-kedo-tsuyosugiru",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha--riziCqUxtXatejRCQlT_z9ogF1Zxl5NEi6pwOlR_Uc8yuqAlzYLTosqVn9iIu1J528tzO67ls_c2vqEztCAw4tgYZscPL-zb0Thn7qZnSgs24ZeCLXMK7h0RlUreT4oAktqf2UJR6Rgscxmxy6DyksP8jyENHX78Pe9qoi2vTjEngrlihw0CD_PD4h/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-11-20",
+          "images": 19
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-11-22",
+          "images": 18
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-12-10",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": 8,
+        "u": "?ch=8",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-12",
+      "total": 11
+    },
     {
       "title": "Please Help Princess Deokhye",
       "link": "https://www.okomikyaki.top/2026/12/please-help-princess-deokhye.html",
