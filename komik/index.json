@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1063,
+  "total": 1064,
   "series": [
+    {
+      "title": "Beautiful Mess",
+      "link": "https://www.okomikyaki.top/2026/12/beautiful-mess.html",
+      "slug": "beautiful-mess",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwhFqoiWk1JTe8DUv2SiTixGV-P717k6hoL9zVFAMSeRlurVytFG-iSzu0dr2j5elDAbq4plgSQ2tnyBxUH6uDjvfSm7FROQGo9J24P8jmBIkQyhsvzR8Ag7foHd8GXj-db_Wsangh6mBA0DGgzQFHshYJzyd0kd64e--3aIhbTl_9_hVofJvKcBNAz49i/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Manhwa",
+        "Romance",
+        "School Life",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-05-30",
+          "images": 37
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-05-30",
+          "images": 36
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-05-30",
+          "images": 36
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-05-30"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "100 Days of Nahong",
       "link": "https://www.okomikyaki.top/2026/12/100-days-of-nahong.html",
