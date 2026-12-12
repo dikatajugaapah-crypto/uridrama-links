@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1002,
+  "total": 1003,
   "series": [
+    {
+      "title": "Kudan no Ken ni Tsuite",
+      "link": "https://www.okomikyaki.top/2026/12/kudan-no-ken-ni-tsuite.html",
+      "slug": "kudan-no-ken-ni-tsuite",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijx_GUCdxnneJguqskGerWDZt0w1skj0y6jsIRnQxDHu79Gw6W8yPKYJKrB924yqThGmrXYymZsX2J9wr_nlpL9FwR2-3jRrEVb23CJCezebIW8xCXXFRPaA2ouOjT6CQKlZKOTbK43bQCDuLiIyQiWxLwCRBtPh_MmSNZgiaynpLXh_1mn5NenT9yOLE8/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "Seinen",
+        "Supernatural"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-10-03",
+          "images": 18
+        },
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-10-13",
+          "images": 24
+        },
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-11-02",
+          "images": 23
+        }
+      ],
+      "latest": {
+        "n": 11,
+        "u": "?ch=11",
+        "d": "2026-11-02"
+      },
+      "upd": "2026-12-12",
+      "total": 11
+    },
     {
       "title": "Kemuri no Mukou ni Koe ga Kikoeru",
       "link": "https://www.okomikyaki.top/2026/12/kemuri-no-mukou-ni-koe-ga-kikoeru.html",
