@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1056,
+  "total": 1057,
   "series": [
+    {
+      "title": "Shujinkou no Osananajimi ga, Wakiyaku no Ore ni Gui Gui Kuru",
+      "link": "https://www.okomikyaki.top/2026/12/shujinkou-no-osananajimi-ga-wakiyaku-no-ore-ni-gui-gui-kuru.html",
+      "slug": "shujinkou-no-osananajimi-ga-wakiyaku-no-ore-ni-gui-gui-kuru",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiENk06-28l45chwDSANmtIioQC8H2TEFQKr-cCd6hkcrvHIJw0xUZxwShXLnglW1ew7HZqH7eclTgShRCwNa7OsJomeFguPVImNpqTzqNcBN5SigXZpBEIq7QDirGZuhMMNQvcLrPs3SdyJBoZNAE-dx0Tp30cBcVTeaPRG2h1SF942Wx6wESshoUsPI4A/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Shounen",
+        "Time Travel"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 4,
+          "u": "?ch=4",
+          "d": "2026-09-29",
+          "images": 24
+        },
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-10-27",
+          "images": 25
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-11-29",
+          "images": 26
+        }
+      ],
+      "latest": {
+        "n": 6,
+        "u": "?ch=6",
+        "d": "2026-11-29"
+      },
+      "upd": "2026-12-12",
+      "total": 6
+    },
     {
       "title": "Saijaku to Yobareta Kentoushi no Game Chisiki musou",
       "link": "https://www.okomikyaki.top/2026/12/saijaku-to-yobareta-kentoushi-no-game-chisiki-musou.html",
