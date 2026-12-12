@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1051,
+  "total": 1052,
   "series": [
+    {
+      "title": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
+      "link": "https://www.okomikyaki.top/2026/12/kamiina-botan-yoeru-sugata-wa-yuri-no-hana.html",
+      "slug": "kamiina-botan-yoeru-sugata-wa-yuri-no-hana",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy__qMfGNlFxk5TZKTT8EpxzaJIBYBTGsNtlESq5K9U5qm0ZTF6aKspJ4HBBrdZ_FLvsiPboYeRXbZWcJHYAhtrWuB3DwL3UVX-cP3_mNb57SCvZ1t1qF_jcM0Aw1c5FnuqI6JUN7p_uD6wzwpd7yhhS32DPAaQWaAEr6XcOGoabofEcN7Uz--o6_1fflc/s260/cover.jpg",
+      "labels": [
+        "Cooking",
+        "Manga",
+        "School Life",
+        "Seinen",
+        "Slice of Life",
+        "Yuri"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 4,
+          "u": "?ch=4",
+          "d": "2026-09-10",
+          "images": 15
+        },
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-09-11",
+          "images": 15
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-11-14",
+          "images": 16
+        }
+      ],
+      "latest": {
+        "n": 6,
+        "u": "?ch=6",
+        "d": "2026-11-14"
+      },
+      "upd": "2026-12-12",
+      "total": 6
+    },
     {
       "title": "How to Love Ma Do-Ae",
       "link": "https://www.okomikyaki.top/2026/12/how-to-love-ma-do-ae.html",
