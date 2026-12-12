@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1042,
+  "total": 1043,
   "series": [
+    {
+      "title": "Koi wa Neiru ja Kakusenai",
+      "link": "https://www.okomikyaki.top/2026/12/koi-wa-neiru-ja-kakusenai.html",
+      "slug": "koi-wa-neiru-ja-kakusenai",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsk3ZusITQqrPaXZdWTnR6aSvqhDvGYLu2hnFo4j5QkfI_dunhdY4nsEG7QIa6ndRJDmO3PLnoExYD9MIcLgJwrW9PVT-Uj9qty74eDSzbWtLzwI6uu4n9cIPKP-y3MttRA2J5FKKPiwE40Pn6SpBrt6M-sMBcSylUZThdQ46SIdU7aUP-2odAZW0eV-oc/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Slice of Life"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-10-31",
+          "images": 13
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-11-13",
+          "images": 15
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-11-28",
+          "images": 13
+        }
+      ],
+      "latest": {
+        "n": 7,
+        "u": "?ch=7",
+        "d": "2026-11-28"
+      },
+      "upd": "2026-12-12",
+      "total": 7
+    },
     {
       "title": "Kakenai node Yatte Mita",
       "link": "https://www.okomikyaki.top/2026/12/kakenai-node-yatte-mita.html",
