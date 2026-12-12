@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1036,
+  "total": 1037,
   "series": [
+    {
+      "title": "Shin no Jitsuryoku wo Kakushiteiru to Omowareteru Seireishi, Jitsuwa Itsumo Meccha Honki de Tatakattemasu",
+      "link": "https://www.okomikyaki.top/2026/12/shin-no-jitsuryoku-wo-kakushiteiru-to-omowareteru-seireishi-jitsuwa-itsumo-meccha-honki-de-tatakattemasu.html",
+      "slug": "shin-no-jitsuryoku-wo-kakushiteiru-to-omowareteru-seireishi-jitsuwa-itsumo-meccha-honki-de-tatakattemasu",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDwoWIPRQRODxltUb5rmG7PeIJOPqspmNMmswveI8W3t1NmaRfy6-3dh2uk_ysHxkRsTT-u1TduvIteGiSaS8aJhYpfYl1DU0OQ-6B-AWdMUiq7RxzGz0QDHtDiovMF5_7O-TSPgKP52ravNkxEncdSK8Wq5Ag5iUI1PaaAgINJdvRKJ0wxF1lEx9MkBhg/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Manga",
+        "Martial Arts"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-09-26",
+          "images": 35
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-10-11",
+          "images": 34
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-10-22",
+          "images": 36
+        }
+      ],
+      "latest": {
+        "n": 8,
+        "u": "?ch=8",
+        "d": "2026-10-22"
+      },
+      "upd": "2026-12-12",
+      "total": 8
+    },
     {
       "title": "Seishun Matching Appli",
       "link": "https://www.okomikyaki.top/2026/12/seishun-matching-appli.html",
