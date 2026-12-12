@@ -1,8 +1,52 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1012,
+  "total": 1013,
   "series": [
+    {
+      "title": "Mobile Suit Gundam Wing 0.5 Point Half Preventer 7",
+      "link": "https://www.okomikyaki.top/2026/12/mobile-suit-gundam-wing-0-5-point-half-preventer-7.html",
+      "slug": "mobile-suit-gundam-wing-0-5-point-half-preventer-7",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZT7vgZ_UvrH-PGQd7A4-9r8wPjWCuKT6fq6StDhvNo9sPALi8KraE0YM3iFJRhuZ1WHpgXEgswEZmpA0brQ3KBsnkQ76of8x1kLEX5UGetnSREajIPhBvrcPeIeTJ6cBdoUnaYAOb0xXbHElZ_X3uc6c8NqUjd7EPwhWLYUXN_Qf_UmRtfp-I_Jsafajz/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Manga",
+        "Mecha",
+        "Sci-fi",
+        "Shounen"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-11-02",
+          "images": 23
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-11-04",
+          "images": 26
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-11-20",
+          "images": 28
+        }
+      ],
+      "latest": {
+        "n": 9,
+        "u": "?ch=9",
+        "d": "2026-11-20"
+      },
+      "upd": "2026-12-12",
+      "total": 10
+    },
     {
       "title": "Isekai Tensei Reijou Shuppon Suru",
       "link": "https://www.okomikyaki.top/2026/12/isekai-tensei-reijou-shuppon-suru.html",
