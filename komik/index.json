@@ -1,8 +1,53 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1076,
+  "total": 1077,
   "series": [
+    {
+      "title": "Maou to Ryuuou ni Sodaterareta Shounen wa Gakuen Seikatsu wo Musou suru You desu",
+      "link": "https://www.okomikyaki.top/2026/12/maou-to-ryuuou-ni-sodaterareta-shounen-wa-gakuen-seikatsu-wo-musou-suru-you-desu.html",
+      "slug": "maou-to-ryuuou-ni-sodaterareta-shounen-wa-gakuen-seikatsu-wo-musou-suru-you-desu",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGWR7SLWwmt8njBwBuAPQf6FxFGgbLUHf57GaBHMJTgsrcIh3AlZhD7wVjh8m8ynN9r25r8HLqNgMcDuoEIc3XVwoHCkK63eDAxnfEWtD4reY_Mb8EpWh7G-hh2fhmjxtXDoqqhS0wJ6jkEWwt_8yzRT60xiL_HYayOtz4BbShhW-uQ3HxctyXtKXs2SrY/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Harem",
+        "Manga",
+        "Romance"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-09-02",
+          "images": 54
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-09-02",
+          "images": 50
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-09-03",
+          "images": 58
+        }
+      ],
+      "latest": {
+        "n": "5",
+        "u": "?ch=5",
+        "d": "2026-09-03"
+      },
+      "upd": "2026-12-12",
+      "total": 5
+    },
     {
       "title": "Mahou Shoujo x Haiboku Saiban",
       "link": "https://www.okomikyaki.top/2026/12/mahou-shoujo-x-haiboku-saiban.html",
