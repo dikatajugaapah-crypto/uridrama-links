@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1080,
+  "total": 1081,
   "series": [
+    {
+      "title": "Osananajimi to no Yakusoku wo Hatasu Tame ni Hyakunen Shugyo Shita Rouyuusha, Nokori no Jumyou de Maou wo Utsu",
+      "link": "https://www.okomikyaki.top/2026/12/osananajimi-to-no-yakusoku-wo-hatasu-tame-ni-hyakunen-shugyo-shita-rouyuusha-nokori-no-jumyou-de-maou-wo-utsu.html",
+      "slug": "osananajimi-to-no-yakusoku-wo-hatasu-tame-ni-hyakunen-shugyo-shita-rouyuusha-nokori-no-jumyou-de-maou-wo-utsu",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0T_WHjF8gPWw8DJcRetJYjgtgfXoX_EQE32RckLipoh3r33-tVW_d_SQHisZgHRRVsrjlgZfLgRgx6UsxBnbsimMJwYs-MoP3SAcQS_oi0jeQOuMmBClhZu17foXeFlbn83fR83c_cOe62QSmsC_3EfOy08Bf_BVfwzcAdncyMW0ZUMF-x3dlYWC1Cu8f/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-10-10",
+          "images": 40
+        },
+        {
+          "n": "5",
+          "u": "?ch=5",
+          "d": "2026-11-13",
+          "images": 12
+        },
+        {
+          "n": "6",
+          "u": "?ch=6",
+          "d": "2026-12-11",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": "6",
+        "u": "?ch=6",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-12",
+      "total": 6
+    },
     {
       "title": "Ore no Osananajimi ga Dekkkkaku Narisugita",
       "link": "https://www.okomikyaki.top/2026/12/ore-no-osananajimi-ga-dekkkkaku-narisugita.html",
