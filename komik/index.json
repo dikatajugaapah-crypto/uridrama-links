@@ -1,8 +1,50 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1087,
+  "total": 1088,
   "series": [
+    {
+      "title": "First Penguin Requiem",
+      "link": "https://www.okomikyaki.top/2026/12/first-penguin-requiem.html",
+      "slug": "first-penguin-requiem",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEit7QZQLJlnJvmzINR9sAaUxnIn7PhC5odDuHc1c-FKttXpcXb3LvOBGClr8T4tjqehpedPT3ix0W5j0CfU5-iySdTVI3IhvRl_chOtmxvwk2dnnbNqdebTgq7xfcolqYkd69cMdF1914pBTVrWYkoQiahNN6vZe3c98K43aSMGH1ShAWOuW-waQSnlonoE/s260/cover.jpg",
+      "labels": [
+        "Horror",
+        "Manga",
+        "Mystery",
+        "Seinen"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": "2",
+          "u": "?ch=2",
+          "d": "2026-12-05",
+          "images": 20
+        },
+        {
+          "n": "3",
+          "u": "?ch=3",
+          "d": "2026-12-05",
+          "images": 27
+        },
+        {
+          "n": "4",
+          "u": "?ch=4",
+          "d": "2026-12-05",
+          "images": 26
+        }
+      ],
+      "latest": {
+        "n": "4",
+        "u": "?ch=4",
+        "d": "2026-12-05"
+      },
+      "upd": "2026-12-12",
+      "total": 4
+    },
     {
       "title": "Dachou Juujin no Hachamecha Musou: Aho Kawaii Saikyou Shuzoku no Leader ni Narimashita",
       "link": "https://www.okomikyaki.top/2026/12/dachou-juujin-no-hachamecha-musou-aho-kawaii-saikyou-shuzoku-no-leader-ni-narimashita.html",
