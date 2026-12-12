@@ -1,8 +1,51 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1031,
+  "total": 1032,
   "series": [
+    {
+      "title": "After the Possessor Left",
+      "link": "https://www.okomikyaki.top/2026/12/after-the-possessor-left.html",
+      "slug": "after-the-possessor-left",
+      "date": "2026-12-12",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfTZJmJUaVW4CtaHIFo0LlBABngX5B2tj0GRIRhB68t-3AkH2CaDeuott2QD_9kaTNIPAg9NIZimYMC8_eMjwzQUT5lVTexe7eDUcr2QVf9Xzy7cTlJLkJDX0qrmAyv_lAEUzReKj3VnsoOISP97bkbXKY-PyQe6y6uujsk88JgstTl0hSaNKKX8hIfEhO/s260/cover.jpg",
+      "labels": [
+        "Fantasy",
+        "Manhwa",
+        "Romance",
+        "Shoujo",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-07-22",
+          "images": 75
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-07-25",
+          "images": 67
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-07-25",
+          "images": 63
+        }
+      ],
+      "latest": {
+        "n": 8,
+        "u": "?ch=8",
+        "d": "2026-07-25"
+      },
+      "upd": "2026-12-12",
+      "total": 8
+    },
     {
       "title": "What Can't Kill Me",
       "link": "https://www.okomikyaki.top/2026/12/what-cant-kill-me.html",
