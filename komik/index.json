@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1110,
+  "total": 1111,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -45308,6 +45308,50 @@
         "d": "2026-11-20"
       },
       "upd": "2026-11-20",
+      "total": 3
+    },
+    {
+      "title": "Tonari no Seki no Seijo-sama wa Ore ni Kossori Skirt no Naka wo Oshiete Kureru",
+      "link": "https://www.okomikyaki.top/2026/12/tonari-no-seki-no-seijo-sama-wa-ore-ni-kossori-skirt-no-naka-wo-oshiete-kureru.html",
+      "slug": "tonari-no-seki-no-seijo-sama-wa-ore-ni-kossori-skirt-no-naka-wo-oshiete-kureru",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRY07OwRxtEw3KPVLavC67RLLJcXZfx7QUk7kPUtpXMQKqT8_3Tkl0X4JncuLJJhP_LVtY1t4a8HdzSotYrKGY9cQ2ynUPa4JlXY-odaIA0yictev2ETuHaGGhTthkVqEhP20hc08mShorLMmyajSSOyq9ZFXKl0ATN9anvgifmu_4Xd46l15F-2uc5k9J/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Slice of Life"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-08-28",
+          "images": 19
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-09-25",
+          "images": 21
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-11-06",
+          "images": 30
+        }
+      ],
+      "latest": {
+        "n": 3,
+        "u": "?ch=3",
+        "d": "2026-11-06"
+      },
+      "upd": "2026-11-06",
       "total": 3
     }
   ]
