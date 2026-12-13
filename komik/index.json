@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1190,
+  "total": 1193,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -48490,6 +48490,138 @@
       },
       "upd": "2026-12-13",
       "total": 27
+    },
+    {
+      "title": "Dungeon Gakuen no Teihen ni Tensei Shita kedo, Naze ka Ore ni wa Kouryaku Hon ga Aru",
+      "link": "https://www.okomikyaki.top/2026/12/dungeon-gakuen-no-teihen-ni-tensei-shita-kedo-naze-ka-ore-ni-wa-kouryaku-hon-ga-aru.html",
+      "slug": "dungeon-gakuen-no-teihen-ni-tensei-shita-kedo-naze-ka-ore-ni-wa-kouryaku-hon-ga-aru",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcBUKv7PEK0EjVAx43FhoOCEm9exBjOIckAMtTkSV6VemqXn35Ao_EJdN2-81XwNKLdwBiHpMVIWd3TboMHOHHDmjTyn1DfyYuX48yXzceEmeX2ZYXNVwcOgb3pePyNDzBIF19K-2ngytKSLhdnyxuJDmoTQAXkgbJQgJVbWLAVwEWn4leoi2Tq0PqafT6/s260/dungeon-gakuen-no-teihen-ni-tensei-shita-kedo-naze-ka-ore-ni-wa-kouryaku-hon-ga-aru.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "School Life",
+        "Seinen",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-12-09",
+          "images": 27
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-12-10",
+          "images": 25
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-12-13",
+          "images": 22
+        }
+      ],
+      "latest": {
+        "n": 8,
+        "u": "?ch=8",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 8
+    },
+    {
+      "title": "Childhood Friend of the Zenith",
+      "link": "https://www.okomikyaki.top/2026/12/childhood-friend-of-the-zenith.html",
+      "slug": "childhood-friend-of-the-zenith",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRPORhvwL-nfQxq8-15T98cYzhbV9qZLcZ14YHak9IxdpoQZ3VczpwwOUEW5XxjdsBb8i3UoqSAWmTg1XpnXLrYbUIqU-z3BonaX3UGa0g2eo7hHkD5DeoEQ80u_t5fOacDbVjPfWQ5opwXZvJLVimegW9KOLroPZabTDqw7oEivOya1RI3NB2GNakARxh/s260/childhood-friend-of-the-zenith.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 117,
+          "u": "?ch=117",
+          "d": "2026-11-29",
+          "images": 81
+        },
+        {
+          "n": 118,
+          "u": "?ch=118",
+          "d": "2026-12-06",
+          "images": 77
+        },
+        {
+          "n": 119,
+          "u": "?ch=119",
+          "d": "2026-12-13",
+          "images": 76
+        }
+      ],
+      "latest": {
+        "n": 119,
+        "u": "?ch=119",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 119
+    },
+    {
+      "title": "A Dragonslayer's Peerless Regression",
+      "link": "https://www.okomikyaki.top/2026/12/a-dragonslayers-peerless-regression.html",
+      "slug": "a-dragonslayers-peerless-regression",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZB1Z2VKjBvmjHbnn3jkjqvLpTlWwiWZEXgagpZqpakzG1iX56_QjkzQOowa6wwyA6a2G1DS5CbOHiB1mvyOwUKwB9S_NmuzGC-A5nId6phDW2t0qAgSsawVvdXG3U8GBjE9Mur-FHuIB75Q2IS8tZv0pshcPVMRjLTkWqGW5Al68JzF29MRH-YEt27u6N/s260/a-dragonslayers-peerless-regression.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Shounen",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 113,
+          "u": "?ch=113",
+          "d": "2026-11-29",
+          "images": 74
+        },
+        {
+          "n": 114,
+          "u": "?ch=114",
+          "d": "2026-12-06",
+          "images": 72
+        },
+        {
+          "n": 115,
+          "u": "?ch=115",
+          "d": "2026-12-13",
+          "images": 71
+        }
+      ],
+      "latest": {
+        "n": 115,
+        "u": "?ch=115",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 115
     }
   ]
 }
