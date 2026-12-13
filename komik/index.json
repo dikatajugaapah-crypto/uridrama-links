@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1167,
+  "total": 1170,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -47451,6 +47451,136 @@
       },
       "upd": "2026-12-13",
       "total": 60
+    },
+    {
+      "title": "60 Frames Ahead",
+      "link": "https://www.okomikyaki.top/2026/12/60-frames-ahead.html",
+      "slug": "60-frames-ahead",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhv4wjkRvdPlm1wR8NwtMm_E2BhrD_zcdtlSHY3SbipgtjVNFtcwGIRcujHVHoRiVhvjufIchtlXbNBsoHFzJS6r-AXQIn-6uD7w77XbcWIJxjsRtRUdL4uMwfFpnTK6CsynJrRt8DVbddnAnSFcxPfWR18bJLbF5iE7NjkBrHpUcC5xHP5WhjgcbWEdAeL/s260/60-frames-ahead.jpg",
+      "labels": [
+        "Action",
+        "Mystery",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 4,
+          "u": "?ch=4",
+          "d": "2026-11-18",
+          "images": 60
+        },
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-12-03",
+          "images": 69
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-12-13",
+          "images": 69
+        }
+      ],
+      "latest": {
+        "n": 6,
+        "u": "?ch=6",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 6
+    },
+    {
+      "title": "A Wimp's Strategy Guide to Conquer the Tower",
+      "link": "https://www.okomikyaki.top/2026/12/a-wimps-strategy-guide-to-conquer-the-tower.html",
+      "slug": "a-wimps-strategy-guide-to-conquer-the-tower",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcYacKXlok_wrtqzMHzHeFTdXr2-kd66uBBSL8i_n9_aulwNqpVIrm3dPAi9TsUZcV_9Td-iL6C9Ga6oQomoxHnOI8LQ1Jn4nUloY3oi43wLd8MlajarfkVN0RLz3NK7FzIT-xiuVYFD63lnTWJxssQIV8pckAvE2weCLo1gzffuW-dg1We8p8bOo_pFNo/s260/a-wimps-strategy-guide-to-conquer-the-tower.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Shounen",
+        "Strategy",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 57,
+          "u": "?ch=57",
+          "d": "2026-11-29",
+          "images": 90
+        },
+        {
+          "n": 58,
+          "u": "?ch=58",
+          "d": "2026-12-06",
+          "images": 97
+        },
+        {
+          "n": 59,
+          "u": "?ch=59",
+          "d": "2026-12-13",
+          "images": 84
+        }
+      ],
+      "latest": {
+        "n": 59,
+        "u": "?ch=59",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 59
+    },
+    {
+      "title": "The Clan’s Failure is the Former Strongest in the Continent",
+      "link": "https://www.okomikyaki.top/2026/12/the-clans-failure-is-the-former-strongest-in-the-continent.html",
+      "slug": "the-clans-failure-is-the-former-strongest-in-the-continent",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8DE8Q2V-FyNjsYWLLocBAoswE_8hMaKB7rnewu32DueiVbFxfXWfI0VG6w7sIoWJOEFnw3bojJMyozTGBuuiOb1KGotFd5bsstBWQDKttQrEqqV99lVsoGNwGhj4tn2IBxQZLYpioLMs4sSNKicFEYJIJhdOyeyO0BkFpZQ2e2K2kP_URHDEKe3Wg0qjV/s260/the-clans-failure-is-the-former-strongest-in-the-continent.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Manhua"
+      ],
+      "rate": "13+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 68,
+          "u": "?ch=68",
+          "d": "2026-11-28",
+          "images": 40
+        },
+        {
+          "n": 69,
+          "u": "?ch=69",
+          "d": "2026-12-05",
+          "images": 48
+        },
+        {
+          "n": 70,
+          "u": "?ch=70",
+          "d": "2026-12-13",
+          "images": 46
+        }
+      ],
+      "latest": {
+        "n": 70,
+        "u": "?ch=70",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 70
     }
   ]
 }
