@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1106,
+  "total": 1107,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -45129,6 +45129,48 @@
       },
       "upd": "2026-11-30",
       "total": 22
+    },
+    {
+      "title": "Steins;Gate - Boukan no Rebellion",
+      "link": "https://www.okomikyaki.top/2026/12/steinsgate-boukan-no-rebellion.html",
+      "slug": "steinsgate-boukan-no-rebellion",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFn5NP0lJLDk10y6ydIPZL0DHJlMZq65H84lXgzmdLMQ0H2iSKpovjqVu1V9Jgrk5S55lVQvd15DGTwkdvksonbzG-Z3ssmXM5jEPye37ENGgrmYSGjAMX_M4engAdEDvYHPV4xFVF_vEp7xuh2mgOHzSaQF6dYkaNivnOXSyfDRaHVWFqewfPbj-yvXIq/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Manga",
+        "Mystery",
+        "Seinen"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-09-07",
+          "images": 37
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-09-07",
+          "images": 28
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-11-07",
+          "images": 29
+        }
+      ],
+      "latest": {
+        "n": 3,
+        "u": "?ch=3",
+        "d": "2026-11-07"
+      },
+      "upd": "2026-11-07",
+      "total": 3
     }
   ]
 }
