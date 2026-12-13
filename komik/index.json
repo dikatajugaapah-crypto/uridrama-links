@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1107,
+  "total": 1108,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -45170,6 +45170,49 @@
         "d": "2026-11-07"
       },
       "upd": "2026-11-07",
+      "total": 3
+    },
+    {
+      "title": "Suima-chan wa Nekashitsuketai",
+      "link": "https://www.okomikyaki.top/2026/12/suima-chan-wa-nekashitsuketai.html",
+      "slug": "suima-chan-wa-nekashitsuketai",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDRCGcXzWV-kaf_RBTNYELBBRApvzNjC3wPMlBvNLCX8nkrOH8C33Tm57qe1cmYaQKfBocxuBW2COck_O3EQNMYZhJUUdFc1l5_81e5ajJ76joJEe0x1uMkhuwlDEgh4HRF_pgPIOhBH2nYj3FQNxyp07UAGwzyorjxrYlXkWgr9fL65TEpSQOBi2nQrxb/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Manga",
+        "Romance",
+        "School Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-07-21",
+          "images": 59
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-08-29",
+          "images": 41
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-12-05",
+          "images": 37
+        }
+      ],
+      "latest": {
+        "n": 3,
+        "u": "?ch=3",
+        "d": "2026-12-05"
+      },
+      "upd": "2026-12-05",
       "total": 3
     }
   ]
