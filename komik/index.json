@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1162,
+  "total": 1164,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -47227,6 +47227,94 @@
       },
       "upd": "2026-12-13",
       "total": 1
+    },
+    {
+      "title": "Tougen Anki",
+      "link": "https://www.okomikyaki.top/2026/12/tougen-anki.html",
+      "slug": "tougen-anki",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWQJQoN5_lHkX5_5DGCltqBBX8D8q7LAkATxeRo9UccZmRoCIPd-lpIz8iHyntyMYNuozwDBcdbQ0PgyLNq81ytUR1vfsDZGunf13eq-Z06xOMKnkXv7EEs5Q8NnHK17NAXb02KtBprr9R9gOf0uUjtzHlmhq4gGC2QlOGdzD9io3RIQ1PEvL5dkcOfWC3/s260/tougen-anki.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Shounen",
+        "Supernatural",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 267,
+          "u": "?ch=267",
+          "d": "2026-12-11",
+          "images": 18
+        },
+        {
+          "n": 268,
+          "u": "?ch=268",
+          "d": "2026-12-12",
+          "images": 18
+        },
+        {
+          "n": 269,
+          "u": "?ch=269",
+          "d": "2026-12-13",
+          "images": 18
+        }
+      ],
+      "latest": {
+        "n": 269,
+        "u": "?ch=269",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 269
+    },
+    {
+      "title": "Winning with Drawings",
+      "link": "https://www.okomikyaki.top/2026/12/winning-with-drawings.html",
+      "slug": "winning-with-drawings",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjusxVh1v2N9r0CXwriLvRPp9-GlZjyAWXFMEHEQrF5dr5OK0byCdelLyPnIEc7jLZ9NkfItcJsLLgMOTLngD70nVtNvdwYl65-g9x0qRg_JCl6U8kS-LAQyqaGuM0B7C_g-42W1raROT30t_24Wxh0Fq5AE9debKW_NMT9NlOH8a3rLcppZ1dGmCpLS_qS/s260/winning-with-drawings.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Shounen",
+        "Super Power",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 4,
+          "u": "?ch=4",
+          "d": "2026-12-13",
+          "images": 112
+        },
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-12-13",
+          "images": 138
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-12-13",
+          "images": 112
+        }
+      ],
+      "latest": {
+        "n": 6,
+        "u": "?ch=6",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 6
     }
   ]
 }
