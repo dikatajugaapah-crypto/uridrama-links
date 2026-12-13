@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1176,
+  "total": 1177,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -47863,6 +47863,51 @@
       },
       "upd": "2026-12-13",
       "total": 948
+    },
+    {
+      "title": "God of Martial Arts",
+      "link": "https://www.okomikyaki.top/2026/12/god-of-martial-arts.html",
+      "slug": "god-of-martial-arts",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcOLisKVik1SX_5OIunyX3Qrh2GT_FwXCmc3ker_Dmj74yEd4US8LzkmUvHKfxaEXsWx5dgHSigHYrB920FjAQMLv9YViUEzmxQ1uwEuTmKF2RbyLrBHFV2u1n_oQQOhjt0R-zb3MK5prBckZ2KstCubvLoEj3hFzwR0pegb68NTrrCT10yS_cbzRwRu-9/s260/god-of-martial-arts.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Martial Arts",
+        "Seinen",
+        "Manhua"
+      ],
+      "rate": "13+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 1267,
+          "u": "?ch=1267",
+          "d": "2026-12-11",
+          "images": 33
+        },
+        {
+          "n": 1268,
+          "u": "?ch=1268",
+          "d": "2026-12-12",
+          "images": 33
+        },
+        {
+          "n": 1269,
+          "u": "?ch=1269",
+          "d": "2026-12-13",
+          "images": 34
+        }
+      ],
+      "latest": {
+        "n": 1269,
+        "u": "?ch=1269",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 1269
     }
   ]
 }
