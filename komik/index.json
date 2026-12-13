@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1113,
+  "total": 1114,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -45439,6 +45439,49 @@
         "d": "2026-11-24"
       },
       "upd": "2026-11-24",
+      "total": 3
+    },
+    {
+      "title": "Yanikasu nan desu ka, Kemuriga-sensei",
+      "link": "https://www.okomikyaki.top/2026/12/yanikasu-nan-desu-ka-kemuriga-sensei.html",
+      "slug": "yanikasu-nan-desu-ka-kemuriga-sensei",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPSfSmOl0I94rkQ0HmBFi-0VSdWh9dc5CDCMtcC1GtAAX9mSNoExLfbYEuC2hCThPwy1Xt0QmRGGXcuiQm9aKfa8I1dTRCqIKRlI1fEWXK7UlW9pKzuz_OT0MdKq8tREzX32Kfn5ucT0NFzF4ab4jQWMr93Dqyi2cWbMY4gW5kX6N19xYFIpq1T3WPayNF/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Seinen"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-07-21",
+          "images": 31
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-07-21",
+          "images": 21
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-07-21",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": 3,
+        "u": "?ch=3",
+        "d": "2026-07-21"
+      },
+      "upd": "2026-07-21",
       "total": 3
     }
   ]
