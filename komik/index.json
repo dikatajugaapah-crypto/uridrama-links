@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1170,
+  "total": 1172,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -47583,6 +47583,94 @@
       },
       "upd": "2026-12-13",
       "total": 70
+    },
+    {
+      "title": "I’m Being Misunderstood as a Soccer Genius",
+      "link": "https://www.okomikyaki.top/2026/12/im-being-misunderstood-as-a-soccer-genius.html",
+      "slug": "im-being-misunderstood-as-a-soccer-genius",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCVCewC4cxArEbI-2yfUiiDA06sc8m3tgvmLwwAc3jOUzhawc_zhbIysuNWIUVxF2MpUpCk2bHpIaQrY2h472P1kjZMjXH7s-KJbLvBUWqPVQxcCulLamPXmjDlFDo_VQcfMzCuCivR8UCGJZTu3LgXNmKjfD1ZmQHRG14qOin0LK0tU2t7XCnkgAex8be/s260/im-being-misunderstood-as-a-soccer-genius.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Sports",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 83,
+          "u": "?ch=83",
+          "d": "2026-07-06",
+          "images": 44
+        },
+        {
+          "n": 85,
+          "u": "?ch=85",
+          "d": "2026-07-20",
+          "images": 44
+        },
+        {
+          "n": 88,
+          "u": "?ch=88",
+          "d": "2026-09-22",
+          "images": 55
+        }
+      ],
+      "latest": {
+        "n": 88,
+        "u": "?ch=88",
+        "d": "2026-09-22"
+      },
+      "upd": "2026-09-22",
+      "total": 88
+    },
+    {
+      "title": "A Mercenary’s Rebirth Among Nobles",
+      "link": "https://www.okomikyaki.top/2026/12/a-mercenarys-rebirth-among-nobles.html",
+      "slug": "a-mercenarys-rebirth-among-nobles",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1-hbHbwApPK4OpQ9yjZZ81TpWBbEw6slvIeAIzEjY0culUIdpe33gAON6BbzaGjYTrthp6-vUaKV3zfQ4RXdZr3VbqC9vT4eulrCSIxspMvIWDkfyTQLnqXgSLmUKw31QGHuZyK4-TG-hp_Cjc66Wi5d_AE8kpyEhSiIUeT1liwwW2gqDCZGIvzWcmsne/s260/a-mercenarys-rebirth-among-nobles.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Genius MC",
+        "Rebirth",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 59,
+          "u": "?ch=59",
+          "d": "2026-11-28",
+          "images": 65
+        },
+        {
+          "n": 60,
+          "u": "?ch=60",
+          "d": "2026-12-05",
+          "images": 54
+        },
+        {
+          "n": 61,
+          "u": "?ch=61",
+          "d": "2026-12-13",
+          "images": 62
+        }
+      ],
+      "latest": {
+        "n": 61,
+        "u": "?ch=61",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 61
     }
   ]
 }
