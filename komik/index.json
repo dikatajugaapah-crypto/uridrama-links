@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1132,
+  "total": 1135,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -46168,6 +46168,99 @@
       },
       "upd": "2026-08-06",
       "total": 2
+    },
+    {
+      "title": "Futari Machiaruki",
+      "link": "https://www.okomikyaki.top/2026/12/futari-machiaruki.html",
+      "slug": "futari-machiaruki",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtK5RC457NVbNuFxHaJs63cWXP5ALlDXeHUah3xI8cH3G2NIP4BtQGa1AZhTJB8lpsiATvOkwvB0lSKL-j-77Eb0WvRlwoDONhfKMHfm7gck42x9xC-DbmNW7nQGwaHgapvx8Af30__RCmbNr3d6jEtscBWFqcRtjg6AqpSS35WYoxGtHkewZAJFvEmnfj/s260/cover.jpg",
+      "labels": [
+        "Adventure",
+        "Comedy",
+        "Josei",
+        "Manga",
+        "Romance",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-08-29",
+          "images": 40
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-08-29"
+      },
+      "upd": "2026-08-29",
+      "total": 1
+    },
+    {
+      "title": "Futsuu no Hon wa Arimasen!",
+      "link": "https://www.okomikyaki.top/2026/12/futsuu-no-hon-wa-arimasen.html",
+      "slug": "futsuu-no-hon-wa-arimasen",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5PsJE9h0tHv8rfqHTgQnV1IGH46XgcVlJf-TeNrx4WwLRf2ZxOWyQYiyDOSkj_2zZarbEEcXb7fC0kXLy4Tan-n3fWhf_hrxwIzFBvZW0lbYy14dh8InafAwkvM97cCTU2MyrdkDPn7uZ2tJGcUXLJMxKqgX7N1KrZWuJ5FiyO2MXcoJcxMsm0in7ijaZ/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "Shounen",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-07-09",
+          "images": 27
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-07-09"
+      },
+      "upd": "2026-07-09",
+      "total": 1
+    },
+    {
+      "title": "Gawa-hi no Oshigoto wa Shuuryou desu",
+      "link": "https://www.okomikyaki.top/2026/12/gawa-hi-no-oshigoto-wa-shuuryou-desu.html",
+      "slug": "gawa-hi-no-oshigoto-wa-shuuryou-desu",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_8M6LtBTuLqDRBNOuVJrSeFMyIuuSR_Dw9U6tsIY0_FNFNVx71FR8viX07LzB6BDeufw4Rn3uvqbvI0fb8QGIogmCpqGlWnmzRZQs3kHDc5HdANe3WtF1PqmlU3r6nomg1OxUAvR6jC2Ku9pi78n9kJDC7eaTT1O6ARhzNTJCWDlYBBuIEdha6XeOkpVw/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Manga",
+        "Romance"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-06-22",
+          "images": 35
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-06-22"
+      },
+      "upd": "2026-06-22",
+      "total": 1
     }
   ]
 }
