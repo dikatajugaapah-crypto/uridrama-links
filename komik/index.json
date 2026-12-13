@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1135,
+  "total": 1138,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -46260,6 +46260,101 @@
         "d": "2026-06-22"
       },
       "upd": "2026-06-22",
+      "total": 1
+    },
+    {
+      "title": "Higashi no Majo no Atoshimatsu",
+      "link": "https://www.okomikyaki.top/2026/12/higashi-no-majo-no-atoshimatsu.html",
+      "slug": "higashi-no-majo-no-atoshimatsu",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicOxshEHxyL-qcXvZ5rWuLw8r3OD4_NWSUoiMyL0x0TZhgw_uwUWEYC7QbkborARlPPqlfm3ohh9jeHFdK5ZwNFL4bNV_f2tXPHWTSgyGS89frX1bFLgWCfix0ka_LnmQBsJm5_05GjwYSFENUZWeNpop5b8IfbcV2sK7AbAZE7ADRMCuPMDuhKDuCtuWt/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Magic",
+        "Manga",
+        "Seinen"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-06-13",
+          "images": 28
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-06-13"
+      },
+      "upd": "2026-06-13",
+      "total": 1
+    },
+    {
+      "title": "Houkago Teibou Nisshi",
+      "link": "https://www.okomikyaki.top/2026/12/houkago-teibou-nisshi.html",
+      "slug": "houkago-teibou-nisshi",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh06Sionw-W95jPwtOWY7colGHexgciRmQ3yO69qXUCTQVWLE6URXEqGHvIbsQiKoxPyBFY70lxzcBq9iRx621IqXxWWHBY82UclSOounoXaM1kYQ3gFnM08gTVpJ-GTxiOzV8-f_0W5hbOJWCZsg5195EjXyeVOgou42ZXIPc8hPblNi6QUo39pBpi1Vqm/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Cooking",
+        "Manga",
+        "School Life",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-09-22",
+          "images": 34
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-09-22"
+      },
+      "upd": "2026-09-22",
+      "total": 1
+    },
+    {
+      "title": "Hyouken no Majutsushi ga Sekai wo Suberu Season 2 - II",
+      "link": "https://www.okomikyaki.top/2026/12/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii.html",
+      "slug": "hyouken-no-majutsushi-ga-sekai-wo-suberu-ii",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirZclXgDR8gvuUFs5FN7WqvTxC_j6u5lpePMjy-qjmL8J0aX_bQKlKP4CWPuvr5luDl98MpuAThBzPhtSazZ1PO1NGle1OAV9ZuYNHlyxH2IrHdh2U6yh5PWYY-ZhQ1QCE7BQvvNmMnN6iBNV7X_jPKir8yTXnj26uY2Gcv0SRN_qPXDO-REc6pdtRCCzJ/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Harem",
+        "Magic",
+        "Manga",
+        "School Life",
+        "Shounen"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-09-06",
+          "images": 36
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-09-06"
+      },
+      "upd": "2026-09-06",
       "total": 1
     }
   ]
