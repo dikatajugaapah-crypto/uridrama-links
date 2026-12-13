@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1172,
+  "total": 1173,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -47671,6 +47671,50 @@
       },
       "upd": "2026-12-13",
       "total": 61
+    },
+    {
+      "title": "Mato Seihei no Slave",
+      "link": "https://www.okomikyaki.top/2026/12/mato-seihei-no-slave.html",
+      "slug": "mato-seihei-no-slave",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHg4P2IJ8U9FWBJTpWMoYIM-TqSDlEgAG6S6FVWak0_2YCdgJxzx3OOgRfcwBhNCaCBtdaz4OCFknIL23Zjv_b08Gd4AD09fD857TuXi21mt94ePYmguwucmmGq9MvvHD5eQKoeRTZ_DFjgI69hBg9taI1n2gyij9oC2YAc5beh0o5METCxlubDOBxj55s/s260/mato-seihei-no-slave.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Ecchi",
+        "Romance",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 187,
+          "u": "?ch=187",
+          "d": "2026-11-04",
+          "images": 22
+        },
+        {
+          "n": 188,
+          "u": "?ch=188",
+          "d": "2026-11-04",
+          "images": 21
+        },
+        {
+          "n": 189,
+          "u": "?ch=189",
+          "d": "2026-12-13",
+          "images": 18
+        }
+      ],
+      "latest": {
+        "n": 189,
+        "u": "?ch=189",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 189
     }
   ]
 }
