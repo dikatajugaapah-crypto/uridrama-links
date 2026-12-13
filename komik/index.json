@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1174,
+  "total": 1175,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -47762,6 +47762,50 @@
       },
       "upd": "2026-12-13",
       "total": 347
+    },
+    {
+      "title": "The Player Hides His Past",
+      "link": "https://www.okomikyaki.top/2026/12/the-player-hides-his-past.html",
+      "slug": "the-player-hides-his-past",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUCRxDDZW7uV-6DKvTVRJSgx_kaFxvVN2gXVZtJSosPS5rLZstT5lI618j0H14zA0198ha83kOi52WFisXTzY_m7ByHqa2Z2Jbq9Ruzvxpy-ZgtPdgdarHBhuNG7uakauPbuzOpfyXiGHaOU0xv7i88heUcoznAbRSi6SzL8KvlnMG69urdHZFA3mj_mca/s260/the-player-hides-his-past.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 148,
+          "u": "?ch=148",
+          "d": "2026-11-22",
+          "images": 78
+        },
+        {
+          "n": 149,
+          "u": "?ch=149",
+          "d": "2026-11-28",
+          "images": 69
+        },
+        {
+          "n": 150,
+          "u": "?ch=150",
+          "d": "2026-12-05",
+          "images": 80
+        }
+      ],
+      "latest": {
+        "n": 150,
+        "u": "?ch=150",
+        "d": "2026-12-05"
+      },
+      "upd": "2026-12-05",
+      "total": 150
     }
   ]
 }
