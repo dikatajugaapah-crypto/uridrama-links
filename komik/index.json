@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1173,
+  "total": 1174,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -47717,6 +47717,51 @@
       },
       "upd": "2026-12-13",
       "total": 189
+    },
+    {
+      "title": "God of Blackfield",
+      "link": "https://www.okomikyaki.top/2026/12/god-of-blackfield.html",
+      "slug": "god-of-blackfield",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkgKY4qe0LcUzEKjMy8wmE1gMdAEpX_VmDfLzzpovUodiaFiizCe-pDnsQELgmW_qAWztMu2DN-YK-CSV0CyukbGQte5gOL6YvQVLsYK77t0sGU7i2rxDSUoUs59cgjWdnRlvLfVeVy0vjvDVt72zBJXaYZo3qEA_O60WbQyoxdkC3-WShABgJOaSvJIo2/s260/god-of-blackfield.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "School Life",
+        "Shounen",
+        "Supernatural",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 345,
+          "u": "?ch=345",
+          "d": "2026-11-29",
+          "images": 103
+        },
+        {
+          "n": 346,
+          "u": "?ch=346",
+          "d": "2026-12-05",
+          "images": 119
+        },
+        {
+          "n": 347,
+          "u": "?ch=347",
+          "d": "2026-12-13",
+          "images": 110
+        }
+      ],
+      "latest": {
+        "n": 347,
+        "u": "?ch=347",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 347
     }
   ]
 }
