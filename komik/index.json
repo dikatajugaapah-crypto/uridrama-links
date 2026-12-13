@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1111,
+  "total": 1112,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -45352,6 +45352,50 @@
         "d": "2026-11-06"
       },
       "upd": "2026-11-06",
+      "total": 3
+    },
+    {
+      "title": "Unmei wa Yaku ni Tatanai",
+      "link": "https://www.okomikyaki.top/2026/12/unmei-wa-yaku-ni-tatanai.html",
+      "slug": "unmei-wa-yaku-ni-tatanai",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXbAG4tWlozRa2UxbFPATpJa5EHbjY3U5-glvp8XQKsLIcOpM5aGd-tZY8ss4g9DYfelYEs0LCX6oJ-abz6ihrNcxDQGKehsP2yZ1goBxSAGMhL6sBXu_vnBy19G9Kp4J9M1GbIqp3Kt2FfSgZGpt4eHPJv1w9dzgVREJ_I1UDrsAlXI565q2Ho9heE5nX/s260/cover.jpg",
+      "labels": [
+        "Manga",
+        "Romance",
+        "Seinen",
+        "Slice of Life",
+        "Supernatural",
+        "Yuri"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-08-25",
+          "images": 44
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-12-04",
+          "images": 34
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-12-04",
+          "images": 28
+        }
+      ],
+      "latest": {
+        "n": 3,
+        "u": "?ch=3",
+        "d": "2026-12-04"
+      },
+      "upd": "2026-12-04",
       "total": 3
     }
   ]
