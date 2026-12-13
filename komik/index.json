@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1160,
+  "total": 1162,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -47146,6 +47146,78 @@
           "u": "?ch=1",
           "d": "2026-12-13",
           "images": 37
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 1
+    },
+    {
+      "title": "Man of the Aftermath",
+      "link": "https://www.okomikyaki.top/2026/12/man-of-the-aftermath.html",
+      "slug": "man-of-the-aftermath",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyXjDMqZKSZf7HAO0gqNCP6mlrkZfVn3AT4zmt6jAmJmKH7wGNSqIvXhrMVLXSD5DAZR96qdQTbgfoTMuquByBxRxzsnLmL4v49eOzSBh9y9B4lNX-x6bu_HWWJEjULMhCGXN1kvdPqN1-uyfp20sGpWyApCjeClil2iIbRmmv0Md7LFN6X8j4awl1tLaN/s260/man-of-the-aftermath.jpg",
+      "labels": [
+        "Action",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-12-13",
+          "images": 96
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-12-13",
+          "images": 99
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-12-13",
+          "images": 100
+        }
+      ],
+      "latest": {
+        "n": 8,
+        "u": "?ch=8",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 8
+    },
+    {
+      "title": "Sawarenai Futari",
+      "link": "https://www.okomikyaki.top/2026/12/sawarenai-futari.html",
+      "slug": "sawarenai-futari",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9uRmN-72oTuk5vUDsH1c4r1NSyYV4zPROTUvEpJV50CDBXSRZMHsOPEvIbajqpfLPusYEgolx1K7FA_oLrzT2-rWMrUtdXVErpN5sYE26_9WjNJePC_h-_auwEYVlvJ02xDe41fsmd26LZR24tYtPbVuN6f8TsGH2k_FC9hVTtnPi6Zt67xsT-cofyRAC/s260/sawarenai-futari.jpg",
+      "labels": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Supernatural",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-12-13",
+          "images": 18
         }
       ],
       "latest": {
