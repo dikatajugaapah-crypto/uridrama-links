@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1153,
+  "total": 1155,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -46863,6 +46863,92 @@
       },
       "upd": "2026-12-13",
       "total": 19
+    },
+    {
+      "title": "Superstar From Age 0",
+      "link": "https://www.okomikyaki.top/2026/12/superstar-from-age-0.html",
+      "slug": "superstar-from-age-0",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOmI3Be04uLGxr7eocUI48iNwfTS3FlnAMZQI31MvIITbpGksvj1_D3V-zr0GLFCc_3w7PVX385Q8ONl4j0P45FEVyWaPx2_kgRu5Q4dAFsIrUUWwYKKjwKqFYQAFFNa1AeaV2vUQEgI1YatCSJz4r2A2ZuTPhFJSqgRg422cOhbchcANDwabtA67O0jZb/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Manhwa",
+        "School Life",
+        "Slice of Life",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 112,
+          "u": "?ch=112",
+          "d": "2026-11-30",
+          "images": 66
+        },
+        {
+          "n": 113,
+          "u": "?ch=113",
+          "d": "2026-12-07",
+          "images": 71
+        },
+        {
+          "n": 114,
+          "u": "?ch=114",
+          "d": "2026-12-13",
+          "images": 72
+        }
+      ],
+      "latest": {
+        "n": 114,
+        "u": "?ch=114",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 114
+    },
+    {
+      "title": "Koushaku Reijou Arialaine no Tsuihou the Banishment of Lady Arialaine",
+      "link": "https://www.okomikyaki.top/2026/12/koushaku-reijou-arialaine-no-tsuihou-the-banishment-of-lady-arialaine.html",
+      "slug": "koushaku-reijou-arialaine-no-tsuihou-the-banishment-of-lady-arialaine",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiD2GKwUpKpa0wMFcrv4XNDyblwbx_d3SbFXNc47s3AOfEsPWES1m9xiHWudTGqN954lLt6TVH1a8o0EoxAN_4eW0V-Z1ON_3wJcqRupRk1W2PmjdPE-QRthAZy7sNvlBLekePdVRuuy32LiieakS3-X4_vyTyrlBM7vO7cMbgvTc_W71XdjGrrQYAXZ12H/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Manga",
+        "Romance"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-12-12",
+          "images": 16
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-12-13",
+          "images": 28
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-12-13",
+          "images": 16
+        }
+      ],
+      "latest": {
+        "n": 7,
+        "u": "?ch=7",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 7
     }
   ]
 }
