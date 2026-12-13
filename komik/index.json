@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1157,
+  "total": 1160,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -47033,6 +47033,128 @@
       },
       "upd": "2026-12-13",
       "total": 195
+    },
+    {
+      "title": "After the High School Goddess Dumped Me I Became a Martial Arts God",
+      "link": "https://www.okomikyaki.top/2026/12/after-the-high-school-goddess-dumped-me-i-became-a-martial-arts-god.html",
+      "slug": "after-the-high-school-goddess-dumped-me-i-became-a-martial-arts-god",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWS_kk9KOUcdAzQyaI-vJKKzgkOoN8t9aCeOol56cL-jVQsrAnC68ysQffXHm3eqOmECPcJY0t0k1eWcg6bgxEFy8mA9C57TBkbWzY-C14KwHmCWSB1HK8aXystggryj1MXARsQCMz1gAnk__EP-D7hdlLEFq65dGESHwpiuYL-JGYLKcd31UFr6q6tn1U/s260/after-the-high-school-goddess-dumped-me-i-became-a-martial-arts-god.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Manhua"
+      ],
+      "rate": "13+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 136,
+          "u": "?ch=136",
+          "d": "2026-12-05",
+          "images": 112
+        },
+        {
+          "n": 137,
+          "u": "?ch=137",
+          "d": "2026-12-10",
+          "images": 101
+        },
+        {
+          "n": 138,
+          "u": "?ch=138",
+          "d": "2026-12-13",
+          "images": 117
+        }
+      ],
+      "latest": {
+        "n": 138,
+        "u": "?ch=138",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 138
+    },
+    {
+      "title": "The Supreme Prodigy",
+      "link": "https://www.okomikyaki.top/2026/12/the-supreme-prodigy.html",
+      "slug": "the-supreme-prodigy",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzPiPlJgkHaTL-Sob3g5fGrU9vOHzww-WdERTTZJLuaCvyxBshSH58KsD_FWQwpnnELHzly3TyOFDOXVG2IpxuQGZdDGPQLdQACIi7YDp4K_ZA4NOjBdMWYt5Q2APALTX8QhGcDS4oCiqVGNboCmpBz30wymweglTNCG81kiCAsQfvYkEUcTbyCWmvYmm/s260/the-supreme-prodigy.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manhua",
+        "Martial Arts",
+        "Romance",
+        "Shounen",
+        "Supernatural",
+        "Tragedy"
+      ],
+      "rate": "15+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-12-13",
+          "images": 52
+        },
+        {
+          "n": 24,
+          "u": "?ch=24",
+          "d": "2026-12-13",
+          "images": 50
+        },
+        {
+          "n": 25,
+          "u": "?ch=25",
+          "d": "2026-12-13",
+          "images": 51
+        }
+      ],
+      "latest": {
+        "n": 25,
+        "u": "?ch=25",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 25
+    },
+    {
+      "title": "Saijaku Maou no Shinimodori Saiseitan",
+      "link": "https://www.okomikyaki.top/2026/12/saijaku-maou-no-shinimodori-saiseitan.html",
+      "slug": "saijaku-maou-no-shinimodori-saiseitan",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAW8fZYquyNfdT8PRWA46Uoebg7SDIR1y5ufP8hkmQ61vSiPKoceSFJBdAhJq-M5Vs4rlb0kECNwYprsKFTYWLGZ9RmIeSQNTX_HbR0u47EB6uDqifPFewtp6ME1BiEQBThjq0qDjuh7VqnStdR1-iWHRZ2gO2buqpKLA2c2nv48UjHyILrAySmfxb6X3g/s260/saijaku-maou-no-shinimodori-saiseitan.jpg",
+      "labels": [
+        "Action",
+        "Demons",
+        "Fantasy",
+        "Manga",
+        "Seinen",
+        "Time Travel",
+        "Tragedy"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-12-13",
+          "images": 37
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 1
     }
   ]
 }
