@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1144,
+  "total": 1147,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -46541,6 +46541,97 @@
         "d": "2026-06-29"
       },
       "upd": "2026-06-29",
+      "total": 1
+    },
+    {
+      "title": "Mozaik Role",
+      "link": "https://www.okomikyaki.top/2026/12/mozaik-role.html",
+      "slug": "mozaik-role",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcmUG7IuOI3Nh1BoFSYUpa4nMSG2OK_xoxL4q_8TaippHshi6Au5glsw73dfwaQlwBxEBFRDZh841B41sb1yc3IzkoSlSIxJLiqNHphbsnUbbXv4lRG1qH0aNJYRPmiI3x3nM132xnQSESStC462WkGCoWj7hldtIDcHLB9FIwOND1OHhCeRSwchotZadj/s260/cover.jpg",
+      "labels": [
+        "Horror",
+        "Manhwa",
+        "Mystery",
+        "School Life",
+        "Supernatural",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-06-29",
+          "images": 24
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-06-29"
+      },
+      "upd": "2026-06-29",
+      "total": 1
+    },
+    {
+      "title": "My First GF Is Everyone's Oshi",
+      "link": "https://www.okomikyaki.top/2026/12/my-first-gf-is-everyones-oshi.html",
+      "slug": "my-first-gf-is-everyones-oshi",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKqJDxAhsLbtfB-ZrZvN2xUwEd8CvksJYzeosvWRHSsdtdV5Pvb94JVJWiuWlVuf4oQ-slKcaK3iHtmYVKXaFpEZxOV4vNjjla60tPgcynG-wb_6upcQlCsj3j96gF0y2dzPymwyDRcnt0quDjCwQZvBzN13ga4i771gc8pibmsthM8tGrb-k_1FXjqqGu/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "School Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-08-04",
+          "images": 21
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-08-04"
+      },
+      "upd": "2026-08-04",
+      "total": 1
+    },
+    {
+      "title": "Nonohana Katarazu",
+      "link": "https://www.okomikyaki.top/2026/12/nonohana-katarazu.html",
+      "slug": "nonohana-katarazu",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxpB9fNcYbxrccPwarzFr5jig7WWRSIV4GBGtAj2TB1_7rk1nNCNt4DqHGhldaIijdt42W4kOYqUHYraVgs5XiWAxRQC21Gwrt0nTCAoIIQ3i7uqAIamasJfQEtNIxCw90BROiZqygM-CeNay752JPxPVnwRCV1oiNeo2CWrGko4nUKg25xNRrKQwx9G7M/s260/cover.jpg",
+      "labels": [
+        "Manga",
+        "Seinen",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-09-30",
+          "images": 16
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-09-30"
+      },
+      "upd": "2026-09-30",
       "total": 1
     }
   ]
