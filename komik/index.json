@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1109,
+  "total": 1110,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -45266,6 +45266,48 @@
         "d": "2026-06-29"
       },
       "upd": "2026-06-29",
+      "total": 3
+    },
+    {
+      "title": "The Barbarian's Bride",
+      "link": "https://www.okomikyaki.top/2026/12/the-barbarians-bride.html",
+      "slug": "the-barbarians-bride",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0YR4NP4ChsS5LUoVMijCAqSXTE6OJOdX213t5vVk5-StmxbBCFte4tAuf6lhm9rnVJtk8JFFI-Yqwzb6tnVij-fZ2g0jpSA0PYug3bb1Rwy-_o8bOvG8IUyzfQ36n3WY_WKESDE6egMIwiEwZW2R_KDIC_Mm75-s-7mY6vmwX3XSEwjNmAv2defUr-rR8/s260/cover.jpg",
+      "labels": [
+        "Fantasy",
+        "Manhwa",
+        "Romance",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-11-20",
+          "images": 68
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-11-20",
+          "images": 68
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-11-20",
+          "images": 67
+        }
+      ],
+      "latest": {
+        "n": 3,
+        "u": "?ch=3",
+        "d": "2026-11-20"
+      },
+      "upd": "2026-11-20",
       "total": 3
     }
   ]
