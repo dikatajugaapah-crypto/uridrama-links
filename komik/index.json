@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1117,
+  "total": 1120,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -45598,6 +45598,119 @@
         "d": "2026-10-29"
       },
       "upd": "2026-10-29",
+      "total": 2
+    },
+    {
+      "title": "Baka Deka Imouto ga Yatte Kuru!",
+      "link": "https://www.okomikyaki.top/2026/12/baka-deka-imouto-ga-yatte-kuru.html",
+      "slug": "baka-deka-imouto-ga-yatte-kuru",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTyJovefZ7XxsVK1ec492vHEWBNix1V1xNnmGYG_UttvpK0pOINWtJQoqvTGt53IzCAndEvYtOGtG7zxeLtdUWnPb111WlNTeOearszCehL93c-YT1Hyn9_OpHssSVd3cI5SuvNjWG1NxAkxXl4bwwJ61hYOBEqRfDO4U5MvBl5OuPeYWZFKxvDZBR5BOE/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Seinen",
+        "Slice of Life"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-09-06",
+          "images": 31
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-10-29",
+          "images": 25
+        }
+      ],
+      "latest": {
+        "n": 2,
+        "u": "?ch=2",
+        "d": "2026-10-29"
+      },
+      "upd": "2026-10-29",
+      "total": 2
+    },
+    {
+      "title": "Bouken Shinai Watashi no Isekai Manual",
+      "link": "https://www.okomikyaki.top/2026/12/bouken-shinai-watashi-no-isekai-manual.html",
+      "slug": "bouken-shinai-watashi-no-isekai-manual",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiopdKp-3wKzB4FBzS_HHuhn88B2dFPETEjp9SGeO5DPqdD0GvDN3VKUWnks2fpmaa-mXlQzf4_s8bRso6DwgLblsMDifjO2hTzUzJCX0tTiSjejQfkPRJom10tglB3IzIXV9cdka1toTed2q21MDuhjFJvDpx1kZ-00m2FQn-muUi4sIGt5z01RcGNJi5y/s260/cover.jpg",
+      "labels": [
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Manga",
+        "Shoujo",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-07-25",
+          "images": 35
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-07-25",
+          "images": 31
+        }
+      ],
+      "latest": {
+        "n": 2,
+        "u": "?ch=2",
+        "d": "2026-07-25"
+      },
+      "upd": "2026-07-25",
+      "total": 2
+    },
+    {
+      "title": "Garuru Girl",
+      "link": "https://www.okomikyaki.top/2026/12/garuru-girl.html",
+      "slug": "garuru-girl",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFGMpJFmBVCqkY6a5J2WxK1t9mYjfo81BRKyEBsEYTrTm1_IEMsm-pLb4YKyyc79616ZF968N_l1I7QfyQ1Wb40zrsLwBDhjM5LU5rdMNdFAc0p73gxgvl220Ygn-MBJ3zq1ewC_UMByc_qDxIwml4qRwvsDJKnt5vXnqlZtD_6-KE6PaHDWWiFsglF0L1/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Manga",
+        "Seinen"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-07-08",
+          "images": 46
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-09-02",
+          "images": 33
+        }
+      ],
+      "latest": {
+        "n": 2,
+        "u": "?ch=2",
+        "d": "2026-09-02"
+      },
+      "upd": "2026-09-02",
       "total": 2
     }
   ]
