@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1184,
+  "total": 1187,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -48220,6 +48220,138 @@
       },
       "upd": "2026-12-13",
       "total": 487
+    },
+    {
+      "title": "True Education",
+      "link": "https://www.okomikyaki.top/2026/12/true-education.html",
+      "slug": "true-education",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqzrtGgYGRXBdUEvJ4aHNLLpsIIMv9DOUPP2WWmplg-uFD08ccbZZhMrpwDmRQ-oGJtMhR3Hv6-ksceryCk_iJj0TXIQK71AnkCcgOL-z0jWst2lLCrOH-tGcnahZXGqd3NzlKUu0JR2Dmt1LgPNXFJfw3_7jyzW82dwFs7l6HNB8wQ7aW2ulKSLR4C06z/s260/true-education.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "School Life",
+        "Seinen",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 251,
+          "u": "?ch=251",
+          "d": "2026-06-27",
+          "images": 64
+        },
+        {
+          "n": 252,
+          "u": "?ch=252",
+          "d": "2026-07-20",
+          "images": 66
+        },
+        {
+          "n": 256,
+          "u": "?ch=256",
+          "d": "2026-08-07",
+          "images": 73
+        }
+      ],
+      "latest": {
+        "n": 256,
+        "u": "?ch=256",
+        "d": "2026-08-07"
+      },
+      "upd": "2026-08-07",
+      "total": 256
+    },
+    {
+      "title": "Ruri Dragon",
+      "link": "https://www.okomikyaki.top/2026/12/ruri-dragon.html",
+      "slug": "ruri-dragon",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzYVefeQbsk_psE7QbFAPJ-BKBIYhGpBo7n-XO3PnXAw9BKyYshG9JG2T5VFOA66mOk6_clZgX_wTe9rJqw0NEbGgItUdg03E2RuRLEGUSjEkx55viocqnO2OWghtAoWs9ZGxZavPJjWM9y1iP_0jmUH3njdVGsDhCYvBw6twGlLbJY5RjMtkZJw48bqhM/s260/ruri-dragon.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Shounen",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 52,
+          "u": "?ch=52",
+          "d": "2026-10-26",
+          "images": 21
+        },
+        {
+          "n": 53,
+          "u": "?ch=53",
+          "d": "2026-11-01",
+          "images": 19
+        },
+        {
+          "n": 54,
+          "u": "?ch=54",
+          "d": "2026-12-13",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 54,
+        "u": "?ch=54",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 54
+    },
+    {
+      "title": "Home Plate Villain",
+      "link": "https://www.okomikyaki.top/2026/12/home-plate-villain.html",
+      "slug": "home-plate-villain",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYxcuBmSiKBn150uDAlNpnJ0sgesQUGwNd3B47jjQ17LwhJM-GACH9WbjGsnmQQqUQ_itrjD1qLzhhk7P6jgyHBVoairHZ8oG21BK1Dn8YytBhZXhhUHz1c1lyNH2gLFL7G0QIwZgAce6QfuwuFB53oRzgQrbcX014JyQFvsj3OVmvxJwv3xRPtL4TAFko/s260/home-plate-villain.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Shounen",
+        "Sports",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 139,
+          "u": "?ch=139",
+          "d": "2026-12-10",
+          "images": 40
+        },
+        {
+          "n": 140,
+          "u": "?ch=140",
+          "d": "2026-12-12",
+          "images": 40
+        },
+        {
+          "n": 141,
+          "u": "?ch=141",
+          "d": "2026-12-13",
+          "images": 46
+        }
+      ],
+      "latest": {
+        "n": 141,
+        "u": "?ch=141",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 141
     }
   ]
 }
