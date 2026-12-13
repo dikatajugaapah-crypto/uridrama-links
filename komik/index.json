@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1131,
+  "total": 1132,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -46132,6 +46132,42 @@
       },
       "upd": "2026-09-11",
       "total": 1
+    },
+    {
+      "title": "Datte, Watashi wa Freedom! - Makou-shi Fey, Kodai Bunmei ni Idomimasu",
+      "link": "https://www.okomikyaki.top/2026/12/datte-watashi-wa-freedom-makou-shi-fey-kodai-bunmei-ni-idomimasu.html",
+      "slug": "datte-watashi-wa-freedom-makou-shi-fey-kodai-bunmei-ni-idomimasu",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6GfCifgaHr7GwQPlL8Acb-DwNkK10aENsCRsNklutvQjrElkf6fQCp8Qh-xk6mIszFKEsxlooihF6SAzmdbrA1VhBiZ7aR2Rpj-UXe-cU7_3cY2fKHLsCMILmZZaqdyIPpvQeKNX3nbHKWKiDaP7mM4PvHCTRco4tpIu_QO3ZAueBW7v4yo2HoTgjx7S0/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 0,
+          "u": "?ch=0",
+          "d": "2026-08-05",
+          "images": 7
+        },
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-08-06",
+          "images": 33
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-08-06"
+      },
+      "upd": "2026-08-06",
+      "total": 2
     }
   ]
 }
