@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1187,
+  "total": 1190,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -48352,6 +48352,144 @@
       },
       "upd": "2026-12-13",
       "total": 141
+    },
+    {
+      "title": "Isekai Ojisan",
+      "link": "https://www.okomikyaki.top/2026/12/isekai-ojisan.html",
+      "slug": "isekai-ojisan",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlx00qPQrAedt3O-ekQ5IC8vbvpI91ke72KOYGxmnDFsn6iYR0L3uYRqX1I_0c7y8LgR-2gtY9S5Ua1b9iEG18GfVbNhNmkCviMq_vU4WhmAgQAisNDUQnqYGt9eo_U-KHJVm6HL_2QCDbo2AngmW1Dz4V2vZ07O_wtwadu1fft36aGtstt7jcR_4IDu4_/s260/isekai-ojisan.jpg",
+      "labels": [
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Romance",
+        "Seinen",
+        "Slice of Life",
+        "Tragedy",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 80.6,
+          "u": "?ch=80.6",
+          "d": "2026-11-01",
+          "images": 14
+        },
+        {
+          "n": 81,
+          "u": "?ch=81",
+          "d": "2026-11-10",
+          "images": 14
+        },
+        {
+          "n": 82,
+          "u": "?ch=82",
+          "d": "2026-12-13",
+          "images": 32
+        }
+      ],
+      "latest": {
+        "n": 82,
+        "u": "?ch=82",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 82
+    },
+    {
+      "title": "The Genius Who Sees Through the World",
+      "link": "https://www.okomikyaki.top/2026/12/the-genius-who-sees-through-the-world.html",
+      "slug": "the-genius-who-sees-through-the-world",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9W9JGj1jgi7nfQvKfAUcO7sbW6U88AQKzvgO7WyXBz1-vV1FSuDdM_gb1gP5N1W15fP-l6Ucco4Fh9yDzAfAqvUM9wytkHziKOypGtekhGoGW9bjmsmVUK6u5FWYlELz4E4TKrqUlt26wzrPKFA-uc4p91snUGpnHiWWCqt4kmK6ND7pO6Gr3shyn3xf_/s260/the-genius-who-sees-through-the-world.jpg",
+      "labels": [
+        "Adventure",
+        "Drama",
+        "Shounen",
+        "Supernatural",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 69,
+          "u": "?ch=69",
+          "d": "2026-11-06",
+          "images": 151
+        },
+        {
+          "n": 70,
+          "u": "?ch=70",
+          "d": "2026-12-08",
+          "images": 117
+        },
+        {
+          "n": 71,
+          "u": "?ch=71",
+          "d": "2026-12-13",
+          "images": 155
+        }
+      ],
+      "latest": {
+        "n": 71,
+        "u": "?ch=71",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 71
+    },
+    {
+      "title": "Sword Art Online: Unital Ring",
+      "link": "https://www.okomikyaki.top/2026/12/sword-art-online-unital-ring.html",
+      "slug": "sword-art-online-unital-ring",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWfHET6VNiaUAG5yw2ToX7hDfT5b-VrS5zyZbxXIYTOqL_WhglqH0UCt9g_pesg1vDGXo_ncBH6hYvZY0aaJy_ak0qNDh0aYKYj-_p-J1Xdxi_KQ1gjv_mPhsAyVRwMgvd7eCRogBRoVIK9qmHZTH3qlRsyabuwoamiiazxRIOC_cTJJnZ5dnMN32xcxvA/s260/sword-art-online-unital-ring.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Harem",
+        "Romance",
+        "Sci-fi",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-11-27",
+          "images": 17
+        },
+        {
+          "n": 22.1,
+          "u": "?ch=22.1",
+          "d": "2026-12-09",
+          "images": 16
+        },
+        {
+          "n": 22.2,
+          "u": "?ch=22.2",
+          "d": "2026-12-13",
+          "images": 18
+        }
+      ],
+      "latest": {
+        "n": 22.2,
+        "u": "?ch=22.2",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 27
     }
   ]
 }
