@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1175,
+  "total": 1176,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -47818,6 +47818,51 @@
       },
       "upd": "2026-12-05",
       "total": 150
+    },
+    {
+      "title": "Magic Emperor",
+      "link": "https://www.okomikyaki.top/2026/12/magic-emperor.html",
+      "slug": "magic-emperor",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjv2XcVPcJDXl4pDOPMM9TPug2xlCBzgC76zOOVWpe9rgTRXaIfrdMPPPweZLdKv_bRDFSHx-n-n7o4kxNzNhw6uCj9Dua8XGipGTejPPDC_f0_r6HxWMdM6bhYVA5ZSBuN9QEkno5h1FZirEVGzAREMGF8zphzZXhSZcZyr7UDQuoxAneOHTexObhhX9lI/s260/magic-emperor.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Magic",
+        "Martial Arts",
+        "Supernatural",
+        "Manhua"
+      ],
+      "rate": "15+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 946,
+          "u": "?ch=946",
+          "d": "2026-12-11",
+          "images": 49
+        },
+        {
+          "n": 947,
+          "u": "?ch=947",
+          "d": "2026-12-12",
+          "images": 41
+        },
+        {
+          "n": 948,
+          "u": "?ch=948",
+          "d": "2026-12-13",
+          "images": 48
+        }
+      ],
+      "latest": {
+        "n": 948,
+        "u": "?ch=948",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 948
     }
   ]
 }
