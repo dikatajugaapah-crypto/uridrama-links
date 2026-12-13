@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1141,
+  "total": 1144,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -46449,6 +46449,98 @@
         "d": "2026-07-21"
       },
       "upd": "2026-07-21",
+      "total": 1
+    },
+    {
+      "title": "Kimi to Sumitai Undine",
+      "link": "https://www.okomikyaki.top/2026/12/kimi-to-sumitai-undine.html",
+      "slug": "kimi-to-sumitai-undine",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjD8DvRBPuXmO6vwEsC_C_x02Qz-A8-8HcLd2jWVNd3jcYAFkp27tmeoA0N_z7UN7mQIrA1iNLrJDRuTjI5fdf2uZnSXzfJNAycr0WPzGWU7RuOl55ocDBov9AoGuAFNwce2HFvshRMpX_hJIytWL2JJ56lDxYDfWEolIY6eCRly4wIBnK3tXdeTD5s16id/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-06-29",
+          "images": 47
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-06-29"
+      },
+      "upd": "2026-06-29",
+      "total": 1
+    },
+    {
+      "title": "Mijuku na Inma de Kyoushuku Desu",
+      "link": "https://www.okomikyaki.top/2026/12/mijuku-na-inma-de-kyoushuku-desu.html",
+      "slug": "mijuku-na-inma-de-kyoushuku-desu",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUeqADOdD12Ln75dZFKveSLYbWNLvx0-a919jRWXWVzjVH6qlQ6numiLyM5cT5eH2rYfpwl5dPCi2uGipCryT1cIXXwPYWDKsf6sQhWWgwIN6BDJU0SmCounzMGdBA95cwvDHcj2TyBh2GFnNiQtPftytR1rwXeJDmuRCKY4SsjoiBFLtv_NOZO8NQczhY/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Harem",
+        "Manga",
+        "Romance"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-08-02",
+          "images": 36
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-08-02"
+      },
+      "upd": "2026-08-02",
+      "total": 1
+    },
+    {
+      "title": "Moto Saikyou Boukensha no Rojiura Caffe Nonbiri Kaigyouroku",
+      "link": "https://www.okomikyaki.top/2026/12/moto-saikyou-boukensha-no-rojiura-caffe-nonbiri-kaigyouroku.html",
+      "slug": "moto-saikyou-boukensha-no-rojiura-caffe-nonbiri-kaigyouroku",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrlauWxEXcoekJ3bUpoBvoUBFAAkG1Ah8zgriq1YTyMwvlwIeB0vqrOzcM3HRetTM-4_a4i76G1T2y6AuXjZfiBdA9Aj55tur3pLfm5WC8TpOBEdg9rjw4AIv3QlkSklgCtwHwAPRoJgYUUsf9HPlWoByBxB0CWrI-CcZdjJ3OtqLCm8f-cQOijLERvvL3/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Manga",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-06-29",
+          "images": 40
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-06-29"
+      },
+      "upd": "2026-06-29",
       "total": 1
     }
   ]
