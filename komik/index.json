@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1180,
+  "total": 1182,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -48042,6 +48042,95 @@
       },
       "upd": "2026-12-13",
       "total": 7
+    },
+    {
+      "title": "I Am a Max-Level Priestess in Another World",
+      "link": "https://www.okomikyaki.top/2026/12/i-am-a-max-level-priestess-in-another-world.html",
+      "slug": "i-am-a-max-level-priestess-in-another-world",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgghcRPBJuB_afqr-TYrY-r5sD17jPtImcAWbBhvi34gqOikUALWz8FCJO0gmvNI8WybcQDhroUjjwIq349DDON9ysOR07wOg8a21FR6r3re3NAJyKnqAv7cB7vf58Cyt1cMjDHmclqRj50OX81WVLGtedZwlH_wwua0QJH3JgF2RlqSNwWuBM51K6s67vA/s260/i-am-a-max-level-priestess-in-another-world.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Gender Bender",
+        "Isekai",
+        "Shoujo Ai",
+        "Shounen",
+        "Manhua",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-12-11",
+          "images": 49
+        },
+        {
+          "n": 36,
+          "u": "?ch=36",
+          "d": "2026-12-12",
+          "images": 50
+        },
+        {
+          "n": 37,
+          "u": "?ch=37",
+          "d": "2026-12-13",
+          "images": 42
+        }
+      ],
+      "latest": {
+        "n": 37,
+        "u": "?ch=37",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 37
+    },
+    {
+      "title": "The Great Mage Returns After 4000 Years",
+      "link": "https://www.okomikyaki.top/2026/12/the-great-mage-returns-after-4000-years.html",
+      "slug": "the-great-mage-returns-after-4000-years",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcW5Iz3wXqnZV1dmVmZ-5a9ZazrsmaX80dbpAFCCwZem6hS1xKv98L6A1FC5zn-yQrriTVnfN6Tv9JtRVhUxugeCb1TFgF1W5Yfi8Vcnhum1u2YjlpZRoZLK5B_wO65xa_4sPI9YZRHrlpnY9GoI86ZmBdi0u7EoGnYbyVMKpVeY21-Q7u6bmHMm5AEk6K/s260/the-great-mage-returns-after-4000-years.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 285,
+          "u": "?ch=285",
+          "d": "2026-11-29",
+          "images": 94
+        },
+        {
+          "n": 286,
+          "u": "?ch=286",
+          "d": "2026-12-06",
+          "images": 101
+        },
+        {
+          "n": 287,
+          "u": "?ch=287",
+          "d": "2026-12-13",
+          "images": 94
+        }
+      ],
+      "latest": {
+        "n": 287,
+        "u": "?ch=287",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 287
     }
   ]
 }
