@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1112,
+  "total": 1113,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -45396,6 +45396,49 @@
         "d": "2026-12-04"
       },
       "upd": "2026-12-04",
+      "total": 3
+    },
+    {
+      "title": "Watashi de Doutei Suteta Kuse ni",
+      "link": "https://www.okomikyaki.top/2026/12/watashi-de-doutei-suteta-kuse-ni.html",
+      "slug": "watashi-de-doutei-suteta-kuse-ni",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA9Ov8_bztZnrSVlqTaNZ6eCmRTlAvVrRmb_UNmogqweawaOryRLK84QBANEtzJ96dPHpNPK5m_h0lJ6s4JMSzANwPprShtQbI4CfqYUiXIiEHS2Mba_048RzKL5GdSCR8QnGS08S8xEH1UvUAOJYK6zIoMgsgebWmQlpKDB5vcUoZM6tPp7ZfnoEGjqGH/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Manga",
+        "Romance",
+        "School Life"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-10-01",
+          "images": 38
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-11-01",
+          "images": 25
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-11-24",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 3,
+        "u": "?ch=3",
+        "d": "2026-11-24"
+      },
+      "upd": "2026-11-24",
       "total": 3
     }
   ]
