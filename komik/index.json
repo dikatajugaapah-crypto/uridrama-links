@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1114,
+  "total": 1117,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -45483,6 +45483,122 @@
       },
       "upd": "2026-07-21",
       "total": 3
+    },
+    {
+      "title": "Akebi-chan no Sailor Fuku",
+      "link": "https://www.okomikyaki.top/2026/12/akebi-chan-no-sailor-fuku.html",
+      "slug": "akebi-chan-no-sailor-fuku",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmEA0-Fowb9I4u6EfMxQyxgKWVGe2cDh7_DJAp9ui6ZqyUJOVTZQ1I5i2shlkXJ1eKfIWCtT5fQ78UrUYwYrpV_f6eebhBPfedF2qbiC_n-d_BQ1YJY6RRF_Q5ipj0rWYBuRmRVt6iNGZ0OHywo-Z_9h1LGOwx_bEcCncKG7XD4vUQ4VwQzip0D6ZA1UQg/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Manga",
+        "School Life",
+        "Seinen",
+        "Shounen",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-08-25",
+          "images": 28
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-08-27",
+          "images": 29
+        }
+      ],
+      "latest": {
+        "n": 2,
+        "u": "?ch=2",
+        "d": "2026-08-27"
+      },
+      "upd": "2026-08-27",
+      "total": 2
+    },
+    {
+      "title": "Amphisbaena no Kuchizuke",
+      "link": "https://www.okomikyaki.top/2026/12/amphisbaena-no-kuchizuke.html",
+      "slug": "amphisbaena-no-kuchizuke",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh5Ukdi5Bk6mvmrXnxDLxMn6875Aq2tLtJutUBF6sHr00nwo_fL4ivhq_lK9OFyQGTnskj3C8C0UTQnmcgAhuU4lSGS66DblHwk0f0erzTno3-zwANwbt9Ur7HRPgHNqpccw1jDwSdB-WEkOBKHR5zm7c6C43KTu0M5E8JlbNJkwBwIngl1CbRf18Fjwsl/s260/cover.jpg",
+      "labels": [
+        "Manga",
+        "Mystery",
+        "Romance",
+        "School Life",
+        "Seinen"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-10-06",
+          "images": 72
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-12-04",
+          "images": 46
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-12-10",
+          "images": 39
+        }
+      ],
+      "latest": {
+        "n": 3,
+        "u": "?ch=3",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-10",
+      "total": 3
+    },
+    {
+      "title": "Asobi no Kankei",
+      "link": "https://www.okomikyaki.top/2026/12/asobi-no-kankei.html",
+      "slug": "asobi-no-kankei",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjYHaIN12tZv2eZkN_TF3v1knOXvZMTR2kKePjYrj3aU4HHC3YwdQFOBal36tEIV_C7aAEOhGUwyjMvLH-OGOVOe3fc6atzcF8QcOkfVIujjiKLqaSq6kc9uLTp0ccnEO4L7aFlC8Z5v2w6Pikq8sIRWDC0LDNNIp6dvI9tZMl6vo9EhJxFlGODSCql9bs/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "Romance"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-09-25",
+          "images": 50
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-10-29",
+          "images": 30
+        }
+      ],
+      "latest": {
+        "n": 2,
+        "u": "?ch=2",
+        "d": "2026-10-29"
+      },
+      "upd": "2026-10-29",
+      "total": 2
     }
   ]
 }
