@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1129,
+  "total": 1131,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -46058,6 +46058,80 @@
       },
       "upd": "2026-10-29",
       "total": 6
+    },
+    {
+      "title": "Toshishita no Josei Kyoukan ni Kyou mo Shikatteitadaketa",
+      "link": "https://www.okomikyaki.top/2026/12/toshishita-no-josei-kyoukan-ni-kyou-mo-shikatteitadaketa.html",
+      "slug": "toshishita-no-josei-kyoukan-ni-kyou-mo-shikatteitadaketa",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEh4OwUWnElNtQvoVDQhNMMV0v5VF8T01xODXkBq8o_nnHERIwqz9Vj20lVQhoxZALWIycL8-OU6c5ImYVxYZ2TlfCLJ14H1SWvPJDhLdrLS9_2cAv8gHKvj5OHjnp-iMlei_No2wMbm0mdZm_S-B6RpzerIA-yK_YveY1IF-xBWv43Eaz5HwEzJ-JvGW9/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Manga",
+        "Romance",
+        "School Life",
+        "Supernatural"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-07-29",
+          "images": 37
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-08-21",
+          "images": 22
+        }
+      ],
+      "latest": {
+        "n": 2,
+        "u": "?ch=2",
+        "d": "2026-08-21"
+      },
+      "upd": "2026-08-21",
+      "total": 2
+    },
+    {
+      "title": "Elf, Juukishi wo Hirou",
+      "link": "https://www.okomikyaki.top/2026/12/elf-juukishi-wo-hirou.html",
+      "slug": "elf-juukishi-wo-hirou",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgIi3c1HIFJnmzgqNPNkGYLh8OTX42DBVEwnBV5YPYvS65so5k9TJtu8ilZQwCA_eOsKNH3slubHBIirxzDy7MqeigJhLkZ6_at0z6IMyDBoqdE8qCkbAsL9c1vTIax_Cgq1ceOsrCNHYnvele9qNO3am6KpVE8-a9hZwtQRaC1PWvmf9_WpwUfcyw-aQh/s260/cover.jpg",
+      "labels": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Manga",
+        "Slice of Life"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-09-11",
+          "images": 26
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-09-11"
+      },
+      "upd": "2026-09-11",
+      "total": 1
     }
   ]
 }
