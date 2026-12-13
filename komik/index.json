@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1108,
+  "total": 1109,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -45223,6 +45223,49 @@
         "d": "2026-12-05"
       },
       "upd": "2026-12-05",
+      "total": 3
+    },
+    {
+      "title": "Tales of the Nonhuman",
+      "link": "https://www.okomikyaki.top/2026/12/tales-of-the-nonhuman.html",
+      "slug": "tales-of-the-nonhuman",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtsu4LaNaarR3HqfPHi281oCcw4tIeFMc-BLkSwvPKbvYhBo_PrNcK_5iUF4Q04py6SKPzQObivl8MGvF0DFKupBXYWkg5IXP6oWwOSoVEdVbGGGcFGPl3Sogvx6IT-U_SU3SL1LGzBzwGHU5-dK_lfln7BAcDPLvdyLQXuPA3lXl66uJNJAFasWdyUbqU/s260/cover.jpg",
+      "labels": [
+        "Fantasy",
+        "Manhwa",
+        "Sci-fi",
+        "Seinen",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-06-24",
+          "images": 68
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-06-24",
+          "images": 81
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-06-29",
+          "images": 76
+        }
+      ],
+      "latest": {
+        "n": 3,
+        "u": "?ch=3",
+        "d": "2026-06-29"
+      },
+      "upd": "2026-06-29",
       "total": 3
     }
   ]
