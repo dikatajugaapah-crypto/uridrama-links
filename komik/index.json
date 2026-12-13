@@ -18700,12 +18700,6 @@
       "type": "Manhua",
       "last3": [
         {
-          "n": 25,
-          "u": "?ch=25",
-          "d": "2026-11-23",
-          "images": 76
-        },
-        {
           "n": 26,
           "u": "?ch=26",
           "d": "2026-12-08",
@@ -18716,15 +18710,21 @@
           "u": "?ch=27",
           "d": "2026-12-08",
           "images": 69
+        },
+        {
+          "n": 28,
+          "u": "?ch=28",
+          "d": "2026-12-13",
+          "images": 77
         }
       ],
       "latest": {
-        "n": 27,
-        "u": "?ch=27",
-        "d": "2026-12-08"
+        "n": 28,
+        "u": "?ch=28",
+        "d": "2026-12-13"
       },
-      "upd": "2026-12-11",
-      "total": 27
+      "upd": "2026-12-13",
+      "total": 28
     },
     {
       "title": "Dwarf no Saikyou Kenshi, Elf no Youjo ni Tensei shite Mitame mo Saikyou ni Naru!",
