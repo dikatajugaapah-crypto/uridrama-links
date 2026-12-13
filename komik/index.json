@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1156,
+  "total": 1157,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -46990,6 +46990,49 @@
       },
       "upd": "2026-12-13",
       "total": 64
+    },
+    {
+      "title": "Return of the Legend",
+      "link": "https://www.okomikyaki.top/2026/12/return-of-the-legend.html",
+      "slug": "return-of-the-legend",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEho4pFBZPQ-wMRa7UiYw9yj1JvpL4hsqQ0x-i4nM-6rLnicLumL_SpE3XdosdQPTHGImvipv1XjX0QGLNF9ZrO2kFkHz4KSUjSVczP6g_i4JweToyNT0F15uzmAucL200Nzyn7jdTu1MVw99trhpvyuZ3YgZridFBvzvh4i6pZddh3UeKl9/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Manhwa",
+        "Reincarnation",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 192,
+          "u": "?ch=192",
+          "d": "2026-11-27",
+          "images": 109
+        },
+        {
+          "n": 193,
+          "u": "?ch=193",
+          "d": "2026-12-03",
+          "images": 102
+        },
+        {
+          "n": 194,
+          "u": "?ch=194",
+          "d": "2026-12-08",
+          "images": 98
+        }
+      ],
+      "latest": {
+        "n": 194,
+        "u": "?ch=194",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-08",
+      "total": 194
     }
   ]
 }
