@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1120,
+  "total": 1123,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -45712,6 +45712,130 @@
       },
       "upd": "2026-09-02",
       "total": 2
+    },
+    {
+      "title": "Hon nara Uru hodo - Furuhonya Juugatsudou to Sono Kyaku",
+      "link": "https://www.okomikyaki.top/2026/12/hon-nara-uru-hodo-furuhonya-juugatsudou-to-sono-kyaku.html",
+      "slug": "hon-nara-uru-hodo-furuhonya-juugatsudou-to-sono-kyaku",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhU3-vbE4-fcEL8jkB_YpbT4AQ0STjptli_FSFRXAfCcO8HUEnIA26tRjXHT5eHhOIAz06RaX2mgN937jZadw7p58YdtepFWyo98qL-DPc8EP45xmNc1dJGpWpyVcnFiEGTxBORON-b-KQ00jOSikUkA576YK9RRzyDlJ_P_MjKx-NzwRhHqB-CDZfqV0l6/s260/cover.jpg",
+      "labels": [
+        "Drama",
+        "Manga",
+        "Mystery",
+        "Seinen",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-09-08",
+          "images": 34
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-09-23",
+          "images": 16
+        }
+      ],
+      "latest": {
+        "n": 2,
+        "u": "?ch=2",
+        "d": "2026-09-23"
+      },
+      "upd": "2026-09-23",
+      "total": 2
+    },
+    {
+      "title": "JK Modeler's Guide",
+      "link": "https://www.okomikyaki.top/2026/12/jk-modelers-guide.html",
+      "slug": "jk-modelers-guide",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8zyBDyH2I9owsy_TkkWsehQ8UYXRQZxsq_Ay5bk6xivJUeVrs1vGxRhh8mLJ9LVs_HowHXr_upi1Op82vbiUD2siL7iXUTEV-UzJnsKIlFqwg-nFEbk6-LCnPZx2mL8E2ZIbIG0UROPFtlT3Yxmg1vW1DP5TE7bZiheDx2GTiIfTZJHmNnTRSLDSCEQFI/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Manga",
+        "School Life",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-08-31",
+          "images": 19
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-09-07",
+          "images": 20
+        },
+        {
+          "n": 4,
+          "u": "?ch=4",
+          "d": "2026-09-07",
+          "images": 21
+        }
+      ],
+      "latest": {
+        "n": 4,
+        "u": "?ch=4",
+        "d": "2026-09-07"
+      },
+      "upd": "2026-09-07",
+      "total": 4
+    },
+    {
+      "title": "Koushiki Furin",
+      "link": "https://www.okomikyaki.top/2026/12/koushiki-furin.html",
+      "slug": "koushiki-furin",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3pk9jbAvvQbHhV4tix4GqvDVDM5yysEy1HCxkMBttFvnJzYy5UCYO8WzDcCTyEsykz6Xa5z9NRZHIHufBDtpYYS2LN6Dqz45C6qYIRd9aXWO1zfAWnkSrhqH65Rb-pNrcPpyVqBYend4LJ8oV79Gp0ZCYdLypv2X8zvdDc2SSd9mcPEs0XxGZcq0Pyjl9/s260/cover.jpg",
+      "labels": [
+        "Adult",
+        "Drama",
+        "Ecchi",
+        "Manga",
+        "Psychological",
+        "Romance",
+        "Seinen"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-10-08",
+          "images": 19
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-10-12",
+          "images": 22
+        },
+        {
+          "n": 12.5,
+          "u": "?ch=12.5",
+          "d": "2026-10-14",
+          "images": 38
+        }
+      ],
+      "latest": {
+        "n": 12.5,
+        "u": "?ch=12.5",
+        "d": "2026-10-14"
+      },
+      "upd": "2026-10-14",
+      "total": 13
     }
   ]
 }
