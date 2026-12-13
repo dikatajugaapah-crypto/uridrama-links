@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1126,
+  "total": 1129,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -45947,6 +45947,117 @@
       },
       "upd": "2026-06-15",
       "total": 2
+    },
+    {
+      "title": "Sefure ga Zenzen Warikitte Kurenai",
+      "link": "https://www.okomikyaki.top/2026/12/sefure-ga-zenzen-warikitte-kurenai.html",
+      "slug": "sefure-ga-zenzen-warikitte-kurenai",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlaFxi3KwXbUgX3KtVkIOgPT39EzOSNn2a9ajZeJfnSw5HFlm_E0JyqVJ13xKFj8oTr1IUPX-4Zs_SyjmQBjS-LzbTWUjxp0cfx8rCXugRwBbBIVSX4CvaJ0F52u2PBqHpwhMc70Ed1B9Qag9GsM9AA-cbHYBpLkFScX98aEqXMT3KN8jjR0-U6pL7yhno/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Ecchi",
+        "Manga",
+        "Romance",
+        "Seinen"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-07-30",
+          "images": 37
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-08-26",
+          "images": 27
+        }
+      ],
+      "latest": {
+        "n": 2,
+        "u": "?ch=2",
+        "d": "2026-08-26"
+      },
+      "upd": "2026-08-26",
+      "total": 2
+    },
+    {
+      "title": "Tegami no Majo no Okuri Tabi",
+      "link": "https://www.okomikyaki.top/2026/12/tegami-no-majo-no-okuri-tabi.html",
+      "slug": "tegami-no-majo-no-okuri-tabi",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUyLf6KDqrHPLqmFhAk_96p5iM7mV7imONGF1Mp4EVd_1fPgSqC0ImuLGoQ7fa53q5oeqpSI-O4-LllnFpGP8YvA8wBmBkSs1Kpcb651ZFfByw-Mvps0wMd5rlw71kxsJviyJTXSrE_Sr_vmFhHbZwA6YozvfJn-3C9u8SlBhyphenhyphenYBDSPl8pakaKZq4ahBql/s260/cover.jpg",
+      "labels": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Manga",
+        "Slice of Life"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-08-30",
+          "images": 32
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-09-26",
+          "images": 40
+        }
+      ],
+      "latest": {
+        "n": 2,
+        "u": "?ch=2",
+        "d": "2026-09-26"
+      },
+      "upd": "2026-09-26",
+      "total": 2
+    },
+    {
+      "title": "Tensei Daiseijo No Isekai Nonbiri Kikou",
+      "link": "https://www.okomikyaki.top/2026/12/tensei-daiseijo-no-isekai-nonbiri-kikou.html",
+      "slug": "tensei-daiseijo-no-isekai-nonbiri-kikou",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpgzlYus0Js9jg7fQ7QR7EcGODItwI-oa6X2Ytvwra0m2JhnWsQwMtGIulvjbjV5G_uf9u8WILIckOb_l9Nd1cKWPBXDcQ_DHLgj2PDts6kwcAIeWqhuxXsgTs7S51vh7__1uFpkgPlG_0XFzDhUU0wJfqUM6IO-qbv_nXBBMINRSLgM3cLWQgSpTMh3Kb/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Manga",
+        "Slice of Life"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2022-10-05",
+          "images": 44
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-10-29",
+          "images": 36
+        }
+      ],
+      "latest": {
+        "n": 6,
+        "u": "?ch=6",
+        "d": "2026-10-29"
+      },
+      "upd": "2026-10-29",
+      "total": 6
     }
   ]
 }
