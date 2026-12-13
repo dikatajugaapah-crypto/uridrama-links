@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1138,
+  "total": 1141,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -46355,6 +46355,100 @@
         "d": "2026-09-06"
       },
       "upd": "2026-09-06",
+      "total": 1
+    },
+    {
+      "title": "Jijo Nanoni... Seiken wo Nuite Shimatta!",
+      "link": "https://www.okomikyaki.top/2026/12/jijo-nanoni-seiken-wo-nuite-shimatta.html",
+      "slug": "jijo-nanoni-seiken-wo-nuite-shimatta",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSN_F9CBQzxG10s4NbCdmJgnIs1WtIxhot9jshMfdZRZPhHjjvCCHCaN90Y2UfSIUVxfTpdXzH-cjDM8wBjqebRcigdks3DifO8TY8Eb0_dMbNKg5b3cqXUPN-hFTjHKEEz5lwyNo-ZYBvn4-ivoThkYkCbPUPt4tvOims6iFSX5AI6f90PbidOUHDESkz/s260/cover.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Harem",
+        "Manga",
+        "Romance",
+        "Shoujo"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-08-26",
+          "images": 46
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-08-26"
+      },
+      "upd": "2026-08-26",
+      "total": 1
+    },
+    {
+      "title": "Kaijin Fugeki",
+      "link": "https://www.okomikyaki.top/2026/12/kaijin-fugeki.html",
+      "slug": "kaijin-fugeki",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie0OSOHhvXN4xNC2zH0QRrAv0uvSRE5LdPfis_J11pzeB2HheeuAyK-J2FXHaKP_gRBTEJbUoeUMAoFo0hfyfpwrj1dIInHX__pcsjE1VerNrnV0ntTAdu3IXyzwPakQffKDl1vh9Xf1oKgUIO8spEhD7Gv0g1ADG_UcmyK1lt4oJQEBJopAG1dgTWOcDE/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Manga",
+        "Sci-fi"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-07-21",
+          "images": 79
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-07-21"
+      },
+      "upd": "2026-07-21",
+      "total": 1
+    },
+    {
+      "title": "Keiyaku kara Hajimeru Boy Meets Girl - Oyakata, Sora kara Dark Elf no Onnanoko ga!",
+      "link": "https://www.okomikyaki.top/2026/12/keiyaku-kara-hajimeru-boy-meets-girl-oyakata-sora-kara-dark-elf-no-onnanoko-ga.html",
+      "slug": "keiyaku-kara-hajimeru-boy-meets-girl-oyakata-sora-kara-dark-elf-no-onnanoko-ga",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVhFF17KEFrHiHir7w_Z_22E7gRSpcnIPT0u2X2o6HDNNYtpFOKBCagr6TYdIfqyec73WNDExlinKzIttsrPndmUFiQH9yw4dtHzFW-SrW6oa50rbpg0QscB1A3LpNCFOkuYnrOFh2o8Su-2RnMnqmCKvY2a0s3s6QZRtRA4IsIeUFm1xFiDDaVSB5J2QB/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manga",
+        "Seinen"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-07-21",
+          "images": 25
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-07-21"
+      },
+      "upd": "2026-07-21",
       "total": 1
     }
   ]
