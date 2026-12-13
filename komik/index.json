@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1123,
+  "total": 1126,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -45836,6 +45836,117 @@
       },
       "upd": "2026-10-14",
       "total": 13
+    },
+    {
+      "title": "Maou Taoshita Shi Kaeru Ka",
+      "link": "https://www.okomikyaki.top/2026/12/maou-taoshita-shi-kaeru-ka.html",
+      "slug": "maou-taoshita-shi-kaeru-ka",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh78UYr8ry6TbYoIFzmdKrKqKcOak6j7_xQgIqaO1XNCqnJ7_T2Hb3GIhWZlAMZDUzbeVs07qXGF1UHwYrPnaU6lfBxOW5eE2902x76UJZI7dMhQv1B7htErfiFimhqXYqKqMYedFq5Pj-DFN0RgKYSIXbUppX1Xhb2N9Cl1ktUfCNA6JVocnH4ydjfDeTz/s260/cover.jpg",
+      "labels": [
+        "Fantasy",
+        "Manga",
+        "Psychological",
+        "Seinen",
+        "Tragedy"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-09-06",
+          "images": 62
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-11-07",
+          "images": 40
+        }
+      ],
+      "latest": {
+        "n": 2,
+        "u": "?ch=2",
+        "d": "2026-11-07"
+      },
+      "upd": "2026-11-07",
+      "total": 2
+    },
+    {
+      "title": "Re:teen – Mayu no Naka de Mou Ichido 10-dai no Kimi to Au",
+      "link": "https://www.okomikyaki.top/2026/12/reteen-mayu-no-naka-de-mou-ichido-10-dai-no-kimi-to-au.html",
+      "slug": "reteen-mayu-no-naka-de-mou-ichido-10-dai-no-kimi-to-au",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEib8qiE3ugYBIMFbYEwNStN5hE5z-tfXA8wu6V26wEWNqsJabnFxnafT8QSrxWPjz7UByV3GhJz6zpMz62KDvLCnF_UaJzzhkV9U6SmeiY5y8iptPS5FmAwNYlsNqiqO9wV5L51XSkjQ0Mq7DaQcRVvDuURZENOnHXQad5dJxJS4t1NxLMrGyHTaEF1Cnhn/s260/cover.jpg",
+      "labels": [
+        "Ecchi",
+        "Manga",
+        "Shounen",
+        "Supernatural",
+        "Time Travel"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-11-18",
+          "images": 43
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-11-24",
+          "images": 47
+        }
+      ],
+      "latest": {
+        "n": 2,
+        "u": "?ch=2",
+        "d": "2026-11-24"
+      },
+      "upd": "2026-11-24",
+      "total": 2
+    },
+    {
+      "title": "Return of the Grim Reaper: Assassin",
+      "link": "https://www.okomikyaki.top/2026/12/return-of-the-grim-reaper-assassin.html",
+      "slug": "return-of-the-grim-reaper-assassin",
+      "date": "2026-12-13",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_mr5U9eM_QJPCg1FdThE4RUXEZhg11LAZFijWlHliiUnKACAwRINjFJyjVCU_w-R5mVwNu-z-xz0ajUsp1cU-VrgdTsERqwH71PbgMhbwjfUbAOmvPrKj5KkHSMtAm1agrgEGYdo_-ZlTbNvkgRUZOAjosiHnTha-LlpAm3ReXO36qdu7n3cpa8iPrKFL/s260/cover.jpg",
+      "labels": [
+        "Action",
+        "Manhwa",
+        "Reincarnation",
+        "School Life",
+        "Webtoons"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-06-15",
+          "images": 166
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-06-15",
+          "images": 112
+        }
+      ],
+      "latest": {
+        "n": 2,
+        "u": "?ch=2",
+        "d": "2026-06-15"
+      },
+      "upd": "2026-06-15",
+      "total": 2
     }
   ]
 }
