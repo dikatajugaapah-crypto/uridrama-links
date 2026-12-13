@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1182,
+  "total": 1184,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -48131,6 +48131,95 @@
       },
       "upd": "2026-12-13",
       "total": 287
+    },
+    {
+      "title": "Debut or Die",
+      "link": "https://www.okomikyaki.top/2026/12/debut-or-die.html",
+      "slug": "debut-or-die",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAjAyEcAvNAZ36yRTlDPAhDy5c12E26mxWRXEOM0foH61dBJ7c2bFtjyJM1pKomUwQBtyrpNyPOF_0QUrI8B4q2uMMjASx-cLUMFAdYGJxbiFWKnve86b4XJjd_Wz1RsE933BpbYLKONy0s5G6L3LLAAjezIc4zn95udw9MQI5mqIl_HsbFO6BAXgZ_z5i/s260/debut-or-die.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Sci-fi",
+        "Shoujo",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 107,
+          "u": "?ch=107",
+          "d": "2026-06-22",
+          "images": 37
+        },
+        {
+          "n": 108,
+          "u": "?ch=108",
+          "d": "2026-06-29",
+          "images": 33
+        },
+        {
+          "n": 109,
+          "u": "?ch=109",
+          "d": "2026-07-05",
+          "images": 28
+        }
+      ],
+      "latest": {
+        "n": 109,
+        "u": "?ch=109",
+        "d": "2026-07-05"
+      },
+      "upd": "2026-07-05",
+      "total": 109
+    },
+    {
+      "title": "King Account At The Start",
+      "link": "https://www.okomikyaki.top/2026/12/king-account-at-the-start.html",
+      "slug": "king-account-at-the-start",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZQc5ZRNNKyerb0A8aUqbAB77wMY3czehtZq1CdZj1TanJ6tYGNWdwa3SoHmQxp8hREhQoczqB_9a4dtP1tpc_ZCPVy1wM9ZeQp1lLcKdxXxrJSHGKWICiRz0eRBVZkuAzEx7jGfrjLTgW2L0BrBamDIgQXjsblrFZXCmO24f7NLF_Fu7AiflGEJ650Wgp/s260/king-account-at-the-start.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Romance",
+        "Manhua",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 485,
+          "u": "?ch=485",
+          "d": "2026-12-12",
+          "images": 51
+        },
+        {
+          "n": 486,
+          "u": "?ch=486",
+          "d": "2026-12-13",
+          "images": 51
+        },
+        {
+          "n": 487,
+          "u": "?ch=487",
+          "d": "2026-12-13",
+          "images": 66
+        }
+      ],
+      "latest": {
+        "n": 487,
+        "u": "?ch=487",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 487
     }
   ]
 }
