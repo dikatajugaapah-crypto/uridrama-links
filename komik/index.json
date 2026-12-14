@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1228,
+  "total": 1231,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -50183,6 +50183,138 @@
       },
       "upd": "2026-12-13",
       "total": 78
+    },
+    {
+      "title": "Genius Martial Arts Trainer",
+      "link": "https://www.okomikyaki.top/2026/12/genius-martial-arts-trainer.html",
+      "slug": "genius-martial-arts-trainer",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEif4S2MoZkYqwXXyXPTDwDatCN12HeaDfO9Is2Iysgnv9PuRMN9-jBqqKfmrS5OXqluTC86nnjNx2O3zZ9BpJ1OqtGKBdFaWVKNS9LaejSvvDrkOw2w6zHmfDLzcGh_Werqj6xyPR62ofv2ECSGSQPudjZWeAuB6pmy3R3AWjsYKswO0U549m1vXYW2u_WF/s260/genius-martial-arts-trainer.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Martial Arts",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": 15,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 137,
+          "u": "?ch=137",
+          "d": "2026-12-01",
+          "images": 161
+        },
+        {
+          "n": 138,
+          "u": "?ch=138",
+          "d": "2026-12-07",
+          "images": 134
+        },
+        {
+          "n": 139,
+          "u": "?ch=139",
+          "d": "2026-12-13",
+          "images": 137
+        }
+      ],
+      "latest": {
+        "n": 139,
+        "u": "?ch=139",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 139
+    },
+    {
+      "title": "Isshiki-san wa Koi wo Shiritai",
+      "link": "https://www.okomikyaki.top/2026/12/isshiki-san-wa-koi-wo-shiritai.html",
+      "slug": "isshiki-san-wa-koi-wo-shiritai",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCFeIsxUObFYUiOh7l4DBYkFPho8hm2DtFIVwI0x25HcqD9o7SIr2qP7b8xpVelERiC5Y3XSLJQsAHK-FndJ2me5B25QxFy-Jou_E5EGEyyuN_5oKPkOtd-8JmBXP43bSqsIUSdy1CQPJzWBcCtlZdcuwpzgec-5HNWTg9x7UDl5_5C5SWcaXx-m0DKnzv/s260/isshiki-san-wa-koi-wo-shiritai.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": 15,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 58.1,
+          "u": "?ch=58.1",
+          "d": "2026-10-27",
+          "images": 30
+        },
+        {
+          "n": 59,
+          "u": "?ch=59",
+          "d": "2026-12-13",
+          "images": 30
+        },
+        {
+          "n": 59.5,
+          "u": "?ch=59.5",
+          "d": "2026-12-13",
+          "images": 6
+        }
+      ],
+      "latest": {
+        "n": 59.5,
+        "u": "?ch=59.5",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 72
+    },
+    {
+      "title": "The Devil Classroom",
+      "link": "https://www.okomikyaki.top/2026/12/the-devil-classroom.html",
+      "slug": "the-devil-classroom",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiBraYwXvQJnOLjapSI9aoSlsMDIWmhTidexn2j5d9hzzBo6h0lmp17iNpmiAGO-gJL2zbbn2zNDZ7TzwUGsmspauDGPpx4icuvykclpiiDmm324-w9_aX-y062OmNnHuY1_sPsQ2MtkVSgM1c62xuXIQcAgmARga8zaEdOvdbmsf6Pldxp1lbWl0OnRgR/s260/the-devil-classroom.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "School Life",
+        "Seinen",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": 13,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 52,
+          "u": "?ch=52",
+          "d": "2026-11-25",
+          "images": 70
+        },
+        {
+          "n": 53,
+          "u": "?ch=53",
+          "d": "2026-12-04",
+          "images": 90
+        },
+        {
+          "n": 54,
+          "u": "?ch=54",
+          "d": "2026-12-13",
+          "images": 69
+        }
+      ],
+      "latest": {
+        "n": 54,
+        "u": "?ch=54",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 54
     }
   ]
 }
