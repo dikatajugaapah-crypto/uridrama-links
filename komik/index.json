@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1207,
+  "total": 1210,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -49238,6 +49238,139 @@
       },
       "upd": "2026-12-14",
       "total": 35
+    },
+    {
+      "title": "Sword Devouring Swordmaster",
+      "link": "https://www.okomikyaki.top/2026/12/sword-devouring-swordmaster.html",
+      "slug": "sword-devouring-swordmaster",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuQYWzNTpKhn1vmb2mwy_65ktuxkiggFY6zhJ-NYu_za0bOmPi8KlW86FICs2dQMOLH-3mY1xaw1Q1Ta0LYYDTVoSef53b6gxzsTUEVjT37ebjm5nmmZGjS1OjLYhzQis2KnVXmbbMJHRphYzUPoqSvCucB7WHw-k8s6f5ymaAQe7wP5MSA1QbVTlJ0RiS/s260/sword-devouring-swordmaster.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Mystery",
+        "Tragedy",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 57,
+          "u": "?ch=57",
+          "d": "2026-12-03",
+          "images": 80
+        },
+        {
+          "n": 58,
+          "u": "?ch=58",
+          "d": "2026-12-07",
+          "images": 78
+        },
+        {
+          "n": 59,
+          "u": "?ch=59",
+          "d": "2026-12-14",
+          "images": 84
+        }
+      ],
+      "latest": {
+        "n": 59,
+        "u": "?ch=59",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "total": 59
+    },
+    {
+      "title": "Heavenly Grand Archive’s Young Master",
+      "link": "https://www.okomikyaki.top/2026/12/heavenly-grand-archives-young-master.html",
+      "slug": "heavenly-grand-archives-young-master",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGGsZ5dch-OX5yyNj7CiPl01yibklvRX2OOW5LBXBp35-51YlpcAJ-9VV1VUxvn_LraYaFZxnG6PxdRnRyKyPMA_xJ4RmsTmRXdyaavHqUl3srYGoYqIEBvgD3MY81q_y7PCBjycbODuMW218ovhmmJTx0Kms1oYn6Q0NGDuRZDsHQKUnB1fn6xFv9m214/s260/heavenly-grand-archives-young-master.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Historical",
+        "Martial Arts",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "10+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 193,
+          "u": "?ch=193",
+          "d": "2026-11-25",
+          "images": 66
+        },
+        {
+          "n": 194,
+          "u": "?ch=194",
+          "d": "2026-11-30",
+          "images": 64
+        },
+        {
+          "n": 195,
+          "u": "?ch=195",
+          "d": "2026-12-14",
+          "images": 81
+        }
+      ],
+      "latest": {
+        "n": 195,
+        "u": "?ch=195",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "total": 195
+    },
+    {
+      "title": "He's a Villain, But He's Favored",
+      "link": "https://www.okomikyaki.top/2026/12/hes-a-villain-but-hes-favored.html",
+      "slug": "hes-a-villain-but-hes-favored",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmIMv2GzRaPfllIynov8859GNUlZaddURmuRXUWPS2Dhp-DOxlmAmC20yMMozwcQZWkDyn7_lAE0x9Zxx5GrnRcNca85utQ_YiLLAYiiXHlwytko-_bNOHBcQAZ6NbTubj4KvIohx_W5-i8hjo2MhMx_fLgfv88vC7zIiFGQufHDd0ryjUz1-52lr2_NFf/s260/hes-a-villain-but-hes-favored.jpg",
+      "labels": [
+        "Fantasy",
+        "Romance",
+        "Shoujo",
+        "Webtoons",
+        "Manhwa"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 88,
+          "u": "?ch=88",
+          "d": "2026-12-01",
+          "images": 176
+        },
+        {
+          "n": 89,
+          "u": "?ch=89",
+          "d": "2026-12-14",
+          "images": 166
+        },
+        {
+          "n": 90,
+          "u": "?ch=90",
+          "d": "2026-12-14",
+          "images": 225
+        }
+      ],
+      "latest": {
+        "n": 90,
+        "u": "?ch=90",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "total": 90
     }
   ]
 }
