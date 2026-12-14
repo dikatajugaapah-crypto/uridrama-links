@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1225,
+  "total": 1228,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -50054,6 +50054,135 @@
       },
       "upd": "2026-12-13",
       "total": 283
+    },
+    {
+      "title": "When Trying to Get Back at the Hometown Bullies, Another Battle Began",
+      "link": "https://www.okomikyaki.top/2026/12/when-trying-to-get-back-at-the-hometown-bullies-another-battle-began.html",
+      "slug": "when-trying-to-get-back-at-the-hometown-bullies-another-battle-began",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiL4WPlaIVf0FltuE4RQ3u-wAuZqZmtV4YbeOXdK_aWVBLlMJaPaWzaAz7me7GBQJO3O8ivbQHaTkRpCCh763oGvc_O9dY26DbD9U55MG_oitTRrgfiMm5L_IttDpfpuyTlh6fPvV4dp43Iz9OpXjD7qFf4F6IB6AhUNnlZpRoBgygo4oKczGVO2XE5w5ns/s260/when-trying-to-get-back-at-the-hometown-bullies-another-battle-began.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Harem",
+        "Romance",
+        "School Life",
+        "Manga"
+      ],
+      "rate": 15,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 90,
+          "u": "?ch=90",
+          "d": "2026-12-13",
+          "images": 19
+        },
+        {
+          "n": 91,
+          "u": "?ch=91",
+          "d": "2026-12-13",
+          "images": 16
+        },
+        {
+          "n": 92,
+          "u": "?ch=92",
+          "d": "2026-12-13",
+          "images": 18
+        }
+      ],
+      "latest": {
+        "n": 92,
+        "u": "?ch=92",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 92
+    },
+    {
+      "title": "The Investor Who Sees The Future",
+      "link": "https://www.okomikyaki.top/2026/12/the-investor-who-sees-the-future.html",
+      "slug": "the-investor-who-sees-the-future",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilzqzKOzF_93FqX0zWR1hrm73lLfHcwtpeqDSfB0uosNShuEmtFxu2yheQmAR5PRM0GuABEMvKk2wa400gkhkMUZftrF_wCX9bVknE0J7Upow1kJd8k6OSD2UFiQsyz6IGXSRE35_1tbbrZ-Wm8ac0r1_F6r1409cugElka6Fdg8MuusMRNNDk4Iy6Wbz0/s260/the-investor-who-sees-the-future.jpg",
+      "labels": [
+        "Drama",
+        "Manhwa",
+        "Shounen",
+        "Supernatural",
+        "Webtoons"
+      ],
+      "rate": 13,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 116,
+          "u": "?ch=116",
+          "d": "2026-11-30",
+          "images": 144
+        },
+        {
+          "n": 117,
+          "u": "?ch=117",
+          "d": "2026-12-06",
+          "images": 157
+        },
+        {
+          "n": 118,
+          "u": "?ch=118",
+          "d": "2026-12-13",
+          "images": 152
+        }
+      ],
+      "latest": {
+        "n": 118,
+        "u": "?ch=118",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 118
+    },
+    {
+      "title": "The Dark Swordsman Returns",
+      "link": "https://www.okomikyaki.top/2026/12/the-dark-swordsman-returns.html",
+      "slug": "the-dark-swordsman-returns",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNIAaeYhQqPKeLWfuWiOsoSkvYIcSeNxc63nykRLr6X1HOhMLgCBRtstJ7q2TfDN2HzziLcJkumxIFB3u399dJNT_8qZnspryaLVGdSYVvNPOshYA_VsKEXDdc8OSGeBMDSF-job6VX7Osvh4PtRjpg8Kf46vdwoY8iVmmg-RISpN3ATtzF9OYo7dLObNQ/s260/the-dark-swordsman-returns.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manga"
+      ],
+      "rate": 15,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 76,
+          "u": "?ch=76",
+          "d": "2026-12-04",
+          "images": 119
+        },
+        {
+          "n": 77,
+          "u": "?ch=77",
+          "d": "2026-12-06",
+          "images": 123
+        },
+        {
+          "n": 78,
+          "u": "?ch=78",
+          "d": "2026-12-13",
+          "images": 103
+        }
+      ],
+      "latest": {
+        "n": 78,
+        "u": "?ch=78",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 78
     }
   ]
 }
