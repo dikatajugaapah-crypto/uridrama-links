@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1218,
+  "total": 1219,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -49729,6 +49729,53 @@
       },
       "upd": "2026-12-13",
       "total": 43
+    },
+    {
+      "title": "Absolute Sword Sense",
+      "link": "https://www.okomikyaki.top/2026/12/absolute-sword-sense.html",
+      "slug": "absolute-sword-sense",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzCg-j2nrJAI59DV7CgWGXUJ9Jvd-0LFOFN4iTr-1azF2tupq3ACXRyTmXdMSxBVnbycxGRrgNujxZi2ylFiAM6i0EM7xQ7ifkIwuKxcAXns2blSur3nazgVFvCmU6Q7KKvmQPUNtQCdMzsmXh6wojDBY0idwPW84ueFdJcTtBdsrC4J-vhbLPMPIbSNiy/s260/absolute-sword-sense.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Historical",
+        "Martial Arts",
+        "Reincarnation",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 211,
+          "u": "?ch=211",
+          "d": "2026-12-02",
+          "images": 66
+        },
+        {
+          "n": 212,
+          "u": "?ch=212",
+          "d": "2026-12-07",
+          "images": 73
+        },
+        {
+          "n": 213,
+          "u": "?ch=213",
+          "d": "2026-12-14",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 213,
+        "u": "?ch=213",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "total": 213
     }
   ]
 }
