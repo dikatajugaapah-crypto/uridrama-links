@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1219,
+  "total": 1222,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -49785,6 +49785,142 @@
       },
       "upd": "2026-12-14",
       "total": 213
+    },
+    {
+      "title": "Isekai ni Kita Mitai dakedo Ikan Sureba Yoi no Darou",
+      "link": "https://www.okomikyaki.top/2026/12/isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou.html",
+      "slug": "isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihW4r2VOfSM90DxtEUncPgo39Qbj_givrKOPzuGGpnBcHadqhWR22Yj40roYoXHL2OBwO9pr1eNNFWXy5N8pFE5wzHNuPelHQvR0EWkEVHWPalgjHzvilPi_geknOfGqVuYjV9xqxXS2UlRWIUG02xvhBh2tExPnZeq4cV7lNoAeqI4uPUBDrIOOg912wV/s260/isekai-ni-kita-mitai-dakedo-ikan-sureba-yoi-no-darou.jpg",
+      "labels": [
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Ecchi",
+        "Fantasy",
+        "Romance",
+        "Shounen",
+        "Slice of Life",
+        "Supernatural",
+        "Manga"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 33,
+          "u": "?ch=33",
+          "d": "2026-12-12",
+          "images": 27
+        },
+        {
+          "n": 34,
+          "u": "?ch=34",
+          "d": "2026-12-13",
+          "images": 26
+        },
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-12-14",
+          "images": 24
+        }
+      ],
+      "latest": {
+        "n": 35,
+        "u": "?ch=35",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "total": 35
+    },
+    {
+      "title": "Yuusha-sama, Sakuya mo Otanoshimi deshita ne",
+      "link": "https://www.okomikyaki.top/2026/12/yuusha-sama-sakuya-mo-otanoshimi-deshita-ne.html",
+      "slug": "yuusha-sama-sakuya-mo-otanoshimi-deshita-ne",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVh27Lt-ZO3C9fj3DC7wMJbTJ2m8xZqEMYlHGfPxl11etF56kbiZnHTs2p7idQOMGaAY2dDocKu845m5A65__dYcHVEB6V3XnukAbI0m11hIPqilAq5z_-U4rD5f7sEe6DcW_29C-MMZFfEc50tKzyjjxtSaspiM4y2wFzisZGC0J9IiaiW7qhZnS71lBY/s260/yuusha-sama-sakuya-mo-otanoshimi-deshita-ne.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Romance",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 59,
+          "u": "?ch=59",
+          "d": "2026-12-14",
+          "images": 18
+        },
+        {
+          "n": 60,
+          "u": "?ch=60",
+          "d": "2026-12-14",
+          "images": 18
+        },
+        {
+          "n": 60.5,
+          "u": "?ch=60.5",
+          "d": "2026-12-14",
+          "images": 15
+        }
+      ],
+      "latest": {
+        "n": 60.5,
+        "u": "?ch=60.5",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "total": 65
+    },
+    {
+      "title": "Regressor Of The Fallen Family",
+      "link": "https://www.okomikyaki.top/2026/12/regressor-of-the-fallen-family.html",
+      "slug": "regressor-of-the-fallen-family",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0y48xLYqWG9xr84ci-sUB_kZpSRTSMUeuJ6rQcsu-S1vpTtGW5AieFHgNrh6jQM-zr-vuYZPRkaYT7RBDS3a_Kc0M54I1v2fI_lJzRxu7fl0_s9eh2W8IZ3OFYaTbZ3ir2i3iHLQguODBqHg7oCAgkJpFy_1UJs5PS5PYNWps8oxhn1uvErRcXbAAV679/s260/regressor-of-the-fallen-family.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Seinen",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 162,
+          "u": "?ch=162",
+          "d": "2026-11-29",
+          "images": 77
+        },
+        {
+          "n": 163,
+          "u": "?ch=163",
+          "d": "2026-12-05",
+          "images": 77
+        },
+        {
+          "n": 164,
+          "u": "?ch=164",
+          "d": "2026-12-13",
+          "images": 77
+        }
+      ],
+      "latest": {
+        "n": 164,
+        "u": "?ch=164",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 164
     }
   ]
 }
