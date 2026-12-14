@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1196,
+  "total": 1199,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -48754,6 +48754,141 @@
       },
       "upd": "2026-12-13",
       "total": 170
+    },
+    {
+      "title": "Shikkoku tsukai no saikyo yusha nakama zen’in ni uragira retanode saikyo no mamono",
+      "link": "https://www.okomikyaki.top/2026/12/shikkoku-tsukai-no-saikyo-yusha-nakama-zenin-ni-uragira-retanode-saikyo-no-mamono.html",
+      "slug": "shikkoku-tsukai-no-saikyo-yusha-nakama-zenin-ni-uragira-retanode-saikyo-no-mamono",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYPEEEcfh1Mn77NsqRpabfhgZd41Z8kPwPapm2uLt1TBa3ByjbPhyphenhyphenphCakuyGeG3M0Kk1VYrcfrkVGrpad4Ez7huqD4sy-C7o7hHlovywtKfAVCImfrrI6_8M2kHACfdO3u3AF4lEAqgnUl3BIiNlrju_aPF9IvtSjFigKMFu6RwmqekIsIl4NNLAhol8y/s260/shikkoku-tsukai-no-saikyo-yusha-nakama-zenin-ni-uragira-retanode-saikyo-no-mamono.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Magic",
+        "Romance",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 105,
+          "u": "?ch=105",
+          "d": "2026-12-07",
+          "images": 32
+        },
+        {
+          "n": 106,
+          "u": "?ch=106",
+          "d": "2026-12-09",
+          "images": 34
+        },
+        {
+          "n": 107,
+          "u": "?ch=107",
+          "d": "2026-12-13",
+          "images": 32
+        }
+      ],
+      "latest": {
+        "n": 107,
+        "u": "?ch=107",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 107
+    },
+    {
+      "title": "Rental Hero",
+      "link": "https://www.okomikyaki.top/2026/12/rental-hero.html",
+      "slug": "rental-hero",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDURXeiGh9cLCnMtChrmAok5HLAzrloL_DZ3Gf-vHEtbS7DZqhyGPZyaxXBHQ-8rbKNsmZP2C4tJpzXshB-cq0L9ZZneR6qtvF5KzjgKQBIkM2nZvwSMLFIafS4dTtq-n_PNe6g6OnEgp63g8ckszfrKln36GFOHTLNuUSHrD0G09hvd4-HsmVDoKCYYJ6/s260/rental-hero.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Shounen",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 36,
+          "u": "?ch=36",
+          "d": "2026-12-12",
+          "images": 63
+        },
+        {
+          "n": 37,
+          "u": "?ch=37",
+          "d": "2026-12-12",
+          "images": 57
+        },
+        {
+          "n": 38,
+          "u": "?ch=38",
+          "d": "2026-12-13",
+          "images": 53
+        }
+      ],
+      "latest": {
+        "n": 38,
+        "u": "?ch=38",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 38
+    },
+    {
+      "title": "Buchigire Reijou wa Houfuku wo Chikaimashita. ~Madousho no Chikara de Sokoku wo Tataki Tsubushimasu~",
+      "link": "https://www.okomikyaki.top/2026/12/buchigire-reijou-wa-houfuku-wo-chikaimashita-madousho-no-chikara-de-sokoku-wo-tataki-tsubushimasu.html",
+      "slug": "buchigire-reijou-wa-houfuku-wo-chikaimashita-madousho-no-chikara-de-sokoku-wo-tataki-tsubushimasu",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTigrvgiV2ZC_h8znyRn6cygPjGDVJ69ldUOPGyTL5Shf-Oc80NQucLxlO24eTrD2-x1AVq1HO5tM8uvkPmnY9fHcBloAE8VKRt5ghsFJ-cm0ffehHtZV1OMoBdxpcLCrq8ov8lHjtJJY33wUioHVmENwlRbPWD49TqRlTHRwr7F9beOeJnOIgxwEzKZC1/s260/buchigire-reijou-wa-houfuku-wo-chikaimashita-madousho-no-chikara-de-sokoku-wo-tataki-tsubushimasu.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Josei",
+        "Magic",
+        "Romance",
+        "Seinen",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 55,
+          "u": "?ch=55",
+          "d": "2026-11-29",
+          "images": 28
+        },
+        {
+          "n": 56,
+          "u": "?ch=56",
+          "d": "2026-12-07",
+          "images": 26
+        },
+        {
+          "n": 57,
+          "u": "?ch=57",
+          "d": "2026-12-13",
+          "images": 27
+        }
+      ],
+      "latest": {
+        "n": 57,
+        "u": "?ch=57",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 57
     }
   ]
 }
