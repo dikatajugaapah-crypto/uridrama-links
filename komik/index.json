@@ -46061,31 +46061,31 @@
       "type": "Manga",
       "last3": [
         {
-          "n": 8,
-          "u": "?ch=8",
-          "d": "2026-10-10",
-          "images": 33
-        },
-        {
-          "n": 9,
-          "u": "?ch=9",
+          "n": 12,
+          "u": "?ch=12",
           "d": "2026-10-10",
           "images": 27
         },
         {
-          "n": 10,
-          "u": "?ch=10",
+          "n": 13,
+          "u": "?ch=13",
           "d": "2026-10-10",
-          "images": 24
+          "images": 31
+        },
+        {
+          "n": 14,
+          "u": "?ch=14",
+          "d": "2026-10-10",
+          "images": 30
         }
       ],
       "latest": {
-        "n": 10,
-        "u": "?ch=10",
+        "n": 14,
+        "u": "?ch=14",
         "d": "2026-10-10"
       },
       "upd": "2026-10-29",
-      "total": 10
+      "total": 14
     },
     {
       "title": "Toshishita no Josei Kyoukan ni Kyou mo Shikatteitadaketa",
