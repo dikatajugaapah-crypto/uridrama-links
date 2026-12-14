@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1231,
+  "total": 1234,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -50315,6 +50315,135 @@
       },
       "upd": "2026-12-13",
       "total": 54
+    },
+    {
+      "title": "Return of the Frozen Player",
+      "link": "https://www.okomikyaki.top/2026/12/return-of-the-frozen-player.html",
+      "slug": "return-of-the-frozen-player",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHn3sM64-cIMjazpiB3ity3Q4p6CN3DmN_vzJVa0_FWzxzzTL_tjZU6iyPBnml7apv7npxh3JGCTkRAJJkl2aq81Nu4tCkcdPZ77CcuPRyPKFxe7t_FKhW6zEc-brk8O7Nn8XRPeLIYHv033OHv6jnRlTR2aunFW-ZLRojwSilMhJjejohOpd-MSrOFnWj/s260/return-of-the-frozen-player.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 236,
+          "u": "?ch=236",
+          "d": "2026-11-27",
+          "images": 97
+        },
+        {
+          "n": 237,
+          "u": "?ch=237",
+          "d": "2026-12-04",
+          "images": 110
+        },
+        {
+          "n": 238,
+          "u": "?ch=238",
+          "d": "2026-12-13",
+          "images": 35
+        }
+      ],
+      "latest": {
+        "n": 238,
+        "u": "?ch=238",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 238
+    },
+    {
+      "title": "Kimi to Sakura no Hanataba wo - Denshi Gentei Egaki Oroshi Tokuten-tsuki",
+      "link": "https://www.okomikyaki.top/2026/12/kimi-to-sakura-no-hanataba-wo-denshi-gentei-egaki-oroshi-tokuten-tsuki.html",
+      "slug": "kimi-to-sakura-no-hanataba-wo-denshi-gentei-egaki-oroshi-tokuten-tsuki",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiF_YERJibrt5Xy18xvLVAC44-uXytmyKOKQDE2zYuU1sV_E1ylu2WyDpQNJx4h4MiIe_IdrQSWuzwCXvMrlbsk9QgOjW0zHTkrRiwwl1vLIoZ51k2nBF55SnTvaJBggvGN2MUh8ZAF0x-NUff6gTYznUErEHOH5ORGUtShUMQm9at_cWRQYv5l-NjwVCL1/s260/kimi-to-sakura-no-hanataba-wo-denshi-gentei-egaki-oroshi-tokuten-tsuki.jpg",
+      "labels": [
+        "Comedy",
+        "Romance",
+        "School",
+        "Manga"
+      ],
+      "rate": 17,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-11-20",
+          "images": 17
+        },
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-12-06",
+          "images": 21
+        },
+        {
+          "n": 14,
+          "u": "?ch=14",
+          "d": "2026-12-13",
+          "images": 23
+        }
+      ],
+      "latest": {
+        "n": 14,
+        "u": "?ch=14",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 14
+    },
+    {
+      "title": "The S-Classes That I Raised",
+      "link": "https://www.okomikyaki.top/2026/12/the-s-classes-that-i-raised.html",
+      "slug": "the-s-classes-that-i-raised",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3oVOARWilKoTLJhYvfAmxh59FIUQL_2qXdc6IUfIuEZXOB_jB-kgOt0rDZGFJ00D0Bey7kUGFm8eMLgG5x3amM7kL3KGV9fb20GBx5IsiZoTYTz2R-qmIT-QB0X35s_J4rr2UISFhYevT0ncNMK5fRcRyP-1ORNO5uxTwrdpVPnNTp9slhlFcjDZB4ALE/s260/the-s-classes-that-i-raised.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": 15,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 191,
+          "u": "?ch=191",
+          "d": "2026-11-26",
+          "images": 77
+        },
+        {
+          "n": 192,
+          "u": "?ch=192",
+          "d": "2026-12-04",
+          "images": 70
+        },
+        {
+          "n": 193,
+          "u": "?ch=193",
+          "d": "2026-12-13",
+          "images": 63
+        }
+      ],
+      "latest": {
+        "n": 193,
+        "u": "?ch=193",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 193
     }
   ]
 }
