@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1199,
+  "total": 1202,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -48889,6 +48889,137 @@
       },
       "upd": "2026-12-13",
       "total": 57
+    },
+    {
+      "title": "Hu Tao Becomes a Surgeon",
+      "link": "https://www.okomikyaki.top/2026/12/hu-tao-becomes-a-surgeon.html",
+      "slug": "hu-tao-becomes-a-surgeon",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRBOfdKVGW2nJ47RdvoZvdEXvL699SN6h09hYpSD0cHrPuhd2BdBqBNkNCQ_7fKFNpB8hjQttXKdztGEJjaUg6ayMV4pWD2Jh8kgM0q2z1RM5DNJP1RICE9JI3D0hvO37EcutQplN9Tt4ffzwyfEjBvQ293lYzsxtAkAYJPpKx1cxH_WK3Hcj_kB-qlMvn/s260/hu-tao-becomes-a-surgeon.jpg",
+      "labels": [
+        "Fantasy",
+        "Supernatural",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 66,
+          "u": "?ch=66",
+          "d": "2026-11-30",
+          "images": 66
+        },
+        {
+          "n": 67,
+          "u": "?ch=67",
+          "d": "2026-12-06",
+          "images": 83
+        },
+        {
+          "n": 68,
+          "u": "?ch=68",
+          "d": "2026-12-13",
+          "images": 78
+        }
+      ],
+      "latest": {
+        "n": 68,
+        "u": "?ch=68",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 68
+    },
+    {
+      "title": "I'm Stuck on a Remote Island With the Male Leads",
+      "link": "https://www.okomikyaki.top/2026/12/im-stuck-on-a-remote-island-with-the-male-leads.html",
+      "slug": "im-stuck-on-a-remote-island-with-the-male-leads",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjPiqq8WexMP8Rv5kFPz1z3t85IbPHqjZP3-ckc75JFr5VWj0UcT_hyphenhyphen0wsng2aeNi8cnDkfq5ipk-QSP0rawQZXOOvRPLV3o1eu6HsU6xa3g7aDj3yOeqEu8cYc5uslvKg0wEfV7nL15DLFGYx758t0U4rF50g_Yhs5xnmH-B2tMBcSrkmLNwsffR0JLSq/s260/im-stuck-on-a-remote-island-with-the-male-leads.jpg",
+      "labels": [
+        "Adaptation",
+        "Fantasy",
+        "Historical",
+        "Isekai",
+        "Romance",
+        "Shoujo",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 56,
+          "u": "?ch=56",
+          "d": "2026-12-13",
+          "images": 99
+        },
+        {
+          "n": 57,
+          "u": "?ch=57",
+          "d": "2026-12-13",
+          "images": 42
+        },
+        {
+          "n": 58,
+          "u": "?ch=58",
+          "d": "2026-12-13",
+          "images": 88
+        }
+      ],
+      "latest": {
+        "n": 58,
+        "u": "?ch=58",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 58
+    },
+    {
+      "title": "My Husband Hid the Child",
+      "link": "https://www.okomikyaki.top/2026/12/my-husband-hid-the-child.html",
+      "slug": "my-husband-hid-the-child",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiO9TYnFa17iZToYCgRBOgUCAzYbaKGfLYs6tlpHGTsKtFPSFQ_n-eVcnqJyDpPO-BiTquBk2rBAkdifjwpdifd71r4ZhuVPwoI1Re72iZkHEFkdw3GApl-pyPDcS5_7Tns8ODzGlJUOuNB3QwGpPGs_fApFZLOm5erdcfN-yZ9ymDosZI0cwlm_gfWgQZ/s260/my-husband-hid-the-child.jpg",
+      "labels": [
+        "Drama",
+        "Josei",
+        "Romance",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-12-13",
+          "images": 58
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-12-13",
+          "images": 47
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-12-13",
+          "images": 44
+        }
+      ],
+      "latest": {
+        "n": 9,
+        "u": "?ch=9",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 9
     }
   ]
 }
