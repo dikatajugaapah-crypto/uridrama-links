@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1213,
+  "total": 1215,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -49503,6 +49503,97 @@
       },
       "upd": "2026-12-13",
       "total": 124
+    },
+    {
+      "title": "Age of Terror",
+      "link": "https://www.okomikyaki.top/2026/12/age-of-terror.html",
+      "slug": "age-of-terror",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzpiBr3VSVUFmy9UuHN8yqYPaoJrD1-2x8Tq4wdbABJ6GUMgCl3GBvCgUMbSAF3ZWZ2klvm4L_qizgWoKFYqrYyo5N673_qdhTRDqZPviYWTIUlWhV3YD5JKoDs_ADJzQRqCWxngbHh2EU9NYBbgaZ2Aqz3HS4dNGQqEtC5Fhn9aNCBpLJb3Mh_uwZeVd9/s260/age-of-terror.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Psychological",
+        "Shounen",
+        "Supernatural",
+        "Manhua",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 361,
+          "u": "?ch=361",
+          "d": "2026-12-12",
+          "images": 66
+        },
+        {
+          "n": 362,
+          "u": "?ch=362",
+          "d": "2026-12-13",
+          "images": 64
+        },
+        {
+          "n": 363,
+          "u": "?ch=363",
+          "d": "2026-12-13",
+          "images": 63
+        }
+      ],
+      "latest": {
+        "n": 363,
+        "u": "?ch=363",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 363
+    },
+    {
+      "title": "Isekai Saikouhou no Guild Leader",
+      "link": "https://www.okomikyaki.top/2026/12/isekai-saikouhou-no-guild-leader.html",
+      "slug": "isekai-saikouhou-no-guild-leader",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0YQYv7-7K-JaQM_r-K4ut8z3e_-SdkKaEBDaxcLmYo5dKc9zBp8YOxqgmjPRVryL8o7mmvPr4tqkbEVx3jjR1Ckr0YjHklHWmqU-WOIMnnd6r5YscEK0c0C0xDKAQlu7zu1qADVP79wXQcg2kDSi3fsPUMYdmdHPzdSeLIFzH5LE2852m5Ux7VDLNSvRW/s260/isekai-saikouhou-no-guild-leader.jpg",
+      "labels": [
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Mature",
+        "Reincarnation",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 40,
+          "u": "?ch=40",
+          "d": "2026-12-13",
+          "images": 29
+        },
+        {
+          "n": 41.1,
+          "u": "?ch=41.1",
+          "d": "2026-12-13",
+          "images": 8
+        },
+        {
+          "n": 41.2,
+          "u": "?ch=41.2",
+          "d": "2026-12-13",
+          "images": 9
+        }
+      ],
+      "latest": {
+        "n": 41.2,
+        "u": "?ch=41.2",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 95
     }
   ]
 }
