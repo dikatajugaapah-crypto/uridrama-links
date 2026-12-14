@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1205,
+  "total": 1207,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -49152,6 +49152,92 @@
       },
       "upd": "2026-12-14",
       "total": 74
+    },
+    {
+      "title": "Kamigoroshi no Maou Saijyaku Shuzoku ni Tensei shi Shijyou Saikyou ni naru",
+      "link": "https://www.okomikyaki.top/2026/12/kamigoroshi-no-maou-saijyaku-shuzoku-ni-tensei-shi-shijyou-saikyou-ni-naru.html",
+      "slug": "kamigoroshi-no-maou-saijyaku-shuzoku-ni-tensei-shi-shijyou-saikyou-ni-naru",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRU8ZoZhfFCv4B-KbqGeECYzJqyLyJnDtMqJhW3JX7-tMl40viLfcGoRRkXodeLwsYSK-aK1CNYBVRw6x38slr7Gehtysx85c_akMlxJPxH3KUoPzQpwjfliptyTctNRwJyRnd9PmSZtEfe55RMPkDxaFNnaFU7W6J3dypCMIvWGW7L871L73C5eN0UXjd/s260/kamigoroshi-no-maou-saijyaku-shuzoku-ni-tensei-shi-shijyou-saikyou-ni-naru.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Ecchi",
+        "Fantasy",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-09-26",
+          "images": 43
+        },
+        {
+          "n": 16,
+          "u": "?ch=16",
+          "d": "2026-10-21",
+          "images": 29
+        },
+        {
+          "n": 17,
+          "u": "?ch=17",
+          "d": "2026-12-14",
+          "images": 26
+        }
+      ],
+      "latest": {
+        "n": 17,
+        "u": "?ch=17",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "total": 17
+    },
+    {
+      "title": "Osananananajimi",
+      "link": "https://www.okomikyaki.top/2026/12/osananananajimi.html",
+      "slug": "osananananajimi",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4ekfRvNTLvNBFu64JFCoL2HObGCQoQoL79d_2rM4qA9un7tIw9qYJ1-KPqIZKRxCO4WCB8USrYuyklJZkM6Pc5-VzIM_uYR5Znu7W15VCfrCUub3o4ImtJgPTrIQhnJdU3xgSJoHqeMacKModNfuIl48TdozY1gLv4xKpZIOWnqjnyVhPm4QYXo-aTH7G/s260/osananananajimi.jpg",
+      "labels": [
+        "Comedy",
+        "Romance",
+        "Seinen",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 33,
+          "u": "?ch=33",
+          "d": "2026-12-14",
+          "images": 18
+        },
+        {
+          "n": 34,
+          "u": "?ch=34",
+          "d": "2026-12-14",
+          "images": 20
+        },
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-12-14",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 35,
+        "u": "?ch=35",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "total": 35
     }
   ]
 }
