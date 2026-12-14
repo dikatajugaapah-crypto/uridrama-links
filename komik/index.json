@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1210,
+  "total": 1213,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -49371,6 +49371,138 @@
       },
       "upd": "2026-12-14",
       "total": 90
+    },
+    {
+      "title": "In the Garden of May",
+      "link": "https://www.okomikyaki.top/2026/12/in-the-garden-of-may.html",
+      "slug": "in-the-garden-of-may",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgb2ABFV-dyMnlNgWUezvXcug5dye8Xcp7c6YOY4C5b-mX4yf0IFdImeOJ7dWnu-P-16__HpsAYhJsBAzH2_pQb74dE0UZdU1wGUOw3wAZqXmt6huCb3CCecxLr15uMu2czGrbB1uN1TaZzr-3v8bsYQqFcEEbqYfHKAoT-mLz8bSGKwr6RWFV0YzUNC9Q_/s260/in-the-garden-of-may.jpg",
+      "labels": [
+        "Drama",
+        "Romance",
+        "Shoujo",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 37,
+          "u": "?ch=37",
+          "d": "2026-12-14",
+          "images": 13
+        },
+        {
+          "n": 38,
+          "u": "?ch=38",
+          "d": "2026-12-14",
+          "images": 13
+        },
+        {
+          "n": 39,
+          "u": "?ch=39",
+          "d": "2026-12-14",
+          "images": 15
+        }
+      ],
+      "latest": {
+        "n": 39,
+        "u": "?ch=39",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "total": 39
+    },
+    {
+      "title": "The Mysterious World's Greatest Martial Artist Little Prince",
+      "link": "https://www.okomikyaki.top/2026/12/the-mysterious-worlds-greatest-martial-artist-little-prince.html",
+      "slug": "the-mysterious-worlds-greatest-martial-artist-little-prince",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPYe4z7fO4j5xnAEL9qdFRVQgpWYh5ZEdGU14tNsjWag-_VTvldnMRP1nJySvmbkuccosdvoZ2unx_TdnnyvUY3pfGXr6TrNIiUeZ8Av4938pLlibpWhtdv4J9uddTcP0Q-YyUh1l7VHo4AoxZ546mCYJy7ZgKZHeSt3bc2PDhJtzcpIuw3DbN4ZXgfUaE/s260/the-mysterious-worlds-greatest-martial-artist-little-prince.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen",
+        "Manhwa",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 147,
+          "u": "?ch=147",
+          "d": "2026-11-26",
+          "images": 71
+        },
+        {
+          "n": 148,
+          "u": "?ch=148",
+          "d": "2026-12-01",
+          "images": 73
+        },
+        {
+          "n": 149,
+          "u": "?ch=149",
+          "d": "2026-12-13",
+          "images": 75
+        }
+      ],
+      "latest": {
+        "n": 149,
+        "u": "?ch=149",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 149
+    },
+    {
+      "title": "If You Are a Good Disciple, You Can Be a Teacher",
+      "link": "https://www.okomikyaki.top/2026/12/if-you-are-a-good-disciple-you-can-be-a-teacher.html",
+      "slug": "if-you-are-a-good-disciple-you-can-be-a-teacher",
+      "date": "2026-12-14",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi19azs2K1aB4wIPA0n_HmyMwLJ4hNvYiwPG2upPf7oEjZ0SAvmGxd3wLIUl9daUPw0fi-VZu3ZyvoKVAl7afA-AZXq0z7k7F2l-OGezX7weW16b1SN9eIWu2QY9OF5bNsJXu0ISu_jtnCEL6PaoYzgNSLrWbBuYEsLP9BsU0sKL8y0WAK1uxPsxXvOZlhr/s260/if-you-are-a-good-disciple-you-can-be-a-teacher.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Harem",
+        "Manhua",
+        "Webtoons"
+      ],
+      "rate": "15+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 122,
+          "u": "?ch=122",
+          "d": "2026-12-12",
+          "images": 41
+        },
+        {
+          "n": 123,
+          "u": "?ch=123",
+          "d": "2026-12-13",
+          "images": 37
+        },
+        {
+          "n": 124,
+          "u": "?ch=124",
+          "d": "2026-12-13",
+          "images": 36
+        }
+      ],
+      "latest": {
+        "n": 124,
+        "u": "?ch=124",
+        "d": "2026-12-13"
+      },
+      "upd": "2026-12-13",
+      "total": 124
     }
   ]
 }
