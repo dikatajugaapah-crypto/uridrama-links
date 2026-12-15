@@ -49009,12 +49009,6 @@
       "type": "Manhwa",
       "last3": [
         {
-          "n": 37,
-          "u": "?ch=37",
-          "d": "2026-12-12",
-          "images": 57
-        },
-        {
           "n": 38,
           "u": "?ch=38",
           "d": "2026-12-13",
@@ -49025,16 +49019,22 @@
           "u": "?ch=39",
           "d": "2026-12-14",
           "images": 55
+        },
+        {
+          "n": 40,
+          "u": "?ch=40",
+          "d": "2026-12-15",
+          "images": 22
         }
       ],
       "latest": {
-        "n": 39,
-        "u": "?ch=39",
-        "d": "2026-12-14"
+        "n": 40,
+        "u": "?ch=40",
+        "d": "2026-12-15"
       },
-      "upd": "2026-12-14",
-      "ts": "2026-12-14T20:44:37+07:00",
-      "total": 39
+      "upd": "2026-12-15",
+      "ts": "2026-12-15T19:01:31+07:00",
+      "total": 40
     },
     {
       "title": "Buchigire Reijou wa Houfuku wo Chikaimashita. ~Madousho no Chikara de Sokoku wo Tataki Tsubushimasu~",
