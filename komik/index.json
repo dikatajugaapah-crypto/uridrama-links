@@ -19499,11 +19499,6 @@
       "type": "Manhua",
       "last3": [
         {
-          "n": "15",
-          "u": "?ch=15",
-          "d": "2026-11-25"
-        },
-        {
           "n": "16",
           "u": "?ch=16",
           "d": "2026-12-02"
@@ -19512,15 +19507,22 @@
           "n": "17",
           "u": "?ch=17",
           "d": "2026-12-09"
+        },
+        {
+          "n": 18,
+          "u": "?ch=18",
+          "d": "2026-12-15",
+          "images": 102
         }
       ],
       "latest": {
-        "n": "17",
-        "u": "?ch=17",
-        "d": "2026-12-09"
+        "n": 18,
+        "u": "?ch=18",
+        "d": "2026-12-15"
       },
-      "upd": "2026-12-09",
-      "total": 17
+      "upd": "2026-12-15",
+      "ts": "2026-12-16T04:07:07+07:00",
+      "total": 18
     },
     {
       "title": "Ponkotsu Skill Shika Tsukaenai Akuyaku Majo dakedo, Tame Shita Paripi na Slime Tachi to Tsuyoku Ikimasu!",
