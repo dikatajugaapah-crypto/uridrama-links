@@ -19121,11 +19121,6 @@
       "type": "Manhua",
       "last3": [
         {
-          "n": "46",
-          "u": "?ch=46",
-          "d": "2026-11-25"
-        },
-        {
           "n": "47",
           "u": "?ch=47",
           "d": "2026-12-05"
@@ -19134,15 +19129,21 @@
           "n": "48",
           "u": "?ch=48",
           "d": "2026-12-08"
+        },
+        {
+          "n": "49",
+          "u": "?ch=49",
+          "d": "2026-12-15"
         }
       ],
       "latest": {
-        "n": "48",
-        "u": "?ch=48",
-        "d": "2026-12-08"
+        "n": "49",
+        "u": "?ch=49",
+        "d": "2026-12-15"
       },
-      "upd": "2026-12-08",
-      "total": 48
+      "upd": "2026-12-15",
+      "ts": "2026-12-15T10:35:42+07:00",
+      "total": 49
     },
     {
       "title": "Chou Binbou na Ore wa Osananajimi ni Kaware, Shiawase de Choppiri Shigekiteki na Seikatsu wo Okutteimasu",
