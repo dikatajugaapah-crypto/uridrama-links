@@ -47498,12 +47498,6 @@
       "type": "Manhwa",
       "last3": [
         {
-          "n": 7,
-          "u": "?ch=7",
-          "d": "2026-12-14",
-          "images": 107
-        },
-        {
           "n": 8,
           "u": "?ch=8",
           "d": "2026-12-14",
@@ -47514,16 +47508,22 @@
           "u": "?ch=9",
           "d": "2026-12-14",
           "images": 94
+        },
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-12-16",
+          "images": 83
         }
       ],
       "latest": {
-        "n": 9,
-        "u": "?ch=9",
-        "d": "2026-12-14"
+        "n": 10,
+        "u": "?ch=10",
+        "d": "2026-12-16"
       },
-      "upd": "2026-12-14",
-      "ts": "2026-12-15T09:48:13+07:00",
-      "total": 9
+      "upd": "2026-12-16",
+      "ts": "2026-12-16T09:16:51+07:00",
+      "total": 10
     },
     {
       "title": "Kyouran Reijou Nia Liston – Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
