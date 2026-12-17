@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1312,
+  "total": 1313,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -54170,6 +54170,49 @@
       "upd": "2026-04-12",
       "ts": "2026-12-17T23:24:51+07:00",
       "total": 100
+    },
+    {
+      "title": "Margrave’s Bastard Son was The Emperor",
+      "link": "https://www.okomikyaki.top/2026/12/margraves-bastard-son-was-the-emperor.html",
+      "slug": "margraves-bastard-son-was-the-emperor",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAngJDByzv5bpfsW4dePTdbBX8X_JRhHU9OWTP-HvOImjSL4MMqh4tLQqADsNOQcWF15RKRxs62m-7IPykpln4PkFXVNt35n49ta3vmvwpEt6nRz1vubQiZdPr8KVkqwtxED7shQSKpcy87GP4fb7LvfIqkUjS_7jXNNo_vy43A8wTfgY8bm8xL01bFMTy/s260/margraves-bastard-son-was-the-emperor.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 135,
+          "u": "?ch=135",
+          "d": "2026-11-22",
+          "images": 74
+        },
+        {
+          "n": 136,
+          "u": "?ch=136",
+          "d": "2026-11-28",
+          "images": 70
+        },
+        {
+          "n": 137,
+          "u": "?ch=137",
+          "d": "2026-12-05",
+          "images": 74
+        }
+      ],
+      "latest": {
+        "n": 137,
+        "u": "?ch=137",
+        "d": "2026-12-05"
+      },
+      "upd": "2026-12-05",
+      "ts": "2026-12-17T23:24:57+07:00",
+      "total": 137
     }
   ]
 }
