@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1296,
+  "total": 1297,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53461,6 +53461,49 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T20:37:03+07:00",
       "total": 81
+    },
+    {
+      "title": "Tonari no Neko to Koi Shirazu",
+      "link": "https://www.okomikyaki.top/2026/12/tonari-no-neko-to-koi-shirazu.html",
+      "slug": "tonari-no-neko-to-koi-shirazu",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgF-Z33UK8a-Ao_iuVhu4vwV4IXqXrgIH3fFQ5WtmR-DhrqxCIFcGqO1Ftqf7u4p4-OKonvOe4ogaG7eb1QKACO2RY8zi1IInXhD6i871xbrhKNCV7MAAGe5yvd-h6i3QpdtKsTKD4pH1c9rdlab1CMdu8jc97CUMcL6VDUvamDNOTsPEcNAn_OzsHlE-GH/s260/tonari-no-neko-to-koi-shirazu.jpg",
+      "labels": [
+        "Romance",
+        "School life",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 37,
+          "u": "?ch=37",
+          "d": "2026-11-10",
+          "images": 40
+        },
+        {
+          "n": 38,
+          "u": "?ch=38",
+          "d": "2026-11-14",
+          "images": 34
+        },
+        {
+          "n": 39,
+          "u": "?ch=39",
+          "d": "2026-12-14",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 39,
+        "u": "?ch=39",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T20:37:11+07:00",
+      "total": 39
     }
   ]
 }
