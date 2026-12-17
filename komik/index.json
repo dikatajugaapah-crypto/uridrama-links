@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1234,
+  "total": 1235,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -50733,6 +50733,53 @@
       "upd": "2026-12-13",
       "ts": "2026-12-14T20:39:57+07:00",
       "total": 193
+    },
+    {
+      "title": "Batsu Harem",
+      "link": "https://www.okomikyaki.top/2026/12/batsu-hare.html",
+      "slug": "batsu-hare",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0DoODpDFVczGXaEHHAwwadRWFq81hOJcplxNS6FgAqs5-wjQxMiePaoNzyICANxZarbwjxL2FxNBAppEoETbBY1KaFI01ZoEWt1DRBQ4_O8GKlxqYao6_AwCON1iV8Kar1gb8WY6-PQea4yERKKiAKP8PNofUpw4nYvXHag06kx71JCdcV8_lKdV8H4K6/s260/batsu-hare.jpg",
+      "labels": [
+        "Adult",
+        "Comedy",
+        "Drama",
+        "Ecchi",
+        "Harem",
+        "Romance",
+        "Seinen",
+        "Manga"
+      ],
+      "rate": 17,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 217,
+          "u": "?ch=217",
+          "d": "2026-11-28",
+          "images": 14
+        },
+        {
+          "n": 218,
+          "u": "?ch=218",
+          "d": "2026-11-28",
+          "images": 15
+        },
+        {
+          "n": 219,
+          "u": "?ch=219",
+          "d": "2026-12-15",
+          "images": 16
+        }
+      ],
+      "latest": {
+        "n": 219,
+        "u": "?ch=219",
+        "d": "2026-12-15"
+      },
+      "upd": "2026-12-15",
+      "ts": "2026-12-17T11:16:06+07:00",
+      "total": 219
     }
   ]
 }
