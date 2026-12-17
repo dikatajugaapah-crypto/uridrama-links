@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1278,
+  "total": 1279,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -52653,6 +52653,51 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T17:21:44+07:00",
       "total": 7
+    },
+    {
+      "title": "The Ultimate of All Ages",
+      "link": "https://www.okomikyaki.top/2026/12/the-ultimate-of-all-ages.html",
+      "slug": "the-ultimate-of-all-ages",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirQMRHecRv1Xzg93MeFVtEt0dySLZy66u5OoRNljjA7DjiSVjP_SorOqI1qQm-427Nd_OUr_iIzAe3gwBtaGsdPfBxQ7yb7w9avHBMJEpOoq5jy4y1OQvjSgx1wOswlrPvbTvQ0lcei25NlWLtE3xu23W8uNg4VkSTz7t3T4FTqULXV76DsPufz9CM40Ep/s260/the-ultimate-of-all-ages.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Historical",
+        "Martial Arts",
+        "Reincarnation",
+        "Manhua"
+      ],
+      "rate": "15+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 590,
+          "u": "?ch=590",
+          "d": "2026-12-07",
+          "images": 69
+        },
+        {
+          "n": 591,
+          "u": "?ch=591",
+          "d": "2026-12-14",
+          "images": 79
+        },
+        {
+          "n": 592,
+          "u": "?ch=592",
+          "d": "2026-12-14",
+          "images": 70
+        }
+      ],
+      "latest": {
+        "n": 592,
+        "u": "?ch=592",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T17:44:52+07:00",
+      "total": 592
     }
   ]
 }
