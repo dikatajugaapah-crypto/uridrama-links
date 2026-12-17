@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1236,
+  "total": 1237,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -50826,6 +50826,51 @@
       "upd": "2026-12-15",
       "ts": "2026-12-17T11:24:49+07:00",
       "total": 3
+    },
+    {
+      "title": "Shuumatsu no Valkyrie",
+      "link": "https://www.okomikyaki.top/2026/12/shuumatsu-no-valkyrie-indonesia.html",
+      "slug": "shuumatsu-no-valkyrie-indonesia",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTxfMCi1hOydLVqPCCk_5lVjOYHX0GQcdxrgG_sIrFeJwLBcYqZaAfefTV7WgGlEHoAg0BeNEIWxNJ83jI6BDviOEZ2fMwOcfChcqf31c1lzGGLdz4urinDid28vBU9T4wB3oTGPIJRci29GI9BzcPeVlg6CunBQw09-TlMhThyphenhyphenBpLYPDHoQAiiJ3QJhR-/s260/shuumatsu-no-valkyrie-indonesia.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Seinen",
+        "Supernatural",
+        "Manga"
+      ],
+      "rate": 15,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 126,
+          "u": "?ch=126",
+          "d": "2026-12-15",
+          "images": 35
+        },
+        {
+          "n": 127,
+          "u": "?ch=127",
+          "d": "2026-12-15",
+          "images": 27
+        },
+        {
+          "n": 128,
+          "u": "?ch=128",
+          "d": "2026-12-15",
+          "images": 34
+        }
+      ],
+      "latest": {
+        "n": 128,
+        "u": "?ch=128",
+        "d": "2026-12-15"
+      },
+      "upd": "2026-12-15",
+      "ts": "2026-12-17T11:34:40+07:00",
+      "total": 128
     }
   ]
 }
