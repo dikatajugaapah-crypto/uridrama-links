@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1273,
+  "total": 1274,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -52446,6 +52446,50 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T16:51:49+07:00",
       "total": 1
+    },
+    {
+      "title": "Lovers Walking on a Clockwork",
+      "link": "https://www.okomikyaki.top/2026/12/lovers-walking-on-a-clockwork.html",
+      "slug": "lovers-walking-on-a-clockwork",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMhBKjLcwcHh1prjnlihSEwN17O-C-l94U6dR6rJNvANGCzRu3T90HhszGgk2YtRCCF-Vmzs7MFwE-aHCTfrGdRYCng3KvglONw1Xv-Syp5yJYFLh5nDcUiGNOPrwJPLagoPA7CU8ewmdN56rBEZakIDkMlLaUQ5Z0_0Xmy1G6_aOJcUXXTdSoMGZS8QxO/s260/lovers-walking-on-a-clockwork.jpg",
+      "labels": [
+        "Fantasy",
+        "Historical",
+        "Josei",
+        "Romance",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 16,
+          "u": "?ch=16",
+          "d": "2026-12-14",
+          "images": 82
+        },
+        {
+          "n": 17,
+          "u": "?ch=17",
+          "d": "2026-12-14",
+          "images": 79
+        },
+        {
+          "n": 18,
+          "u": "?ch=18",
+          "d": "2026-12-14",
+          "images": 61
+        }
+      ],
+      "latest": {
+        "n": 18,
+        "u": "?ch=18",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T16:58:24+07:00",
+      "total": 18
     }
   ]
 }
