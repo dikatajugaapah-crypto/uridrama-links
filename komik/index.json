@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1315,
+  "total": 1316,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -54300,6 +54300,48 @@
       "upd": "2026-12-12",
       "ts": "2026-12-17T23:36:57+07:00",
       "total": 77
+    },
+    {
+      "title": "Can Life Be Monetized?",
+      "link": "https://www.okomikyaki.top/2026/12/can-life-be-monetized.html",
+      "slug": "can-life-be-monetized",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirzlRxxErdcSgEsHvGrRSPsjqmtJwJ5VFQKRAA_LOtgDANFlHu5IqiCo9qMljmOrCqyHZ8H1ZfQhLRbUwt38RCmvJ0yWCy8ehFYkIVrT8wFav2tNesO1ubX8B5vF04c4-wzluNWecW7qjMZ7Jqg6RoUhaYvbCaCZRgHpuquiRg91391gY2i0L43w3LyJWL/s260/can-life-be-monetized.jpg",
+      "labels": [
+        "Drama",
+        "Josei",
+        "Manhwa"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-12-12",
+          "images": 63
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-12-12",
+          "images": 58
+        },
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-12-12",
+          "images": 48
+        }
+      ],
+      "latest": {
+        "n": 10,
+        "u": "?ch=10",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-17T23:37:01+07:00",
+      "total": 10
     }
   ]
 }
