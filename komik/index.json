@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1241,
+  "total": 1242,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51046,6 +51046,51 @@
       "upd": "2026-12-15",
       "ts": "2026-12-17T12:05:33+07:00",
       "total": 257
+    },
+    {
+      "title": "The Villain Of Destiny",
+      "link": "https://www.okomikyaki.top/2026/12/the-villain-of-destiny.html",
+      "slug": "the-villain-of-destiny",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhLPfQEOjfHw70sSemykwgRuHyQR0rAKMDsuoeinuH0DQ7aAac9K0fQRszHFgUEGjjXaMtt9Wm_4S6qDDNIbL06tqkK0bVVJOmFZCHKOu2UcldXkbyF2hWzenyEtGYAILB0Wkb0GQbxfSrApw6UGB_x8CiaFJP6jJQGjhAlBoOz0GfayyhkB1piE6RgxUt/s260/the-villain-of-destiny.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Historical",
+        "Martial Arts",
+        "Shounen",
+        "Manhua"
+      ],
+      "rate": 15,
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 375,
+          "u": "?ch=375",
+          "d": "2026-12-07",
+          "images": 70
+        },
+        {
+          "n": 376,
+          "u": "?ch=376",
+          "d": "2026-12-14",
+          "images": 74
+        },
+        {
+          "n": 377,
+          "u": "?ch=377",
+          "d": "2026-12-15",
+          "images": 67
+        }
+      ],
+      "latest": {
+        "n": 377,
+        "u": "?ch=377",
+        "d": "2026-12-15"
+      },
+      "upd": "2026-12-15",
+      "ts": "2026-12-17T12:16:12+07:00",
+      "total": 377
     }
   ]
 }
