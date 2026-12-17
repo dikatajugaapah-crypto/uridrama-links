@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1306,
+  "total": 1307,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53909,6 +53909,49 @@
       "upd": "2026-11-09",
       "ts": "2026-12-17T22:41:54+07:00",
       "total": 108
+    },
+    {
+      "title": "Zensei Ga Saikyo Madoshidatta Ore, Isekai Maho De Muso Suru!",
+      "link": "https://www.okomikyaki.top/2026/12/zensei-ga-saikyo-madoshidatta-ore-isekai-maho-de-muso-suru.html",
+      "slug": "zensei-ga-saikyo-madoshidatta-ore-isekai-maho-de-muso-suru",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhb7aquFddU2Vg7tVlEmewKAH80SVzopxXXTgDHmsWLRHSi7awMbVQVT32MFGSiWu-plAT4VZVY0GEEVmV8QSCw8kqZ3ySTLSTFkeLuI4AJAzRYg3lZXG5bEt2yU_GUAyubK1K2nNXP_-9e0mk4wJQOoMsDP00abjHO0BaErmb7j7HzWrmq_2rxDR4iGM9l/s260/zensei-ga-saikyo-madoshidatta-ore-isekai-maho-de-muso-suru.jpg",
+      "labels": [
+        "Fantasy",
+        "Reincarnation",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-09-15",
+          "images": 43
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-11-07",
+          "images": 36
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-12-14",
+          "images": 49
+        }
+      ],
+      "latest": {
+        "n": 8,
+        "u": "?ch=8",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T22:42:01+07:00",
+      "total": 8
     }
   ]
 }
