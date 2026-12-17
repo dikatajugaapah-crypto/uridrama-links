@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1289,
+  "total": 1290,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53139,6 +53139,50 @@
       "upd": "2026-12-16",
       "ts": "2026-12-17T18:59:09+07:00",
       "total": 813
+    },
+    {
+      "title": "The Youngest Son of the Eunhae Merchant Group",
+      "link": "https://www.okomikyaki.top/2026/12/the-youngest-son-of-eunhae-merchant.html",
+      "slug": "the-youngest-son-of-the-eunhae-merchant-group",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxec9EdeGya_jOxNPmqebCrdweAOpuI4MbIop6zM1QaWhreWIVzPpBTdVGt-2bwcScOZgcPbSW6audlVaLret4ZkC0PGsNz8T1rWpT1yjiZx0K0T7FjX9TG3IfTT9edXz1lOjHLGH4cCWjaOPkFV6Hxzefn2n8sVS9qBtKCVeaRIS5FxecL77BS_AT2zre/s260/the-youngest-son-of-the-eunhae-merchant-group.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Mystery",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 87,
+          "u": "?ch=87",
+          "d": "2026-11-29",
+          "images": 90
+        },
+        {
+          "n": 88,
+          "u": "?ch=88",
+          "d": "2026-12-07",
+          "images": 82
+        },
+        {
+          "n": 89,
+          "u": "?ch=89",
+          "d": "2026-12-14",
+          "images": 89
+        }
+      ],
+      "latest": {
+        "n": 89,
+        "u": "?ch=89",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T19:32:39+07:00",
+      "total": 89
     }
   ]
 }
