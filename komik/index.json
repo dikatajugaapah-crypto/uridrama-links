@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1330,
+  "total": 1331,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -54959,6 +54959,49 @@
       "upd": "2026-12-12",
       "ts": "2026-12-18T00:55:04+07:00",
       "total": 77
+    },
+    {
+      "title": "The Legendary Hero Is An Academy Honors Student",
+      "link": "https://www.okomikyaki.top/2026/12/the-legendary-hero-is-an-academy-honors-student.html",
+      "slug": "the-legendary-hero-is-an-academy-honors-student",
+      "date": "2026-12-18",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAilA1mtllisZE7Mcr8c8LqnTNvG2gRuz3UcAQZsLccYNarzJV0ypRJ4p_B-OWUPCGY05ugn8vG-Mcl-3IrXxSP3brBxgnDuAkcrx9vTWwA75_gkPDI7fgUEES5JXj9aMiJ3IUpTvEDorsvOf-yshHCpaMWUj8xzTTgfIK-oV-4CFI1iEHf0JU24Xuggbz/s260/the-legendary-hero-is-an-academy-honors-student.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 115,
+          "u": "?ch=115",
+          "d": "2026-11-28",
+          "images": 101
+        },
+        {
+          "n": 116,
+          "u": "?ch=116",
+          "d": "2026-12-05",
+          "images": 106
+        },
+        {
+          "n": 117,
+          "u": "?ch=117",
+          "d": "2026-12-12",
+          "images": 91
+        }
+      ],
+      "latest": {
+        "n": 117,
+        "u": "?ch=117",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-18T00:55:09+07:00",
+      "total": 117
     }
   ]
 }
