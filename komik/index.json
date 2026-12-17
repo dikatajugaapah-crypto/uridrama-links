@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1308,
+  "total": 1309,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53997,6 +53997,49 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T22:56:16+07:00",
       "total": 84
+    },
+    {
+      "title": "Reincarnated as the Archduke’s Son",
+      "link": "https://www.okomikyaki.top/2026/12/reincarnated-as-the-archdukes-son.html",
+      "slug": "reincarnated-as-the-archdukes-son",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvWeinaqMjgi-ZXOOyq1H-vmpqPbMvZrHvz77ZoWwgFbB6rfRJ5dkViqFN83T_5j33W5cNeLgoRpumtR20Y8C8at93E2jf-m9s2QU0lHSvHXG9Q03alzRieVo9gXz7G0MOKWYxdnH3iI4xwmi_RR5rYUvnY50k2qiete8Y2G57t1egnExw4xLoHpLP7Zur/s260/reincarnated-as-the-archdukes-son.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 58,
+          "u": "?ch=58",
+          "d": "2026-11-21",
+          "images": 64
+        },
+        {
+          "n": 59,
+          "u": "?ch=59",
+          "d": "2026-11-28",
+          "images": 66
+        },
+        {
+          "n": 60,
+          "u": "?ch=60",
+          "d": "2026-12-05",
+          "images": 55
+        }
+      ],
+      "latest": {
+        "n": 60,
+        "u": "?ch=60",
+        "d": "2026-12-05"
+      },
+      "upd": "2026-12-05",
+      "ts": "2026-12-17T22:56:23+07:00",
+      "total": 60
     }
   ]
 }
