@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1244,
+  "total": 1245,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51182,6 +51182,50 @@
       "upd": "2026-12-15",
       "ts": "2026-12-17T12:27:40+07:00",
       "total": 101
+    },
+    {
+      "title": "Boku no Ikezu na Konyakusha",
+      "link": "https://www.okomikyaki.top/2026/12/boku-no-ikezu-na-konyakusha.html",
+      "slug": "boku-no-ikezu-na-konyakusha",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghupZo-TQGNIDJF0LwytPPw8ZMzRZPILww0DNvo2HwxnpimYsbQSETzNii9Egc5eXLoAC55T3gQ0zzurXzFGRWEgfwhHIyrNF3szFzqszgbKr6RJvr4jZWfvlfKsROBZPWUbZvnuiPqhhZTLmbkgcWL7nFuQWnHcjSWGy_4WU4MetV2X68eXDVh0RhLhE9/s260/boku-no-ikezu-na-konyakusha.jpg",
+      "labels": [
+        "Comedy",
+        "Romance",
+        "School Life",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": 13,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 22,
+          "u": "?ch=22",
+          "d": "2026-11-23",
+          "images": 34
+        },
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-12-01",
+          "images": 35
+        },
+        {
+          "n": 24,
+          "u": "?ch=24",
+          "d": "2026-12-15",
+          "images": 43
+        }
+      ],
+      "latest": {
+        "n": 24,
+        "u": "?ch=24",
+        "d": "2026-12-15"
+      },
+      "upd": "2026-12-15",
+      "ts": "2026-12-17T12:34:53+07:00",
+      "total": 24
     }
   ]
 }
