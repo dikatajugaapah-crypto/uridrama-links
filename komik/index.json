@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1239,
+  "total": 1240,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -50957,6 +50957,50 @@
       "upd": "2026-12-15",
       "ts": "2026-12-17T11:50:07+07:00",
       "total": 74
+    },
+    {
+      "title": "My Wife Waited for Me in the Wheat Field",
+      "link": "https://www.okomikyaki.top/2026/12/my-wife-waited-for-me-in-the-wheat-field.html",
+      "slug": "my-wife-waited-for-me-in-the-wheat-field",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfton-r6HZr3xoqaCsNCA9e79UuupmzZjzSN1glGnpg7Hivabjez5Hj0qY67PauxOKH5anyJ4g77QgMj6n8kWTsuT6rNtyWE-718aA_rFFjs_GPe3mJx-3v8kpFZNq8jbAHv4zo4YJzpuSNfCQO3D6birnTimmh9HsVdQN6ZxnvyceOin7PNWldAjfWWb3/s260/my-wife-waited-for-me-in-the-wheat-field.jpg",
+      "labels": [
+        "Fantasy",
+        "Romance",
+        "Seinen",
+        "Webtoons",
+        "Manhua"
+      ],
+      "rate": 17,
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 40,
+          "u": "?ch=40",
+          "d": "2026-12-01",
+          "images": 51
+        },
+        {
+          "n": 41,
+          "u": "?ch=41",
+          "d": "2026-12-08",
+          "images": 47
+        },
+        {
+          "n": 42,
+          "u": "?ch=42",
+          "d": "2026-12-15",
+          "images": 56
+        }
+      ],
+      "latest": {
+        "n": 42,
+        "u": "?ch=42",
+        "d": "2026-12-15"
+      },
+      "upd": "2026-12-15",
+      "ts": "2026-12-17T11:55:42+07:00",
+      "total": 42
     }
   ]
 }
