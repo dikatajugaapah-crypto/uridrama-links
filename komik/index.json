@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1317,
+  "total": 1318,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -54373,6 +54373,52 @@
       "upd": "2026-12-12",
       "ts": "2026-12-17T23:49:09+07:00",
       "total": 1
+    },
+    {
+      "title": "Ochikobore Datta Ani Ga Jitsuha Saikyou: Shijou Saikyou No Yuusha Wa Tensei-shi, Gakuen De Mujikaku Ni Musou Suru",
+      "link": "https://www.okomikyaki.top/2026/12/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru.html",
+      "slug": "ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyHG8pFm-zePhiiwy2rkL2e1V-BSfZu-gn02ZCV8dxmBkTIsgCA08XOEYZsO2f00K6JXkXDxL7SR2XfM25zsmABK6_vj2Dom8Grpob6t2KG3jLw4j8I54uJVlcTy2YNMBsFSXexCQ1WzOgk4A0bTLn3y6KzD3RFJE7U-xZK7_333hWWVphv_zgIn_FxYmu/s260/ochikobore-datta-ani-ga-jitsuha-saikyou-shijou-saikyou-no-yuusha-wa-tensei-shi-gakuen-de-mujikaku-ni-musou-suru.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Harem",
+        "Reincarnation",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 40,
+          "u": "?ch=40",
+          "d": "2026-12-04",
+          "images": 33
+        },
+        {
+          "n": 41,
+          "u": "?ch=41",
+          "d": "2026-12-12",
+          "images": 26
+        },
+        {
+          "n": 42,
+          "u": "?ch=42",
+          "d": "2026-12-12",
+          "images": 24
+        }
+      ],
+      "latest": {
+        "n": 42,
+        "u": "?ch=42",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-17T23:49:19+07:00",
+      "total": 42
     }
   ]
 }
