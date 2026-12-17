@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1319,
+  "total": 1320,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -54464,6 +54464,50 @@
       "upd": "2026-12-12",
       "ts": "2026-12-17T23:49:29+07:00",
       "total": 104
+    },
+    {
+      "title": "The Villain Wants To Live",
+      "link": "https://www.okomikyaki.top/2026/12/the-villain-wants-to-live.html",
+      "slug": "the-villain-wants-to-live",
+      "date": "2026-12-18",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-JG9eI4i7pg4_BotpoX9VCA1I0svMUOPzXIFxM1IJRHWz08jhXW_fQzFLFE1jPcCK6BfIkpAIm-4J532qOKUxWUTjEm4DCZGwkNqhEN9RWiBlx-Wfo16MLeP9CUmoHt4UnrVpPoIRYpCrblRloulCG2VLgEP0KfnTlgGCANoHetpFovlxfLJJfrH3AlpJ/s260/the-villain-wants-to-live.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Seinen",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 73,
+          "u": "?ch=73",
+          "d": "2026-12-11",
+          "images": 70
+        },
+        {
+          "n": 74,
+          "u": "?ch=74",
+          "d": "2026-11-27",
+          "images": 71
+        },
+        {
+          "n": 75,
+          "u": "?ch=75",
+          "d": "2026-12-12",
+          "images": 63
+        }
+      ],
+      "latest": {
+        "n": 75,
+        "u": "?ch=75",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-18T00:00:26+07:00",
+      "total": 75
     }
   ]
 }
