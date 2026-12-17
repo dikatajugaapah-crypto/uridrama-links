@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1253,
+  "total": 1254,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51581,6 +51581,50 @@
       "upd": "2026-12-16",
       "ts": "2026-12-17T13:31:43+07:00",
       "total": 92
+    },
+    {
+      "title": "Game Sekai no mobu akuyaku ni tensei shita node Last bos wo mezashite mita",
+      "link": "https://www.okomikyaki.top/2026/12/game-sekai-no-mobu-akuyaku-ni-tensei-shita-node-last-bos-wo-mezashite-mita.html",
+      "slug": "game-sekai-no-mobu-akuyaku-ni-tensei-shita-node-last-bos-wo-mezashite-mita",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8atBNpjKKZCfJTmzZjw-f95EJbE2DNF1pRh8_46-50cbKu7eAJJurMyDYFLRTs_z5MJhRm6py4KIEB5R-bCjOHn9R34xhzo3-TjphDvJ1QltJtaonz4m4adVgBsWWYUbYYytAR9q_VpfTSBbzAFc3qoojtWI5usZRW6DC4I9onQPQfqhyphenhyphenDMwVSIfbCXjU/s260/game-sekai-no-mobu-akuyaku-ni-tensei-shita-node-last-bos-wo-mezashite-mita.jpg",
+      "labels": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Manga"
+      ],
+      "rate": 13,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 10.3,
+          "u": "?ch=10.3",
+          "d": "2026-12-12",
+          "images": 13
+        },
+        {
+          "n": 10.4,
+          "u": "?ch=10.4",
+          "d": "2026-12-12",
+          "images": 14
+        },
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-12-14",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": 11,
+        "u": "?ch=11",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T13:38:01+07:00",
+      "total": 11
     }
   ]
 }
