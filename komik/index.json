@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1258,
+  "total": 1259,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51804,6 +51804,49 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T14:37:32+07:00",
       "total": 81
+    },
+    {
+      "title": "Hitojichi Zuma ha Rikon Shitai",
+      "link": "https://www.okomikyaki.top/2026/12/hitojichi-zuma-ha-rikon-shitai.html",
+      "slug": "hitojichi-zuma-ha-rikon-shitai",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAXrajmB4QDaNzu9VH86HXF6I1UmUq6kdWUU9fOiNUKODOwgLAvn5F4YiXqoXMqcR6d1YGlXLzjPcPVqtvirJ-VYXqhq4kh6ge7_6IVyF4ipdiAXDlNnXOZ0Y8C7Zgr26kIpDgoUXQomxvEEpQ30MALUHPE0ECcJA2WvCcCULB3qyIHPnICpEq9wWMyPHh/s260/hitojichi-zuma-ha-rikon-shitai.jpg",
+      "labels": [
+        "Fantasy",
+        "Josei",
+        "Romance",
+        "Manga"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 26,
+          "u": "?ch=26",
+          "d": "2026-12-14",
+          "images": 111
+        },
+        {
+          "n": 27,
+          "u": "?ch=27",
+          "d": "2026-12-14",
+          "images": 116
+        },
+        {
+          "n": 28,
+          "u": "?ch=28",
+          "d": "2026-12-14",
+          "images": 103
+        }
+      ],
+      "latest": {
+        "n": 28,
+        "u": "?ch=28",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T14:45:02+07:00",
+      "total": 28
     }
   ]
 }
