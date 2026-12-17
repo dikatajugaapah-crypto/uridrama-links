@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1302,
+  "total": 1303,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53728,6 +53728,51 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T22:21:48+07:00",
       "total": 52
+    },
+    {
+      "title": "Ansatsu Skill de Isekai Saikyou: Renkinjutsu to Ansatsujutsu o Kiwameta Ore wa, Sekai o Kage kara Shihai suru",
+      "link": "https://www.okomikyaki.top/2026/12/ansatsu-skill-de-isekai-saikyou-renkinjutsu-to-ansatsujutsu-o-kiwameta-ore-wa-sekai-o-kage-kara-shihai-suru.html",
+      "slug": "ansatsu-skill-de-isekai-saikyou-renkinjutsu-to-ansatsujutsu-o-kiwameta-ore-wa-sekai-o-kage-kara-shihai-suru",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHb_ogaAilhCHfl5skiRc_3hkZ4JQeQGQV-MEd54-q2Ve79uMGqgsTYAOtBhn2yeLVW96-I513RHxZz2PvFxWruIXLh0WmZM_09J-G0_ucjb8SQrGelI-gdsSUXuXvM3P6mQkOZMR_j9cXagFb7RInj2aSJPKwNyIFx96vsBeB5tfcn4eEaOa45ASM7IpQ/s260/ansatsu-skill-de-isekai-saikyou-renkinjutsu-to-ansatsujutsu-o-kiwameta-ore-wa-sekai-o-kage-kara-shihai-suru.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Isekai",
+        "Romance",
+        "Seinen",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 28,
+          "u": "?ch=28",
+          "d": "2026-09-05",
+          "images": 38
+        },
+        {
+          "n": 29,
+          "u": "?ch=29",
+          "d": "2026-09-06",
+          "images": 39
+        },
+        {
+          "n": 30,
+          "u": "?ch=30",
+          "d": "2026-12-14",
+          "images": 41
+        }
+      ],
+      "latest": {
+        "n": 30,
+        "u": "?ch=30",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T22:21:53+07:00",
+      "total": 30
     }
   ]
 }
