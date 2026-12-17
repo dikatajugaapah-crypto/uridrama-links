@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1331,
+  "total": 1332,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55002,6 +55002,49 @@
       "upd": "2026-12-12",
       "ts": "2026-12-18T00:55:09+07:00",
       "total": 117
+    },
+    {
+      "title": "Genius Grandson of the Loan Shark King",
+      "link": "https://www.okomikyaki.top/2026/12/genius-grandson-of-the-loan-shark-king.html",
+      "slug": "genius-grandson-of-the-loan-shark-king",
+      "date": "2026-12-18",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw_XuQ2XItiBx8jOdDwvbSjhyR1g44SGNQGT-A5YFOMdMeI8d2L8JTGr_9H6EnTZfeFHchTZ5_AEgWBT3mZ8mcT7OQvfu4fxFLSMSfPPyRwfxVPuPVaqRrPTVJywzzq1SdUuFipVkDS_VESTjInzevdifKbfr_xIuiiaKCXDl_Xa8wvs42-KUnBvBTZGUb/s260/genius-grandson-of-the-loan-shark-king.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Seinen",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 131,
+          "u": "?ch=131",
+          "d": "2026-11-19",
+          "images": 66
+        },
+        {
+          "n": 132,
+          "u": "?ch=132",
+          "d": "2026-11-25",
+          "images": 67
+        },
+        {
+          "n": 133,
+          "u": "?ch=133",
+          "d": "2026-12-03",
+          "images": 61
+        }
+      ],
+      "latest": {
+        "n": 133,
+        "u": "?ch=133",
+        "d": "2026-12-03"
+      },
+      "upd": "2026-12-03",
+      "ts": "2026-12-18T01:28:04+07:00",
+      "total": 133
     }
   ]
 }
