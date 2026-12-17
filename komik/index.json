@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1264,
+  "total": 1265,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -52062,6 +52062,49 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T15:30:14+07:00",
       "total": 93
+    },
+    {
+      "title": "I’m a Contract Stepmother, but the Tyrant Is Way Too Overprotective",
+      "link": "https://www.okomikyaki.top/2026/12/im-a-contract-stepmother-but-the-tyrant-is-way-too-overprotective.html",
+      "slug": "im-a-contract-stepmother-but-the-tyrant-is-way-too-overprotective",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwU0Iit949UmF4Qc6g_KIZSl4Y1oZs31hDXcxY4eCAP4HTr7z2XTUG_sUAEtkNKLDy9vx09FNo8zXDYnTgeeMaocVOBVAOcbC1BrL5IrGh25bEyg_G3Yp5pWE9KKwgzCQ956FGmwZi3N0IrnCd6p9rVZaDim2bkKRP3zGoefrh4is7RJ50VlvHb0meseI_/s260/im-a-contract-stepmother-but-the-tyrant-is-way-too-overprotective.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 61,
+          "u": "?ch=61",
+          "d": "2026-11-27",
+          "images": 76
+        },
+        {
+          "n": 62,
+          "u": "?ch=62",
+          "d": "2026-12-02",
+          "images": 61
+        },
+        {
+          "n": 63,
+          "u": "?ch=63",
+          "d": "2026-12-14",
+          "images": 56
+        }
+      ],
+      "latest": {
+        "n": 63,
+        "u": "?ch=63",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T15:44:12+07:00",
+      "total": 63
     }
   ]
 }
