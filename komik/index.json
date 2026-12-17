@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1329,
+  "total": 1330,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -54916,6 +54916,49 @@
       "upd": "2026-12-12",
       "ts": "2026-12-18T00:54:59+07:00",
       "total": 225
+    },
+    {
+      "title": "The Great Heavenly Demon Sovereign",
+      "link": "https://www.okomikyaki.top/2026/12/the-great-heavenly-demon-sovereign.html",
+      "slug": "the-great-heavenly-demon-sovereign",
+      "date": "2026-12-18",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTLbL4TcjxzLBrRW4ZCIPEANYKvadwfeDGXl-XcYmdmQuLP5qPEQFycUuul1HlUia1iLG_asrJVVGKsSilkn3SnTibXR12fSsJxOMG19HzPC_r8cTHu9UqH9Pg59wVD7RgwomaasAZTIpM-ObmvixytOpcupAkX_rPiKWarlxMMMpn7_GZYooP1QrUAhim/s260/the-great-heavenly-demon-sovereign.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 75,
+          "u": "?ch=75",
+          "d": "2026-11-28",
+          "images": 70
+        },
+        {
+          "n": 76,
+          "u": "?ch=76",
+          "d": "2026-12-05",
+          "images": 79
+        },
+        {
+          "n": 77,
+          "u": "?ch=77",
+          "d": "2026-12-12",
+          "images": 59
+        }
+      ],
+      "latest": {
+        "n": 77,
+        "u": "?ch=77",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-18T00:55:04+07:00",
+      "total": 77
     }
   ]
 }
