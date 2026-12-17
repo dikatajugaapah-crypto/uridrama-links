@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1238,
+  "total": 1239,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -50914,6 +50914,49 @@
       "upd": "2026-12-15",
       "ts": "2026-12-17T11:44:15+07:00",
       "total": 72
+    },
+    {
+      "title": "The Magic Tower's Problem Child",
+      "link": "https://www.okomikyaki.top/2026/12/the-magic-towers-problem-child.html",
+      "slug": "the-magic-towers-problem-child",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQ5MBz_cBozxleAErpsSZXFMS7UkEb7k43p7JXzzeYuEHo71txkGjpIG1rCX8fNwR0TAuyyF5eWg6irlm02JIchX6YSaFtlBUix0AWC1sTOkKImt_W86otj2wJkumM_U_H_WNRv3L8u6PeuslDbangibIG9SMscGd8OXt7ROicxdhOX23Pg7sP5Viy3j2P/s260/the-magic-towers-problem-child.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Manhwa"
+      ],
+      "rate": 13,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 72,
+          "u": "?ch=72",
+          "d": "2026-11-25",
+          "images": 74
+        },
+        {
+          "n": 73,
+          "u": "?ch=73",
+          "d": "2026-12-09",
+          "images": 77
+        },
+        {
+          "n": 74,
+          "u": "?ch=74",
+          "d": "2026-12-15",
+          "images": 99
+        }
+      ],
+      "latest": {
+        "n": 74,
+        "u": "?ch=74",
+        "d": "2026-12-15"
+      },
+      "upd": "2026-12-15",
+      "ts": "2026-12-17T11:50:07+07:00",
+      "total": 74
     }
   ]
 }
