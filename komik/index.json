@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1326,
+  "total": 1327,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -54780,6 +54780,51 @@
       "upd": "2026-12-12",
       "ts": "2026-12-18T00:36:10+07:00",
       "total": 40
+    },
+    {
+      "title": "Past Life Regressor (Remake 2022)",
+      "link": "https://www.okomikyaki.top/2026/12/past-life-regressor-remake-2022.html",
+      "slug": "past-life-regressor-remake-2022",
+      "date": "2026-12-18",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5JpxZ-crIklGwG5sXYejLpi5j1n1KPnIrKUfUAoG6onepNHKSZLVS5T53tYj3dWoiv0CornvdqLsNzz9xbunLcqQP227f7G7PC1rpok9hTuU18oUZq3nQC57jl5aifi1kUcrIY2ftnTnGf68j14pR55SqHTq-hnT6H-HyxoWeRxtSoxPDke7gxaq0rF5u/s260/past-life-regressor-remake-2022.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Seinen",
+        "Manhwa"
+      ],
+      "rate": "10+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 197,
+          "u": "?ch=197",
+          "d": "2026-11-26",
+          "images": 106
+        },
+        {
+          "n": 198,
+          "u": "?ch=198",
+          "d": "2026-12-03",
+          "images": 86
+        },
+        {
+          "n": 199,
+          "u": "?ch=199",
+          "d": "2026-12-12",
+          "images": 73
+        }
+      ],
+      "latest": {
+        "n": 199,
+        "u": "?ch=199",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-18T00:36:17+07:00",
+      "total": 199
     }
   ]
 }
