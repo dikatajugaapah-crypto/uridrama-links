@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1263,
+  "total": 1264,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -52019,6 +52019,49 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T15:29:31+07:00",
       "total": 183
+    },
+    {
+      "title": "High-Martial World: One Hand to Overwhelm Three Thousand Emperors!",
+      "link": "https://www.okomikyaki.top/2026/12/high-martial-world-one-hand-to-overwhelm-three-thousand-emperors.html",
+      "slug": "high-martial-world-one-hand-to-overwhelm-three-thousand-emperors",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0WKF8m9CEaU51z9Ox6bldfIaTJlgnCLG9dlu0LEd1ksHRL4WuoXhe7VjPbX_IAGlIz5zLaU5iUss2bDAMB5JbYWdQetCTVQj4kR6dxn4FS-Fz6rrwbqftp1i8IoUnvpzTz4UFvHK39_DD81v20Viap7irze243vkOItqkxXS2lj9rg6UdxTQ0Vc99W_7a/s260/high-martial-world-one-hand-to-overwhelm-three-thousand-emperors.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Manhua"
+      ],
+      "rate": "13+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 91,
+          "u": "?ch=91",
+          "d": "2026-12-08",
+          "images": 60
+        },
+        {
+          "n": 92,
+          "u": "?ch=92",
+          "d": "2026-12-10",
+          "images": 79
+        },
+        {
+          "n": 93,
+          "u": "?ch=93",
+          "d": "2026-12-14",
+          "images": 84
+        }
+      ],
+      "latest": {
+        "n": 93,
+        "u": "?ch=93",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T15:30:14+07:00",
+      "total": 93
     }
   ]
 }
