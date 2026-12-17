@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1301,
+  "total": 1302,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53683,6 +53683,51 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T21:33:06+07:00",
       "total": 21
+    },
+    {
+      "title": "Villager A Wants to Save the Villainess no Matter What!",
+      "link": "https://www.okomikyaki.top/2026/12/villager-a-wants-to-save-the-villainess-no-matter-what.html",
+      "slug": "villager-a-wants-to-save-the-villainess-no-matter-what",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTgxfI-IylJ3Oo7IUlkOpSw8FkqKbxwsgmKgHSmat-uOTDBDdjxPuQyqZR7mpgnYcvd-gxnRIKBDB3RxK0KGIXaLIAL7gyDIYBcg2WTi2ZbwpFkAPHurNAERlaywgGrCNoafGoUlQUXWsfokGbitYwFi45QA8Iii_JrOjhkYe2d5-DbfwGayNkI-EjQ3tn/s260/villager-a-wants-to-save-the-villainess-no-matter-what.jpg",
+      "labels": [
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Magic",
+        "School Life",
+        "Manga"
+      ],
+      "rate": "",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 51.1,
+          "u": "?ch=51.1",
+          "d": "2026-09-17",
+          "images": 14
+        },
+        {
+          "n": 51.2,
+          "u": "?ch=51.2",
+          "d": "2026-10-09",
+          "images": 16
+        },
+        {
+          "n": 52,
+          "u": "?ch=52",
+          "d": "2026-12-14",
+          "images": 27
+        }
+      ],
+      "latest": {
+        "n": 52,
+        "u": "?ch=52",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T22:21:48+07:00",
+      "total": 52
     }
   ]
 }
