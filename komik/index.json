@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1305,
+  "total": 1306,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53864,6 +53864,51 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T22:41:48+07:00",
       "total": 301
+    },
+    {
+      "title": "My Childhood Friends Are Trying to Kill Me",
+      "link": "https://www.okomikyaki.top/2026/12/my-childhood-friends-are-trying-to-kill-me.html",
+      "slug": "my-childhood-friends-are-trying-to-kill-me",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9Rfk8iq06MJbjkjDLjHzNnG1l26-JQwSUORcPV6w_t1Yv8FBFTLcTs3Absyoxlw6aGW2Pz5hhN8OwWUhvi6TabSL8hOPH8uaRxkuuxVbrKRtUoPSBdA-dy1Xi6n1qrCNP1H7IGEZ4YbJj1R5sJSiBbVkeln7o9XAXRJvz0N6lRuxQBHZWvX1wlworidYG/s260/my-childhood-friends-are-trying-to-kill-me.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Reincarnation",
+        "Romance",
+        "Shoujo",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 106,
+          "u": "?ch=106",
+          "d": "2026-11-03",
+          "images": 115
+        },
+        {
+          "n": 107,
+          "u": "?ch=107",
+          "d": "2026-11-03",
+          "images": 105
+        },
+        {
+          "n": 108,
+          "u": "?ch=108",
+          "d": "2026-11-09",
+          "images": 129
+        }
+      ],
+      "latest": {
+        "n": 108,
+        "u": "?ch=108",
+        "d": "2026-11-09"
+      },
+      "upd": "2026-11-09",
+      "ts": "2026-12-17T22:41:54+07:00",
+      "total": 108
     }
   ]
 }
