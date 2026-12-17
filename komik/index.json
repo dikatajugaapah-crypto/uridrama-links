@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1321,
+  "total": 1322,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -54552,6 +54552,52 @@
       "upd": "2026-12-12",
       "ts": "2026-12-18T00:00:31+07:00",
       "total": 144
+    },
+    {
+      "title": "Hitoribocchi no Isekai Kouryaku",
+      "link": "https://www.okomikyaki.top/2026/12/hitoribocchi-no-isekai-kouryaku.html",
+      "slug": "hitoribocchi-no-isekai-kouryaku",
+      "date": "2026-12-18",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBHBPoWdiTaWROTzDNqB055Y2KY-zBFwnekrRU7fBnZEus4iVkN4S23v8hGlsBr0tpe9rleQ9v7wstPPjffGFznfDWZC4zPD9Kr_np6PAOMzru6ggY0BLzBgd5sJy2ue2nbpLw66C2JVnF6K_3fBaL7Pequf7Tc2O8-M7SGijXe2b0nNl7UnAui-r9M-F1/s260/hitoribocchi-no-isekai-kouryaku.jpg",
+      "labels": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Romance",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 340,
+          "u": "?ch=340",
+          "d": "2026-11-27",
+          "images": 13
+        },
+        {
+          "n": 341,
+          "u": "?ch=341",
+          "d": "2026-12-09",
+          "images": 14
+        },
+        {
+          "n": 342,
+          "u": "?ch=342",
+          "d": "2026-12-12",
+          "images": 14
+        }
+      ],
+      "latest": {
+        "n": 342,
+        "u": "?ch=342",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-18T00:00:35+07:00",
+      "total": 342
     }
   ]
 }
