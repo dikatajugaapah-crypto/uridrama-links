@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1262,
+  "total": 1263,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51978,6 +51978,47 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T15:06:18+07:00",
       "total": 164
+    },
+    {
+      "title": "The Novel’s Extra (Remake)",
+      "link": "https://www.okomikyaki.top/2026/12/the-novels-extra-remake.html",
+      "slug": "the-novels-extra-remake",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheQPo-0dlTHurKQwh1RC7d4CqmXCjTHGgOaYfyHhXzZYo76hYq7VbnwME8js4QuOfbvFiD973kRR3bnufJL5Q-0IVbmSIYnMSprnVgdFJ6aYleJh22EPt6jTaVJdMPVqUYQnlhf3UXhd1uyR4v0PTuBMc_70jMQJ1STxTI77dsBDcb-9yEDxnLN9KAkDql/s260/the-novels-extra-remake.jpg",
+      "labels": [
+        "Action",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 181,
+          "u": "?ch=181",
+          "d": "2026-11-30",
+          "images": 79
+        },
+        {
+          "n": 182,
+          "u": "?ch=182",
+          "d": "2026-12-07",
+          "images": 79
+        },
+        {
+          "n": 183,
+          "u": "?ch=183",
+          "d": "2026-12-14",
+          "images": 71
+        }
+      ],
+      "latest": {
+        "n": 183,
+        "u": "?ch=183",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T15:29:31+07:00",
+      "total": 183
     }
   ]
 }
