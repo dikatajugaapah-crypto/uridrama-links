@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1294,
+  "total": 1295,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53365,6 +53365,51 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T19:48:07+07:00",
       "total": 54
+    },
+    {
+      "title": "Roguish Guard in a Medieval Fantasy",
+      "link": "https://www.okomikyaki.top/2026/12/roguish-guard-in-a-medieval-fantasy.html",
+      "slug": "roguish-guard-in-a-medieval-fantasy",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwDwcTnqcL75wACSe6YuGo23zsQHxjyNj3mPW2ALbUC8d0z2F2dNHIS7KARRHVjidkGhaaqZi9Er2ZavY-19VGklz5wUMItLd-SOSxRceXokgMAQXVyxvmA7rSMdhBgz0KwZflk20CA-8qketfasIBLuvY8g-FcJron5LkWnUeMREKgoZdr5hXvUmj69yp/s260/roguish-guard-in-a-medieval-fantasy.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Historical",
+        "Seinen",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 59,
+          "u": "?ch=59",
+          "d": "2026-11-24",
+          "images": 108
+        },
+        {
+          "n": 60,
+          "u": "?ch=60",
+          "d": "2026-11-26",
+          "images": 109
+        },
+        {
+          "n": 61,
+          "u": "?ch=61",
+          "d": "2026-12-03",
+          "images": 107
+        }
+      ],
+      "latest": {
+        "n": 61,
+        "u": "?ch=61",
+        "d": "2026-12-03"
+      },
+      "upd": "2026-12-03",
+      "ts": "2026-12-17T19:48:14+07:00",
+      "total": 61
     }
   ]
 }
