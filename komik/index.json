@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1332,
+  "total": 1333,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55045,6 +55045,49 @@
       "upd": "2026-12-03",
       "ts": "2026-12-18T01:28:04+07:00",
       "total": 133
+    },
+    {
+      "title": "Magic Academy’s Genius Blinker",
+      "link": "https://www.okomikyaki.top/2026/12/magic-academys-genius-blinker.html",
+      "slug": "magic-academys-genius-blinker",
+      "date": "2026-12-18",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim1GF0Qu7xqvTvh-ExaZJ4Nf7Zb-Rt35U2WTvkWo9esBf69-3uf7OBMa8QcFhrEfl-U8q7lTPsMbhXBdJBypy2oapzL0wgKh1PBketYsiYxd2ACZsQ2J_TMpf0GoRxDZMzWXk7FkWaMEBcxlN5TjN-pPf5g9N4VqF7zAHyliIyegYukqzYLPW7Yhdi9D7g/s260/magic-academys-genius-blinker.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 104,
+          "u": "?ch=104",
+          "d": "2026-11-28",
+          "images": 71
+        },
+        {
+          "n": 105,
+          "u": "?ch=105",
+          "d": "2026-12-05",
+          "images": 76
+        },
+        {
+          "n": 106,
+          "u": "?ch=106",
+          "d": "2026-12-12",
+          "images": 79
+        }
+      ],
+      "latest": {
+        "n": 106,
+        "u": "?ch=106",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-18T01:28:30+07:00",
+      "total": 106
     }
   ]
 }
