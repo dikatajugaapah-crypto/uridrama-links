@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1280,
+  "total": 1281,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -52742,6 +52742,53 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T17:44:59+07:00",
       "total": 59
+    },
+    {
+      "title": "Jashin no Kusogaki",
+      "link": "https://www.okomikyaki.top/2026/12/jashin-no-kusogaki.html",
+      "slug": "jashin-no-kusogaki",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEQyjg8bwGmxgVgdiSLJ-aj-aFoWsnCjWyMhv81DZRVoPFQiJq9ne1QB2apwwEJpRG9jlhbeKkMru4hXGdhZfaeP2NLGL09EcaZOVNQ22glJPusjHF1mMlEWLQN6LMzWPhQAMs4JXufqM2Xu9clLIoHGes1zv9TAe7nwoO_qG6Gtk4raoomOUs3_KI8gbb/s260/jashin-no-kusogaki.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Romance",
+        "Seinen",
+        "Slice of Life",
+        "Supernatural",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 4,
+          "u": "?ch=4",
+          "d": "2026-12-11",
+          "images": 18
+        },
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-12-11",
+          "images": 18
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-12-14",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": 6,
+        "u": "?ch=6",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T17:45:07+07:00",
+      "total": 6
     }
   ]
 }
