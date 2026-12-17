@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1334,
+  "total": 1335,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55134,6 +55134,51 @@
       "upd": "2026-12-12",
       "ts": "2026-12-18T01:28:56+07:00",
       "total": 37
+    },
+    {
+      "title": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life o Ouka Suru",
+      "link": "https://www.okomikyaki.top/2026/12/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-o-ouka-suru.html",
+      "slug": "tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-o-ouka-suru",
+      "date": "2026-12-18",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkUMvldwEjbHURVI5Q8lqr6UpuPdyidwB9sOmw8prcn7OFlwmxnHpPqvks4fo2bE2b1Kg3_y0D3mPh-pAyVk_s7UxwpSGlLQ-VxPvk5srNjnQb9jFz5cPLSpnj94dnfk7sJlpGVDmlkRco5prZzJO8cueMVGs-PbnNOEYinNWBmwO1y25V14fkY5QXnGb9/s260/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-o-ouka-suru.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 18,
+          "u": "?ch=18",
+          "d": "2026-11-27",
+          "images": 33
+        },
+        {
+          "n": 19,
+          "u": "?ch=19",
+          "d": "2026-12-06",
+          "images": 57
+        },
+        {
+          "n": 20,
+          "u": "?ch=20",
+          "d": "2026-12-12",
+          "images": 60
+        }
+      ],
+      "latest": {
+        "n": 20,
+        "u": "?ch=20",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-18T01:53:01+07:00",
+      "total": 20
     }
   ]
 }
