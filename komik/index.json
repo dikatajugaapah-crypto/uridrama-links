@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1282,
+  "total": 1283,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -52832,6 +52832,49 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T18:03:06+07:00",
       "total": 151
+    },
+    {
+      "title": "Genius Prismatic Mage",
+      "link": "https://www.okomikyaki.top/2026/12/genius-prismatic-mage.html",
+      "slug": "genius-prismatic-mage",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcbrCaInvbWjTxPyM7AqTqAHtHcLe-3udL8Y9thYR3bTlSr3t_2m5xGXLbun0jMEm2BzcZzNdx_a9wNECEuA45m7D74_4nUdT7b1WzDkH1TmhJoWXnC3yJke2q4Th3Pj10BlMpqlxoXwVJzI5h-Wjl_LFYCz0UM9V29WYaPcqmenU5zzzCkU173HKRu3dl/s260/genius-prismatic-mage.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 103,
+          "u": "?ch=103",
+          "d": "2026-12-06",
+          "images": 115
+        },
+        {
+          "n": 104,
+          "u": "?ch=104",
+          "d": "2026-12-14",
+          "images": 129
+        },
+        {
+          "n": 105,
+          "u": "?ch=105",
+          "d": "2026-12-14",
+          "images": 119
+        }
+      ],
+      "latest": {
+        "n": 105,
+        "u": "?ch=105",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T18:03:14+07:00",
+      "total": 105
     }
   ]
 }
