@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1290,
+  "total": 1291,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53183,6 +53183,52 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T19:32:39+07:00",
       "total": 89
+    },
+    {
+      "title": "Shachou to Sake to Hoshi",
+      "link": "https://www.okomikyaki.top/2026/12/shachou-to-sake-to-hoshi.html",
+      "slug": "shachou-to-sake-to-hoshi",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNrZ5oks4hW6fdJhmUjWcubuJQ7JqqYXgHc_T22EJZADDDgdz0LKg4tf-0I2P6NIYiQ-y4C810y5OAW9UT81L5m1KAZv8X847I-AZh5c-ySgkRx1AjHaZcQ_UCEGZajNc5gA2sVWST0iQqEQW8b5sgJOSNUgJ3UJuE6BcgxFH4ykBvBgqe4A_JWPvGKGje/s260/shachou-to-sake-to-hoshi.jpg",
+      "labels": [
+        "Adult",
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Seinen",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 78,
+          "u": "?ch=78",
+          "d": "2026-11-30",
+          "images": 23
+        },
+        {
+          "n": 79,
+          "u": "?ch=79",
+          "d": "2026-12-06",
+          "images": 24
+        },
+        {
+          "n": 80,
+          "u": "?ch=80",
+          "d": "2026-12-14",
+          "images": 24
+        }
+      ],
+      "latest": {
+        "n": 80,
+        "u": "?ch=80",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T19:32:45+07:00",
+      "total": 80
     }
   ]
 }
