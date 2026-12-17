@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1327,
+  "total": 1328,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -54825,6 +54825,52 @@
       "upd": "2026-12-12",
       "ts": "2026-12-18T00:36:17+07:00",
       "total": 199
+    },
+    {
+      "title": "Top Tier Providence: Secretly Cultivate for a Thousand Years",
+      "link": "https://www.okomikyaki.top/2026/12/top-tier-providence-secretly-cultivate-for-a-thousand-years.html",
+      "slug": "top-tier-providence-secretly-cultivate-for-a-thousand-years",
+      "date": "2026-12-18",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqvQOPg67ksZkCFYiBcWvAz4iDgyY3gBof4Yc_MUrTFfUa2KJG1Z7Loq5ID96-0sCAd3MzDJy58rVYb-wKm-PLjnwkMEw6xFeSCtxBAPezY7Bq41EPgPAh76CnMSgYaWpb_GbHPYCkD2yr6xAuPW2TOeKu3-hJtQSxyDM_xXwlMrtBxjnII-IbT-iQRt4S/s260/top-tier-providence-secretly-cultivate-for-a-thousand-years.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Historical",
+        "Martial Arts",
+        "Shounen",
+        "Manhua"
+      ],
+      "rate": "",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 288,
+          "u": "?ch=288",
+          "d": "2026-11-28",
+          "images": 93
+        },
+        {
+          "n": 289,
+          "u": "?ch=289",
+          "d": "2026-12-05",
+          "images": 101
+        },
+        {
+          "n": 290,
+          "u": "?ch=290",
+          "d": "2026-12-12",
+          "images": 103
+        }
+      ],
+      "latest": {
+        "n": 290,
+        "u": "?ch=290",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-18T00:36:23+07:00",
+      "total": 290
     }
   ]
 }
