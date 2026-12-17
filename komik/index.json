@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1286,
+  "total": 1287,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53005,6 +53005,50 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T18:34:13+07:00",
       "total": 46
+    },
+    {
+      "title": "A Princess Who Reads Fortune",
+      "link": "https://www.okomikyaki.top/2026/12/a-princess-who-reads-fortune.html",
+      "slug": "a-princess-who-reads-fortune",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIPuC40z_oohi_ymgzLTwk-f83S2JPYxQEG5Tfji_ptRV9BkdfaVidJJD_Pd2Sfzdo1eTYcTGFvLDaFjh-snZ9yaAe0PrXj8qu823PGCTM6yA4wpsKCMxTy_s-r0-UDgIrGDQWtpK2a66rndk4K1a-b2A-GuCn9-8OQGxy7Can5w2y1Drw-BXc_3K4k1I2/s260/a-princess-who-reads-fortune.jpg",
+      "labels": [
+        "Fantasy",
+        "Reincarnation",
+        "Romance",
+        "Shoujo",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 181,
+          "u": "?ch=181",
+          "d": "2026-12-07",
+          "images": 76
+        },
+        {
+          "n": 182,
+          "u": "?ch=182",
+          "d": "2026-12-13",
+          "images": 74
+        },
+        {
+          "n": 183,
+          "u": "?ch=183",
+          "d": "2026-12-14",
+          "images": 55
+        }
+      ],
+      "latest": {
+        "n": 183,
+        "u": "?ch=183",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T18:34:20+07:00",
+      "total": 183
     }
   ]
 }
