@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1304,
+  "total": 1305,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53818,6 +53818,52 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T22:21:58+07:00",
       "total": 76
+    },
+    {
+      "title": "The Tutorial is Too Hard",
+      "link": "https://www.okomikyaki.top/2026/12/the-tutorial-is-too-hard.html",
+      "slug": "the-tutorial-is-too-hard",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5aASJ_06YTohue9Lzb7w4SbAGylMrn3Soj92DdkZ_-r6nhHru-Dswi2HqR1BRu802sBaNWJAM6n7I_r3nbAUQV6pp26pd26t0wlCCVbNo1lzo1aoakanzQg9wX1zsO6RFXk6gwWWwDiXakVcxJ2GTfbJSw-waxb9t2v1Qf4sP_ZhtITfOu09TF34Evhi5/s260/the-tutorial-is-too-hard.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Psychological",
+        "Seinen",
+        "Supernatural",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 299,
+          "u": "?ch=299",
+          "d": "2026-12-05",
+          "images": 108
+        },
+        {
+          "n": 300,
+          "u": "?ch=300",
+          "d": "2026-12-06",
+          "images": 109
+        },
+        {
+          "n": 301,
+          "u": "?ch=301",
+          "d": "2026-12-14",
+          "images": 107
+        }
+      ],
+      "latest": {
+        "n": 301,
+        "u": "?ch=301",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T22:41:48+07:00",
+      "total": 301
     }
   ]
 }
