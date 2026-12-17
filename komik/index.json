@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1307,
+  "total": 1308,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53952,6 +53952,51 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T22:42:01+07:00",
       "total": 8
+    },
+    {
+      "title": "Yasei no Last Boss ga Arawareta",
+      "link": "https://www.okomikyaki.top/2026/12/yasei-no-last-boss-ga-arawareta.html",
+      "slug": "yasei-no-last-boss-ga-arawareta",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhM6KzPi9z_EzoIcf0L_UG91sKoHIe3s8cmICz-TAOnCLMgf_ggJOt2cJPyyy1-gvaD2LtKIrGzv2i_bzCP7S61WH9MBXE4q3Fjz5FNbHNvDdsTUOzUBFlZiqdqLkplBKYe5ymOgsKfzsQwMd7ntW9PyaWqLfsMBSnt7GJRkvHi7Xe58jJxhyobYtLh1gq7/s260/yasei-no-last-boss-ga-arawareta.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Gender Bender",
+        "Isekai",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 61.1,
+          "u": "?ch=61.1",
+          "d": "2026-11-17",
+          "images": 17
+        },
+        {
+          "n": 61.2,
+          "u": "?ch=61.2",
+          "d": "2026-11-21",
+          "images": 13
+        },
+        {
+          "n": 62.1,
+          "u": "?ch=62.1",
+          "d": "2026-12-14",
+          "images": 21
+        }
+      ],
+      "latest": {
+        "n": 62.1,
+        "u": "?ch=62.1",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T22:56:16+07:00",
+      "total": 84
     }
   ]
 }
