@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1293,
+  "total": 1294,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53319,6 +53319,52 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T19:48:01+07:00",
       "total": 66
+    },
+    {
+      "title": "I Became a Munchkin Skill Thief",
+      "link": "https://www.okomikyaki.top/2026/12/i-became-a-munchkin-skill-thief.html",
+      "slug": "i-became-a-munchkin-skill-thief",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZlaNat7QuUru9WjLi93KQ3BTZmCKFeEpAiU1FTMRvCadzQTA4ha0anGDe27BMhSQhhXjcwuMFnNxqrOBhDedV6-A5hrZsfBNpUdwbhtWoyvedNBYg451t7-VZ_A0wYEgq_HCVIob5ggBQjGB6bkPvnS-BU5GF-wMhQJkuerAyFfa3SjGlSG_XS6SJZ-E9/s260/i-became-a-munchkin-skill-thief.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Historical",
+        "Mangatoon",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 52,
+          "u": "?ch=52",
+          "d": "2026-12-04",
+          "images": 75
+        },
+        {
+          "n": 53,
+          "u": "?ch=53",
+          "d": "2026-12-11",
+          "images": 64
+        },
+        {
+          "n": 54,
+          "u": "?ch=54",
+          "d": "2026-12-14",
+          "images": 72
+        }
+      ],
+      "latest": {
+        "n": 54,
+        "u": "?ch=54",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T19:48:07+07:00",
+      "total": 54
     }
   ]
 }
