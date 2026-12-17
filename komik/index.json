@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1314,
+  "total": 1315,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -54255,6 +54255,51 @@
       "upd": "2026-12-12",
       "ts": "2026-12-17T23:36:52+07:00",
       "total": 66
+    },
+    {
+      "title": "Reincarnator’s Stream",
+      "link": "https://www.okomikyaki.top/2026/12/reincarnators-stream.html",
+      "slug": "reincarnators-stream",
+      "date": "2026-12-17",
+      "img": "https://lh3.googleusercontent.com/-vN0CME9GCjE/ayQOH-6wxgI/AAAAAAAAC5c/N8OGFLjF5k0TLpQTeWMFYUEI1Yx_PZDkwCK4BGAsYHQ/s260/reincarnators-stream.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Reincarnation",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 75,
+          "u": "?ch=75",
+          "d": "2026-11-29",
+          "images": 76
+        },
+        {
+          "n": 76,
+          "u": "?ch=76",
+          "d": "2026-12-12",
+          "images": 108
+        },
+        {
+          "n": 77,
+          "u": "?ch=77",
+          "d": "2026-12-12",
+          "images": 76
+        }
+      ],
+      "latest": {
+        "n": 77,
+        "u": "?ch=77",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-17T23:36:57+07:00",
+      "total": 77
     }
   ]
 }
