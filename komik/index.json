@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1288,
+  "total": 1289,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53095,6 +53095,50 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T18:34:27+07:00",
       "total": 101
+    },
+    {
+      "title": "Against the Gods",
+      "link": "https://www.okomikyaki.top/2026/12/against-the-gods.html",
+      "slug": "against-the-gods",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJZr5xRVJawqOK1h39stGVudjn_WDWGjU9m942HqmbU_lpSqZQPZhwFDomNp-xU1B2jmlcMijPDwMnOFIJLZJMqmEMrLAAlQWzMJ52t_rqXqdwEuxSgZ9JtvcJ-k4kXU1rXDO2SH-iNXtYx9Pl7PVbr1uKrXlxzGPcupqOsjwsLVUvNIZeThXvxRVXBWMe/s260/against-the-gods.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Harem",
+        "Manhua"
+      ],
+      "rate": "15+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 811,
+          "u": "?ch=811",
+          "d": "2026-12-16",
+          "images": 44
+        },
+        {
+          "n": 812,
+          "u": "?ch=812",
+          "d": "2026-12-16",
+          "images": 44
+        },
+        {
+          "n": 813,
+          "u": "?ch=813",
+          "d": "2026-12-16",
+          "images": 45
+        }
+      ],
+      "latest": {
+        "n": 813,
+        "u": "?ch=813",
+        "d": "2026-12-16"
+      },
+      "upd": "2026-12-16",
+      "ts": "2026-12-17T18:59:09+07:00",
+      "total": 813
     }
   ]
 }
