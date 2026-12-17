@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1333,
+  "total": 1334,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55088,6 +55088,52 @@
       "upd": "2026-12-12",
       "ts": "2026-12-18T01:28:30+07:00",
       "total": 106
+    },
+    {
+      "title": "The Hated Black Mage Returns",
+      "link": "https://www.okomikyaki.top/2026/12/the-hated-black-mage-returns.html",
+      "slug": "the-hated-black-mage-returns",
+      "date": "2026-12-18",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBmjWNGgmmQfrEnSrebu6q81WSHUas0avto3HTv4sRCanhP-sdBlsZ8rQiPT8JAhAPJGBqEOb4G3_yuf8W8Vxen4aQzC2GFH74EOrpbcgoZjCnOqb6fcLTUlcuotgXHVkz4X7569F1o3JNmNffrevaAZnoCjCYtHZVH5Ztq7-M6StEmrhbm_b-MEsTo-KI/s260/the-hated-black-mage-returns.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Magic",
+        "Reincarnation",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-11-28",
+          "images": 49
+        },
+        {
+          "n": 36,
+          "u": "?ch=36",
+          "d": "2026-12-08",
+          "images": 49
+        },
+        {
+          "n": 37,
+          "u": "?ch=37",
+          "d": "2026-12-12",
+          "images": 51
+        }
+      ],
+      "latest": {
+        "n": 37,
+        "u": "?ch=37",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-18T01:28:56+07:00",
+      "total": 37
     }
   ]
 }
