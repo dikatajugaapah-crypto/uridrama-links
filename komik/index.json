@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1274,
+  "total": 1275,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -52490,6 +52490,51 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T16:58:24+07:00",
       "total": 18
+    },
+    {
+      "title": "I'm Looking for a New Husband",
+      "link": "https://www.okomikyaki.top/2026/12/im-looking-for-a-new-husband.html",
+      "slug": "im-looking-for-a-new-husband",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZ2mIDifiZpRvKAKL10xB1BJTpnPdysJj3hGgN5xIhxjigxIF0x0XoEVM-ZR5Wn6Rcg5EkKukhctfkaJY7VEcY61SLnGu4Pqtj5KZP35qSffHdY3nQGIii-Z5x29bCAStKWMplJ9Xuxc6X1i-eXkWpInSMLOwxxnmzQyjVA2H6jgPmDpw2OmLZrpaCy3AD/s260/im-looking-for-a-new-husband.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Shoujo",
+        "Webtoons",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 59,
+          "u": "?ch=59",
+          "d": "2026-12-14",
+          "images": 71
+        },
+        {
+          "n": 61,
+          "u": "?ch=61",
+          "d": "2026-12-14",
+          "images": 170
+        },
+        {
+          "n": 62,
+          "u": "?ch=62",
+          "d": "2026-12-14",
+          "images": 177
+        }
+      ],
+      "latest": {
+        "n": 62,
+        "u": "?ch=62",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T17:03:41+07:00",
+      "total": 62
     }
   ]
 }
