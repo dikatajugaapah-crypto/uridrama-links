@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1287,
+  "total": 1288,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53049,6 +53049,51 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T18:34:20+07:00",
       "total": 183
+    },
+    {
+      "title": "Anyone Beats the Original",
+      "link": "https://www.okomikyaki.top/2026/12/anyone-beats-the-original.html",
+      "slug": "anyone-beats-the-original",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCf3EFYH0SOZOi2Z2Ij7YKnMnlnQxAJGmSgTjo-Yh3QFLe1z7euZ_zsgxDxt_lJ8uxvlU7RKdL1Ousbx_lPrzVDU8t7MQ7pxW2iX7MGSRKOUlPJggAoMR9juDwaBac8woKBsL9HP-9JJblSy13gpKilGPjXE6QdhNxBaz4aOyoDS551jZKm5eQfSvzZrnx/s260/anyone-beats-the-original.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Shoujo",
+        "Manhwa"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 99,
+          "u": "?ch=99",
+          "d": "2026-11-30",
+          "images": 57
+        },
+        {
+          "n": 100,
+          "u": "?ch=100",
+          "d": "2026-12-07",
+          "images": 61
+        },
+        {
+          "n": 101,
+          "u": "?ch=101",
+          "d": "2026-12-14",
+          "images": 60
+        }
+      ],
+      "latest": {
+        "n": 101,
+        "u": "?ch=101",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T18:34:27+07:00",
+      "total": 101
     }
   ]
 }
