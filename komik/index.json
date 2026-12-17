@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1295,
+  "total": 1296,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53410,6 +53410,57 @@
       "upd": "2026-12-03",
       "ts": "2026-12-17T19:48:14+07:00",
       "total": 61
+    },
+    {
+      "title": "Kamen Rider W: Fuuto Tantei",
+      "link": "https://www.okomikyaki.top/2026/12/kamen-rider-w-fuuto-tantei.html",
+      "slug": "kamen-rider-w-fuuto-tantei",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE1-mOmqWQl3SYDRLedB88Ls25PCy9HEOCIg28Dgni7TnXShQBDqNKAXs_yBkeJPfIC8KUy-2bfSDxYWPfuo2nrJilZcTkehMcLTzjpSKel9CpnQBTuCxZoKP11WunXwFX-vNj1nOVpAjACuvW8OxbXidUa3gMF0tHVsAglqfpT7TVX5uaPGudOozuEEiA/s260/kamen-rider-w-fuuto-tantei.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Ecchi",
+        "Mystery",
+        "Psychological",
+        "Romance",
+        "Sci-fi",
+        "Seinen",
+        "Supernatural",
+        "Manga"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 79,
+          "u": "?ch=79",
+          "d": "2026-11-29",
+          "images": 25
+        },
+        {
+          "n": 80,
+          "u": "?ch=80",
+          "d": "2026-12-14",
+          "images": 25
+        },
+        {
+          "n": 81,
+          "u": "?ch=81",
+          "d": "2026-12-14",
+          "images": 22
+        }
+      ],
+      "latest": {
+        "n": 81,
+        "u": "?ch=81",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T20:37:03+07:00",
+      "total": 81
     }
   ]
 }
