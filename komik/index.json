@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1250,
+  "total": 1251,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51445,6 +51445,49 @@
       "upd": "2026-12-15",
       "ts": "2026-12-17T13:12:04+07:00",
       "total": 26
+    },
+    {
+      "title": "I Became the Stepmother of a Terminally Ill Child",
+      "link": "https://www.okomikyaki.top/2026/12/i-became-the-stepmother-of-a-terminally-ill-child.html",
+      "slug": "i-became-the-stepmother-of-a-terminally-ill-child",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjldv-j6ZqgXz6EMnY3_wR2HK4Y-d45is90gfRVUbCNutDV8Xz4x1VDzf9oBamK4bMYCCm7k-Jox7ecRWoU62wxpnVxgUn6Z1nLD9dVrTS5LQC3dqhedl-znUFzv70fPbT8NRwU2Dvye81LzrTeCCVw8QUh5R3Yc1ZoE0QWkj3rFQDbJCMSKqqidEKFgQpB/s260/i-became-the-stepmother-of-a-terminally-ill-child.jpg",
+      "labels": [
+        "Fantasy",
+        "Josei",
+        "Romance",
+        "Manhwa"
+      ],
+      "rate": 13,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 75,
+          "u": "?ch=75",
+          "d": "2026-12-14",
+          "images": 55
+        },
+        {
+          "n": 76,
+          "u": "?ch=76",
+          "d": "2026-12-14",
+          "images": 57
+        },
+        {
+          "n": 77,
+          "u": "?ch=77",
+          "d": "2026-12-16",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 77,
+        "u": "?ch=77",
+        "d": "2026-12-16"
+      },
+      "upd": "2026-12-16",
+      "ts": "2026-12-17T13:19:46+07:00",
+      "total": 77
     }
   ]
 }
