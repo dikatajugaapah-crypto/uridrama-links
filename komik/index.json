@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1255,
+  "total": 1256,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51669,6 +51669,50 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T13:45:59+07:00",
       "total": 89
+    },
+    {
+      "title": "Hazure Skill \"Kage ga Usui\" o Motsu Guild Shokuin ga, Jitsu wa Densetsu no Ansatsusha",
+      "link": "https://www.okomikyaki.top/2026/12/hazure-skill-kage-ga-usui-o-motsu-guild-shokuin-ga-jitsu-wa-densetsu-no-ansatsusha.html",
+      "slug": "hazure-skill-kage-ga-usui-o-motsu-guild-shokuin-ga-jitsu-wa-densetsu-no-ansatsusha",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6KRmALqh2nqHu_LmP3V1wjqs4SmZxg4fUUlnvstwND1Wn3odQNC7ueUUF-wOAWZNPdjZb5276QQKTKqYhfZzS2r4WRXxZalE_llnN64tWgc9ZK55nZJPruUDGsi_9e5e-JWz4sLUVtlE-ZexiN1tyOSIduyj2bWQF5RuUOIE9FPuexGfnf50uJXLrHWcb/s260/hazure-skill-kage-ga-usui-o-motsu-guild-shokuin-ga-jitsu-wa-densetsu-no-ansatsusha.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Manga"
+      ],
+      "rate": 15,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 45,
+          "u": "?ch=45",
+          "d": "2025-11-10",
+          "images": 36
+        },
+        {
+          "n": 46,
+          "u": "?ch=46",
+          "d": "2026-02-21",
+          "images": 35
+        },
+        {
+          "n": 47,
+          "u": "?ch=47",
+          "d": "2026-12-14",
+          "images": 23
+        }
+      ],
+      "latest": {
+        "n": 47,
+        "u": "?ch=47",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T13:54:12+07:00",
+      "total": 47
     }
   ]
 }
