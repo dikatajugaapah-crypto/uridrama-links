@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1299,
+  "total": 1300,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53593,6 +53593,52 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T21:32:56+07:00",
       "total": 107
+    },
+    {
+      "title": "Game Chishiki de Saikyou ni Natta Mob Heishi wa, Shin no Jitsuryoku wo Kakushitai",
+      "link": "https://www.okomikyaki.top/2026/12/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai.html",
+      "slug": "game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglc2CkS5yycOIKaR6AosJ1mmN3Ls7fmloCNlWLr6Q32YkpotaSDiZC5zGIoZDwFuk-dDJF08SdfrhUp_WrPt7nETP5HSVxl1ryi2wDpbYc_QNB2mU0DvExWrF5pV1LM5AyrjT4DjGQ4zZJADWI4NFTAoRtS7S8QM11yFNwZlZJzOqqS4Ckb8IZYn9mrBCj/s260/game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-wo-kakushitai.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Romance",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 18.3,
+          "u": "?ch=18.3",
+          "d": "2026-11-27",
+          "images": 11
+        },
+        {
+          "n": 19.1,
+          "u": "?ch=19.1",
+          "d": "2026-12-07",
+          "images": 14
+        },
+        {
+          "n": 19.2,
+          "u": "?ch=19.2",
+          "d": "2026-12-14",
+          "images": 11
+        }
+      ],
+      "latest": {
+        "n": 19.2,
+        "u": "?ch=19.2",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T21:33:02+07:00",
+      "total": 54
     }
   ]
 }
