@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1309,
+  "total": 1310,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -54040,6 +54040,49 @@
       "upd": "2026-12-05",
       "ts": "2026-12-17T22:56:23+07:00",
       "total": 60
+    },
+    {
+      "title": "Chronicles Of The Lazy Sovereign",
+      "link": "https://www.okomikyaki.top/2026/12/chronicles-of-the-lazy-sovereign.html",
+      "slug": "chronicles-of-the-lazy-sovereign",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBMWpVpKz-MmB_8Z-qm6yvSdIAMvIVveaSbeDYA8u4xJkASqhFSYuDgDVGFQQ3hHg5dEt5yu__-0dfoc_IX25R0Hk2pZrNyjVeLK8Wko6CUduk6hMcQN3KvYPILf4YbRtxuw05IfF1haNIgreh5MHqVM401p1NpmE4Ycg9vnjX4vC1K13g6k13rKUTyGD5/s260/chronicles-of-the-lazy-sovereign.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 73,
+          "u": "?ch=73",
+          "d": "2026-11-18",
+          "images": 101
+        },
+        {
+          "n": 74,
+          "u": "?ch=74",
+          "d": "2026-11-24",
+          "images": 105
+        },
+        {
+          "n": 75,
+          "u": "?ch=75",
+          "d": "2026-12-03",
+          "images": 108
+        }
+      ],
+      "latest": {
+        "n": 75,
+        "u": "?ch=75",
+        "d": "2026-12-03"
+      },
+      "upd": "2026-12-03",
+      "ts": "2026-12-17T22:56:29+07:00",
+      "total": 75
     }
   ]
 }
