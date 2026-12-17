@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1298,
+  "total": 1299,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53548,6 +53548,51 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T20:37:15+07:00",
       "total": 59
+    },
+    {
+      "title": "Kimi wa Yotsuba no Clover",
+      "link": "https://www.okomikyaki.top/2026/12/kimi-wa-yotsuba-no-clover.html",
+      "slug": "kimi-wa-yotsuba-no-clover",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiYVJus2nzzCuqjgvXP59pSbmfzlJ1SNuLjZDxlRMe3sHd4Kpe03Pqg4hQ3mcbDourCQnlkWLZjqHU2I7-gRDOlmEVGK2JsFJjIOFVbjiK6IcJD-qYpy_ryekMB1j9Ac-JZldoX53JQDmK4d0N4Z8WmOnMBAWZvNmaTEKgaZQacPZAN5Rx81t4WiDJGaT9/s260/kimi-wa-yotsuba-no-clover.jpg",
+      "labels": [
+        "Drama",
+        "Romance",
+        "School life",
+        "Shounen",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 105,
+          "u": "?ch=105",
+          "d": "2026-10-08",
+          "images": 21
+        },
+        {
+          "n": 106,
+          "u": "?ch=106",
+          "d": "2026-11-14",
+          "images": 41
+        },
+        {
+          "n": 106.5,
+          "u": "?ch=106.5",
+          "d": "2026-12-14",
+          "images": 8
+        }
+      ],
+      "latest": {
+        "n": 106.5,
+        "u": "?ch=106.5",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T21:32:56+07:00",
+      "total": 107
     }
   ]
 }
