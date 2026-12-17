@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1266,
+  "total": 1267,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -52148,6 +52148,50 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T15:44:39+07:00",
       "total": 139
+    },
+    {
+      "title": "Overlord of Insects",
+      "link": "https://www.okomikyaki.top/2026/12/overlord-of-insects.html",
+      "slug": "overlord-of-insects",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh_DNXyOsoYTReKfI2MjGjREsOV7PQFJuj3s7Kl1_PV6eATftw3whopMZ7vDJjwhAJgxlzmeL8r8wh9gqZWYHwZHNKpD0pEApxXn-s7RsQDW7WvfRmOwzAnvR9PNM91Ukwchu88pyyK5rptZSIu1uXdWRvJr-jaqwXBPmtzsdQbuB7SB-HodWWDTGAPrKw/s260/overlord-of-insects.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Monsters",
+        "Supernatural",
+        "Manhua"
+      ],
+      "rate": "13+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 116,
+          "u": "?ch=116",
+          "d": "2026-11-21",
+          "images": 44
+        },
+        {
+          "n": 117,
+          "u": "?ch=117",
+          "d": "2026-12-14",
+          "images": 45
+        },
+        {
+          "n": 118,
+          "u": "?ch=118",
+          "d": "2026-12-14",
+          "images": 37
+        }
+      ],
+      "latest": {
+        "n": 118,
+        "u": "?ch=118",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T16:05:11+07:00",
+      "total": 118
     }
   ]
 }
