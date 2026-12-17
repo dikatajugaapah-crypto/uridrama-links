@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1256,
+  "total": 1257,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51713,6 +51713,51 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T13:54:12+07:00",
       "total": 47
+    },
+    {
+      "title": "Manager Kim",
+      "link": "https://www.okomikyaki.top/2026/12/manager-kim.html",
+      "slug": "manager-kim",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhq3sLgE9yUDaeaisXj7izxSl8xiHaeCWBKqtTVOL16BEXk6HKSMGFulTRId67aKnznFdS9Y_ScQ0HlLC8lZ4ZDy0NTYReCGc0sfo6QIav3adRGYeVXCSQatL8ZZBGxzJtXv3LABD6B-Bm2Ofui2bdP2qoEUtSZeEiReVsfzZs7qhXrJEZCaRudGczqIv5V/s260/manager-kim.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Sci-fi",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 269,
+          "u": "?ch=269",
+          "d": "2026-11-23",
+          "images": 81
+        },
+        {
+          "n": 270,
+          "u": "?ch=270",
+          "d": "2026-12-01",
+          "images": 78
+        },
+        {
+          "n": 271,
+          "u": "?ch=271",
+          "d": "2026-12-08",
+          "images": 13
+        }
+      ],
+      "latest": {
+        "n": 271,
+        "u": "?ch=271",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-08",
+      "ts": "2026-12-17T14:30:54+07:00",
+      "total": 271
     }
   ]
 }
