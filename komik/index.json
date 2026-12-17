@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1300,
+  "total": 1301,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53639,6 +53639,50 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T21:33:02+07:00",
       "total": 54
+    },
+    {
+      "title": "Senchi Kara Kaette kita Takashi-kun. Futsuu ni Koukou Seikatsu wo Okuritai",
+      "link": "https://www.okomikyaki.top/2026/12/senchi-kara-kaette-kita-takashi-kun-futsuu-ni-koukou-seikatsu-wo-okuritai.html",
+      "slug": "senchi-kara-kaette-kita-takashi-kun-futsuu-ni-koukou-seikatsu-wo-okuritai",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7mm06C-yQEfech50bvuk3mNUKuqfGIDuyo5u13hWCA0peN80zLR46m3ylMJZXxWy6uqmdh9Kl4_SFHvm4d_lbR9QhJ6tmS4MFbuPfrNXM-4u9aHcMINKbdg67Dvdwe1vVqtNKc2D0jm7k1kls8Mh8yNIvmu-GKFIr9VF5LmTSnhpHerTf_SseTus3-rSJ/s260/senchi-kara-kaette-kita-takashi-kun-futsuu-ni-koukou-seikatsu-wo-okuritai.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Harem",
+        "Romance",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 19,
+          "u": "?ch=19",
+          "d": "2026-11-15",
+          "images": 38
+        },
+        {
+          "n": 20,
+          "u": "?ch=20",
+          "d": "2026-11-15",
+          "images": 6
+        },
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-12-14",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": 21,
+        "u": "?ch=21",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T21:33:06+07:00",
+      "total": 21
     }
   ]
 }
