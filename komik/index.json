@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1237,
+  "total": 1238,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -50871,6 +50871,49 @@
       "upd": "2026-12-15",
       "ts": "2026-12-17T11:34:40+07:00",
       "total": 128
+    },
+    {
+      "title": "The Wandering Knight's Survival Manual",
+      "link": "https://www.okomikyaki.top/2026/12/the-wandering-knights-survival-manual.html",
+      "slug": "the-wandering-knights-survival-manual",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkB2bO5HF1V9PpWyNf7r3LyVsR1mlHgIl9xq7sZMXGAF7hovMrUHUd8k1BuB9bWbYtoewRgpA2BYr2_4ZuW6zDWIAGVLnqQxYHM7Q7AG1esLyVcaawSBltTww-UWCTw7UknEE7Lo9oKiJ3VyngxovPb1biNn78wuNbJHDS-FrOX8XoQxrLm3BBt0ytB-Bk/s260/the-wandering-knights-survival-manual.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manhwa"
+      ],
+      "rate": 13,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 70,
+          "u": "?ch=70",
+          "d": "2026-12-03",
+          "images": 78
+        },
+        {
+          "n": 71,
+          "u": "?ch=71",
+          "d": "2026-12-10",
+          "images": 84
+        },
+        {
+          "n": 72,
+          "u": "?ch=72",
+          "d": "2026-12-15",
+          "images": 81
+        }
+      ],
+      "latest": {
+        "n": 72,
+        "u": "?ch=72",
+        "d": "2026-12-15"
+      },
+      "upd": "2026-12-15",
+      "ts": "2026-12-17T11:44:15+07:00",
+      "total": 72
     }
   ]
 }
