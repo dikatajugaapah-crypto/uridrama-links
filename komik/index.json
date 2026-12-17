@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1283,
+  "total": 1284,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -52875,6 +52875,48 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T18:03:14+07:00",
       "total": 105
+    },
+    {
+      "title": "Touhou Project Niji Sousaku Series - Sanae-san wa Iedechuu!",
+      "link": "https://www.okomikyaki.top/2026/12/touhou-project-niji-sousaku-series-sanae-san-wa-iedechuu.html",
+      "slug": "touhou-project-niji-sousaku-series-sanae-san-wa-iedechuu",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR0cTnd-NGhSpncN9M8zmNHsTW0nGQMxOzc0Pv9KNR9eow-klQAX21e3ehdTGbU8O3Hsw7I9ozvFRvfr8lqVG53usCguEUbiBQjvtQhqvec2CnkpkfguEI6FJwYhY9MqYYjV16w7gbuX73k3JB17anbJ3n_3OuM6yOldGnEdzcO1PwDcG-hCpWA2M5M4nu/s260/touhou-project-niji-sousaku-series-sanae-san-wa-iedechuu.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 3.2,
+          "u": "?ch=3.2",
+          "d": "2026-12-06",
+          "images": 10
+        },
+        {
+          "n": 4.1,
+          "u": "?ch=4.1",
+          "d": "2026-12-11",
+          "images": 10
+        },
+        {
+          "n": 4.2,
+          "u": "?ch=4.2",
+          "d": "2026-12-14",
+          "images": 11
+        }
+      ],
+      "latest": {
+        "n": 4.2,
+        "u": "?ch=4.2",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T18:03:18+07:00",
+      "total": 8
     }
   ]
 }
