@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1285,
+  "total": 1286,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -52960,6 +52960,51 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T18:13:05+07:00",
       "total": 127
+    },
+    {
+      "title": "After Transmigrating, I Became an Urban Legend",
+      "link": "https://www.okomikyaki.top/2026/12/after-transmigrating-i-became-an-urban-legend.html",
+      "slug": "after-transmigrating-i-became-an-urban-legend",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhI2m9BUGcFpDlPtrTicfCp1HuurcU6OXcaSEA06Dpm2CENvHvC_HPfqFjSNWd1lsx-Vc_7rg376G_aOBYAsqEii-40l6PUuzWarDcd17rkIwgEkEGWNoS9piFvxbcjqnWERMP9ImT86Vrba2YND4yfqhzmH1u_NFk8QAKdr48-4lvPbBCkp7vW6F5p2MTY/s260/after-transmigrating-i-became-an-urban-legend.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Horror",
+        "Josei",
+        "Romance",
+        "Manhua"
+      ],
+      "rate": "17+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 44,
+          "u": "?ch=44",
+          "d": "2026-11-30",
+          "images": 84
+        },
+        {
+          "n": 45,
+          "u": "?ch=45",
+          "d": "2026-12-08",
+          "images": 82
+        },
+        {
+          "n": 46,
+          "u": "?ch=46",
+          "d": "2026-12-14",
+          "images": 58
+        }
+      ],
+      "latest": {
+        "n": 46,
+        "u": "?ch=46",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T18:34:13+07:00",
+      "total": 46
     }
   ]
 }
