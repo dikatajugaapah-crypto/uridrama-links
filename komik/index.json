@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1268,
+  "total": 1269,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -52234,6 +52234,48 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T16:22:17+07:00",
       "total": 129
+    },
+    {
+      "title": "Equation Without Error",
+      "link": "https://www.okomikyaki.top/2026/12/equation-without-error.html",
+      "slug": "equation-without-error",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjquqRzJamgsYlpE9v8PHDx0le_JC1x8sOOurP99X6J33OIfZfIXYU3vGHCuF90jVPFisRW3OfuNhjiNU9TG6_xaKmvB4_LrgHUwOkGgmRaxFj5UV-CW29fnrAWfRKVLyJtsgZCf6Z4Q61oyrjIfVCVEzpL7WJHvKBGWG9w73af9F6mS9gwar8-j-QNhzjL/s260/equation-without-error.jpg",
+      "labels": [
+        "Drama",
+        "Romance",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 14,
+          "u": "?ch=14",
+          "d": "2026-11-10",
+          "images": 45
+        },
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-11-26",
+          "images": 44
+        },
+        {
+          "n": 16,
+          "u": "?ch=16",
+          "d": "2026-12-14",
+          "images": 39
+        }
+      ],
+      "latest": {
+        "n": 16,
+        "u": "?ch=16",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T16:27:34+07:00",
+      "total": 16
     }
   ]
 }
