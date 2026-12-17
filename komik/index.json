@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1243,
+  "total": 1244,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51136,6 +51136,52 @@
       "upd": "2026-12-15",
       "ts": "2026-12-17T12:22:30+07:00",
       "total": 119
+    },
+    {
+      "title": "Dao of the Bizarre Immortal",
+      "link": "https://www.okomikyaki.top/2026/12/dao-of-the-bizarre-immortal.html",
+      "slug": "dao-of-the-bizarre-immortal",
+      "date": "2026-12-17",
+      "img": "https://lh3.googleusercontent.com/-yhalL_gt4mY/ayNx7EHt7MI/AAAAAAAACwc/-YF9d6kMVe4Gd6mTlRJNjFs0xpg-zEJuwCK4BGAsYHQ/s260/dao-of-the-bizarre-immortal.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Seinen",
+        "Supernatural",
+        "Manhwa"
+      ],
+      "rate": 13,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 99,
+          "u": "?ch=99",
+          "d": "2026-11-20",
+          "images": 23
+        },
+        {
+          "n": 100,
+          "u": "?ch=100",
+          "d": "2026-12-15",
+          "images": 25
+        },
+        {
+          "n": 101,
+          "u": "?ch=101",
+          "d": "2026-12-15",
+          "images": 29
+        }
+      ],
+      "latest": {
+        "n": 101,
+        "u": "?ch=101",
+        "d": "2026-12-15"
+      },
+      "upd": "2026-12-15",
+      "ts": "2026-12-17T12:27:40+07:00",
+      "total": 101
     }
   ]
 }
