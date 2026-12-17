@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1248,
+  "total": 1249,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51357,6 +51357,51 @@
       "upd": "2026-12-15",
       "ts": "2026-12-17T12:58:05+07:00",
       "total": 63
+    },
+    {
+      "title": "Rainbow Bridge Watchman",
+      "link": "https://www.okomikyaki.top/2026/12/rainbow-bridge-watchman.html",
+      "slug": "rainbow-bridge-watchman",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgR5KLhq9ZzdaImRXhzT4nT9Uj9j2ASZnhxd8rtIkrsNJSyo5jhWtMZRhMBGPLnVk9cY14whQe0kohVKjqVnmSziYqnt4BgSr8jYLIG-aerKqxXG_bDWsG_eJ5IZRjAllcGAXI0tjxX0-KnujAVZ4lamSflfolVTtGKVEcxBUM7gbPIhyFSCuKFuoXv0Ql3/s260/rainbow-bridge-watchman.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Slice of Life",
+        "Supernatural",
+        "Manhwa"
+      ],
+      "rate": 13,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 214,
+          "u": "?ch=214",
+          "d": "2026-11-29",
+          "images": 55
+        },
+        {
+          "n": 215,
+          "u": "?ch=215",
+          "d": "2026-12-09",
+          "images": 53
+        },
+        {
+          "n": 216,
+          "u": "?ch=216",
+          "d": "2026-12-15",
+          "images": 54
+        }
+      ],
+      "latest": {
+        "n": 216,
+        "u": "?ch=216",
+        "d": "2026-12-15"
+      },
+      "upd": "2026-12-15",
+      "ts": "2026-12-17T13:05:32+07:00",
+      "total": 216
     }
   ]
 }
