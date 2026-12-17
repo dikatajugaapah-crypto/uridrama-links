@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1271,
+  "total": 1272,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -52368,6 +52368,53 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T16:40:03+07:00",
       "total": 119
+    },
+    {
+      "title": "Ended Up Becoming the Villain's Personal Chef",
+      "link": "https://www.okomikyaki.top/2026/12/ended-up-becoming-the-villains-personal-chef.html",
+      "slug": "ended-up-becoming-the-villains-personal-chef",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNS2ZuHgW-SK04HlJZ-q18_yQy1eUIFZ0QdgAbh4gwO1eCdLLtfWT0c760WjciooWXWX4DM9Vt28TiGTGUtRKa6Sq81deShTZX5JEHS15qPLxaSQcwe8lHF1frTUspa3IvtyHWUDUWUWb1VA9MlsaCVHumFZgA5DZAlw-Xt2_-xovG3eXLQ5toabj4SRkH/s260/ended-up-becoming-the-villains-personal-chef.jpg",
+      "labels": [
+        "Cooking",
+        "Drama",
+        "Fantasy",
+        "Historical",
+        "Reincarnation",
+        "Romance",
+        "Shoujo",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 56,
+          "u": "?ch=56",
+          "d": "2026-12-14",
+          "images": 99
+        },
+        {
+          "n": 57,
+          "u": "?ch=57",
+          "d": "2026-12-14",
+          "images": 104
+        },
+        {
+          "n": 58,
+          "u": "?ch=58",
+          "d": "2026-12-14",
+          "images": 86
+        }
+      ],
+      "latest": {
+        "n": 58,
+        "u": "?ch=58",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T16:46:21+07:00",
+      "total": 58
     }
   ]
 }
