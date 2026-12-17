@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1267,
+  "total": 1268,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -52192,6 +52192,48 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T16:05:11+07:00",
       "total": 118
+    },
+    {
+      "title": "Juvenile Prison",
+      "link": "https://www.okomikyaki.top/2026/12/juvenile-prison.html",
+      "slug": "juvenile-prison",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq9Ik3UypsWRKyaBSeO4WYYUbyxY5OkU3OyWVKmtJPJrFEV4BWXpo_Hef1JH1ptBQeNK5VeUs79JUn_RgMA9_3ons0GKYjlEBidyhoOIRQaoBUExnGeYe9-AI8a59bAsB_RdELIW1PqXzaBsMbr9XD2ok-1BGJEveTJ3Q9THhHa7YUuXrxbWWO994Mnf-F/s260/juvenile-prison.jpg",
+      "labels": [
+        "Action",
+        "Martial Arts",
+        "Manhwa"
+      ],
+      "rate": 5.0,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 127,
+          "u": "?ch=127",
+          "d": "2026-12-04",
+          "images": 20
+        },
+        {
+          "n": 128,
+          "u": "?ch=128",
+          "d": "2026-12-08",
+          "images": 18
+        },
+        {
+          "n": 129,
+          "u": "?ch=129",
+          "d": "2026-12-14",
+          "images": 17
+        }
+      ],
+      "latest": {
+        "n": 129,
+        "u": "?ch=129",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T16:22:17+07:00",
+      "total": 129
     }
   ]
 }
