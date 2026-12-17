@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1260,
+  "total": 1261,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51890,6 +51890,50 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T14:56:48+07:00",
       "total": 11
+    },
+    {
+      "title": "Entomologist in Sichuan Tang Clan",
+      "link": "https://www.okomikyaki.top/2026/12/entomologist-in-sichuan-tang-clan.html",
+      "slug": "entomologist-in-sichuan-tang-clan",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikipJOiLMlx3Uq8B3JNALNfrPexxrGHLysByfh8l-4tTUew3Q82k55R-LXxUKRiI9WIgxtAIO0QLu-ggdw53_INKxk3ZphYSybk2vgFwxD0ZZBBqLW60-kyxprLi7eefIlkRyaQtv-0VlQfuuFEn5jai7l2i8fgwyB5K9G6Yg_h7RbpwhUJgIy54qomZl4/s260/entomologist-in-sichuan-tang-clan.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Reincarnation",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 116,
+          "u": "?ch=116",
+          "d": "2026-12-02",
+          "images": 113
+        },
+        {
+          "n": 117,
+          "u": "?ch=117",
+          "d": "2026-12-08",
+          "images": 82
+        },
+        {
+          "n": 118,
+          "u": "?ch=118",
+          "d": "2026-12-14",
+          "images": 81
+        }
+      ],
+      "latest": {
+        "n": 118,
+        "u": "?ch=118",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T14:57:29+07:00",
+      "total": 118
     }
   ]
 }
