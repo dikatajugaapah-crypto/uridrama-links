@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1270,
+  "total": 1271,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -52321,6 +52321,53 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T16:34:35+07:00",
       "total": 226
+    },
+    {
+      "title": "Cosmic Heavenly Demon 3077",
+      "link": "https://www.okomikyaki.top/2026/12/cosmic-heavenly-demon-3077.html",
+      "slug": "cosmic-heavenly-demon-3077",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilCPxJBllxvXhbWWRo7W765B8EZHFCtZOhinCm-wGqfZkcAI_elMqddsycLvtq6jWtkDb7XVtyS2SDfa0qwuW9M_ohWev56CieBm5wni26PTP3SDLpRqYXhiV-jIpg0VQUpPv3wC3KC1YmnLdT-uslvr1OHP9UOpy5IX2sf8jMLPlhYX9XsyC5KEQPjQjA/s260/cosmic-heavenly-demon-3077.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Magic",
+        "Martial Arts",
+        "Sci-fi",
+        "Supernatural",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 117,
+          "u": "?ch=117",
+          "d": "2026-12-03",
+          "images": 82
+        },
+        {
+          "n": 118,
+          "u": "?ch=118",
+          "d": "2026-12-14",
+          "images": 78
+        },
+        {
+          "n": 119,
+          "u": "?ch=119",
+          "d": "2026-12-14",
+          "images": 65
+        }
+      ],
+      "latest": {
+        "n": 119,
+        "u": "?ch=119",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T16:40:03+07:00",
+      "total": 119
     }
   ]
 }
