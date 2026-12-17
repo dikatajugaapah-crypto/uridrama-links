@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1235,
+  "total": 1236,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -50780,6 +50780,52 @@
       "upd": "2026-12-15",
       "ts": "2026-12-17T11:16:06+07:00",
       "total": 219
+    },
+    {
+      "title": "Ouritsu Academy no Saikyou de Taida na Mahoushi: Kyoushi wo Suru Koto ni Natta Kuzu Kizoku, Jitsu wa Saikyou Mahoushidan no -Eiyuu- Deshita",
+      "link": "https://www.okomikyaki.top/2026/12/ouritsu-academy-no-saikyou-de-taida-na.html",
+      "slug": "ouritsu-academy-no-saikyou-de-taida-na-mahoushi-kyoushi-wo-suru-koto-ni-natta-kuzu-kizoku-jitsu-wa-saikyou-mahoushidan-no-eiyuu-deshita",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7v_ZPmOMBY_2vfxJBAp5AjXeRYk3l_nwESVLbNoS6xE4t00NlO7bNEfCJSIh6wbTO6HTggzPNTCgWrIAL4gnJhTYMcWE8mA19qfWRdycgpVQI2NqZ9motMT27SEniZDRi-F98aoJgh4wU6W8dAK5i7jRnUp03tnRQEwwhK1gt7DhrsdevHFVIa2m9zpUk/s260/ouritsu-academy-no-saikyou-de-taida-na-mahoushi-kyoushi-wo-suru-koto-ni-natta-kuzu-kizoku-jitsu-wa-saikyou-mahoushidan-no-eiyuu-deshita.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Harem",
+        "School Life",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": 13,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-12-11",
+          "images": 46
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-12-11",
+          "images": 33
+        },
+        {
+          "n": 3.1,
+          "u": "?ch=3.1",
+          "d": "2026-12-15",
+          "images": 13
+        }
+      ],
+      "latest": {
+        "n": 3.1,
+        "u": "?ch=3.1",
+        "d": "2026-12-15"
+      },
+      "upd": "2026-12-15",
+      "ts": "2026-12-17T11:24:49+07:00",
+      "total": 3
     }
   ]
 }
