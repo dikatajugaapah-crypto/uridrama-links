@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1291,
+  "total": 1292,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53229,6 +53229,49 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T19:32:45+07:00",
       "total": 80
+    },
+    {
+      "title": "Tokidoki Bosotto Roshiago de Dereru Tonari no Alya-san",
+      "link": "https://www.okomikyaki.top/2026/12/tokidoki-bosotto-roshiago-de-dereru-tonari-no-alya-san.html",
+      "slug": "tokidoki-bosotto-roshiago-de-dereru-tonari-no-alya-san",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinpRj5jCWLj12ffpqRsYFHv68XUEnszNh3b6dvw9IgoNOw4KmpzqTLgwtdHJA3ADI1CQi49HodiI4UMslacGr0ezcPBC_lTBsa8cOrwJ4yDGpDn1f40sX0Sas-fQDFrsc8CdGwoj3wMbyVnJT6bEm5diihinB6kAnjkUUFivaccH_GuLdlN3dEZVwTdbhZ/s260/tokidoki-bosotto-roshiago-de-dereru-tonari-no-alya-san.jpg",
+      "labels": [
+        "Comedy",
+        "Romance",
+        "School life",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 86,
+          "u": "?ch=86",
+          "d": "2026-08-24",
+          "images": 12
+        },
+        {
+          "n": 87,
+          "u": "?ch=87",
+          "d": "2026-08-24",
+          "images": 15
+        },
+        {
+          "n": 88,
+          "u": "?ch=88",
+          "d": "2026-12-14",
+          "images": 14
+        }
+      ],
+      "latest": {
+        "n": 88,
+        "u": "?ch=88",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T19:32:50+07:00",
+      "total": 88
     }
   ]
 }
