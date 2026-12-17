@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1246,
+  "total": 1247,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51271,6 +51271,47 @@
       "upd": "2026-12-15",
       "ts": "2026-12-17T12:46:26+07:00",
       "total": 118
+    },
+    {
+      "title": "Murim’s Debt King",
+      "link": "https://www.okomikyaki.top/2026/12/murims-debt-king.html",
+      "slug": "murims-debt-king",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEippMjTINWJjNkAb8XdoqL9VpTU9I6QEu4nDoZD7FIBkQIJvf5hOnrwKnD4J_VHNeKW3G1HhCFCJOtYBMsfBBwuFgTFu_LctdfguURyGtj7hzgJfwBL0PFWIXGk_bOghSMUllQdoOuNjcp0MXU4H93A6dWHxJXpOKT7J_wSmZoS-xph1sXqLDMnpeJg3aCZ/s260/murims-debt-king.jpg",
+      "labels": [
+        "Action",
+        "Manhwa"
+      ],
+      "rate": 17,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 29,
+          "u": "?ch=29",
+          "d": "2026-11-29",
+          "images": 120
+        },
+        {
+          "n": 30,
+          "u": "?ch=30",
+          "d": "2026-12-08",
+          "images": 133
+        },
+        {
+          "n": 31,
+          "u": "?ch=31",
+          "d": "2026-12-15",
+          "images": 122
+        }
+      ],
+      "latest": {
+        "n": 31,
+        "u": "?ch=31",
+        "d": "2026-12-15"
+      },
+      "upd": "2026-12-15",
+      "ts": "2026-12-17T12:52:16+07:00",
+      "total": 31
     }
   ]
 }
