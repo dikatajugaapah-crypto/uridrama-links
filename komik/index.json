@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1245,
+  "total": 1246,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51226,6 +51226,51 @@
       "upd": "2026-12-15",
       "ts": "2026-12-17T12:34:53+07:00",
       "total": 24
+    },
+    {
+      "title": "The Regressed Mercenary’s Machinations",
+      "link": "https://www.okomikyaki.top/2026/12/the-regressed-mercenarys-machinations.html",
+      "slug": "the-regressed-mercenarys-machinations",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEqT6Ismo3TPzEriB7OhyphenhyphenalJhcYTw39C18JbY0XYXQjeR3EQUim5ueUKTmaEtjxLtHb8vWeWN_NYIhA4UyyRZIOowJdYdwc5gMrPzYd8uoae01Snyb3oA2pULyc-fcWsH9tYuNca9P4z32qkMPLNxlXx0-EVDdFN6IJMHtzEkSOFaIDPcEQoTmBGCenWp9/s260/the-regressed-mercenarys-machinations.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Revenge",
+        "Violence",
+        "Manhwa"
+      ],
+      "rate": 13,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 116,
+          "u": "?ch=116",
+          "d": "2026-12-01",
+          "images": 24
+        },
+        {
+          "n": 117,
+          "u": "?ch=117",
+          "d": "2026-12-09",
+          "images": 22
+        },
+        {
+          "n": 118,
+          "u": "?ch=118",
+          "d": "2026-12-15",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": 118,
+        "u": "?ch=118",
+        "d": "2026-12-15"
+      },
+      "upd": "2026-12-15",
+      "ts": "2026-12-17T12:46:26+07:00",
+      "total": 118
     }
   ]
 }
