@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1292,
+  "total": 1293,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53272,6 +53272,53 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T19:32:50+07:00",
       "total": 88
+    },
+    {
+      "title": "The Apocalypse's Ultimate Veteran",
+      "link": "https://www.okomikyaki.top/2026/12/the-apocalypses-ultimate-veteran.html",
+      "slug": "the-apocalypses-ultimate-veteran",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjq6wxtRtolWD7EmPV644oFHEfEnFAZz3GlXXBk_0PI2fSc4xo7LexzgPJpeaCagy98DmIu5hL9nIUZPhRyT7cBam93GgU_mz4OGnUh6NXt6HOc5BhSpdoY1lGJRIVT7mR3lfsB0OUdQ115NdhLPHwryLMV0V9pNy8GjVblAC6DWx6ITJJ7injeNPFxF33b/s260/the-apocalypses-ultimate-veteran.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "apocalypse",
+        "Comedy",
+        "Fantasy",
+        "Supernatural",
+        "System",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 64,
+          "u": "?ch=64",
+          "d": "2026-12-02",
+          "images": 85
+        },
+        {
+          "n": 65,
+          "u": "?ch=65",
+          "d": "2026-12-07",
+          "images": 76
+        },
+        {
+          "n": 66,
+          "u": "?ch=66",
+          "d": "2026-12-14",
+          "images": 76
+        }
+      ],
+      "latest": {
+        "n": 66,
+        "u": "?ch=66",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T19:48:01+07:00",
+      "total": 66
     }
   ]
 }
