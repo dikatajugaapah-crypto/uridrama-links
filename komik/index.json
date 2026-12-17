@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1281,
+  "total": 1282,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -52789,6 +52789,49 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T17:45:07+07:00",
       "total": 6
+    },
+    {
+      "title": "Reborn as The Heavenly Demon",
+      "link": "https://www.okomikyaki.top/2026/12/reborn-as-the-heavenly-demon.html",
+      "slug": "reborn-as-the-heavenly-demon",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNDQGvaWDfIoju_tPNYVZ7OH-W_SM1J_xrAvbiiXPuUjMYjX6uzVh2iIo900pLjpwVNBjGDzkeniQwADpnFAxJE747BNr5GAOcjtg27MQe29ud0n7pwKiusWBibdh0d-bAtOjc3Sxl2bhdHdbsTqj4BqiwJtTI0iRCp40aIwBQvJRRiOMuBjwN9j7l3uF3/s260/reborn-as-the-heavenly-demon.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 149,
+          "u": "?ch=149",
+          "d": "2026-12-03",
+          "images": 75
+        },
+        {
+          "n": 150,
+          "u": "?ch=150",
+          "d": "2026-12-08",
+          "images": 75
+        },
+        {
+          "n": 151,
+          "u": "?ch=151",
+          "d": "2026-12-14",
+          "images": 74
+        }
+      ],
+      "latest": {
+        "n": 151,
+        "u": "?ch=151",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T18:03:06+07:00",
+      "total": 151
     }
   ]
 }
