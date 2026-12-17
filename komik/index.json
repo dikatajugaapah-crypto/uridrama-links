@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1242,
+  "total": 1243,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51091,6 +51091,51 @@
       "upd": "2026-12-15",
       "ts": "2026-12-17T12:16:12+07:00",
       "total": 377
+    },
+    {
+      "title": "Undercover! Chaebol High School",
+      "link": "https://www.okomikyaki.top/2026/12/undercover-chaebol-high-school.html",
+      "slug": "undercover-chaebol-high-school",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKlLgOL1iHjTo58d_Wiw5e1eNYQ3nYWFf2cBAM-2s8yPExwZlA82H0lVOybB78Vj7omPjEwo2iX9eOxQ9z-waogviLxxctmC6k5m7XqE97GJTfKpek1rluF1XKgE24seplAT4IuoJPrlMtJRPii9FdZVPQeLtDnPcGXmE3HQU9uKMkzsWa_Q5ILurS5iDf/s260/undercover-chaebol-high-school.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Josei",
+        "Romance",
+        "School Life",
+        "Manhwa"
+      ],
+      "rate": 15,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 117,
+          "u": "?ch=117",
+          "d": "2026-12-15",
+          "images": 19
+        },
+        {
+          "n": 118,
+          "u": "?ch=118",
+          "d": "2026-12-15",
+          "images": 17
+        },
+        {
+          "n": 119,
+          "u": "?ch=119",
+          "d": "2026-12-15",
+          "images": 17
+        }
+      ],
+      "latest": {
+        "n": 119,
+        "u": "?ch=119",
+        "d": "2026-12-15"
+      },
+      "upd": "2026-12-15",
+      "ts": "2026-12-17T12:22:30+07:00",
+      "total": 119
     }
   ]
 }
