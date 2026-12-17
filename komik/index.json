@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1322,
+  "total": 1323,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -54598,6 +54598,51 @@
       "upd": "2026-12-12",
       "ts": "2026-12-18T00:00:35+07:00",
       "total": 342
+    },
+    {
+      "title": "Damn Reincarnation 2",
+      "link": "https://www.okomikyaki.top/2026/12/damn-reincarnation-2.html",
+      "slug": "damn-reincarnation-2",
+      "date": "2026-12-18",
+      "img": "https://lh3.googleusercontent.com/-MHhAq63OwnM/ayQV2j7TwbI/AAAAAAAAC6c/nZHX7YUKqtwV5mU0AnJISDbLivh7mulgQCK4BGAsYHQ/s260/damn-reincarnation-2.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Magic",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-11-28",
+          "images": 87
+        },
+        {
+          "n": 22,
+          "u": "?ch=22",
+          "d": "2026-12-05",
+          "images": 99
+        },
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-12-12",
+          "images": 100
+        }
+      ],
+      "latest": {
+        "n": 23,
+        "u": "?ch=23",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-18T00:17:29+07:00",
+      "total": 23
     }
   ]
 }
