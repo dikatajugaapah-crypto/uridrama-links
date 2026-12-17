@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1303,
+  "total": 1304,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -53773,6 +53773,51 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T22:21:53+07:00",
       "total": 30
+    },
+    {
+      "title": "Kimi ni Koisuru Sanshimai",
+      "link": "https://www.okomikyaki.top/2026/12/kimi-ni-koisuru-sanshimai.html",
+      "slug": "kimi-ni-koisuru-sanshimai",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxJI-nRnwjg7Y70-X13gs8SWpimuRLCclS1XNTlISrTxjjT75Ysrd_Lus4427KW4AdeZOVVN_CPqnGlOX5PFUADitg1jdYvh4rp5ihdkGT_06K59MAvuAiZuKe5tsmLspDSIRj4LyH7jfkoc4Bak3oerR1LftVkjJkJwmMy0lgC1_Vh9E1nkNYRRwmfFtu/s260/kimi-ni-koisuru-sanshimai.jpg",
+      "labels": [
+        "Comedy",
+        "Harem",
+        "Romance",
+        "Shounen",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 74,
+          "u": "?ch=74",
+          "d": "2026-11-17",
+          "images": 19
+        },
+        {
+          "n": 75,
+          "u": "?ch=75",
+          "d": "2026-11-29",
+          "images": 18
+        },
+        {
+          "n": 76,
+          "u": "?ch=76",
+          "d": "2026-12-14",
+          "images": 18
+        }
+      ],
+      "latest": {
+        "n": 76,
+        "u": "?ch=76",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T22:21:58+07:00",
+      "total": 76
     }
   ]
 }
