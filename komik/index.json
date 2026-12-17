@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1252,
+  "total": 1253,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51533,6 +51533,54 @@
       "upd": "2026-12-15",
       "ts": "2026-12-17T13:26:03+07:00",
       "total": 38
+    },
+    {
+      "title": "Why Do You Love Me When I Refuse Your Request?",
+      "link": "https://www.okomikyaki.top/2026/12/why-do-you-love-me-when-i-refuse-your-request.html",
+      "slug": "why-do-you-love-me-when-i-refuse-your-request",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicP__8sRvrnea6U6V318LKhkhyphenhyphenyF-Hq_2xkP36pzK4P2FY5rf9oUaDxMHDrGdus_cE67RaOHxqDM7WHDLhROh9d3eWOQH_uW9pRMTtI3gmZIlCCys5kc72mNAtjcEA06Ham7_ZoVmGrFEIIx9WVSbaQ9JJOcKFhRN_W1bZfkss_tBL1cNnm0MuNGZVSNP2/s260/why-do-you-love-me-when-i-refuse-your-request.jpg",
+      "labels": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Historical",
+        "Isekai",
+        "Reincarnation",
+        "Shoujo",
+        "Webtoons",
+        "Manhwa"
+      ],
+      "rate": 17,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 90,
+          "u": "?ch=90",
+          "d": "2026-12-11",
+          "images": 53
+        },
+        {
+          "n": 91,
+          "u": "?ch=91",
+          "d": "2026-12-11",
+          "images": 56
+        },
+        {
+          "n": 92,
+          "u": "?ch=92",
+          "d": "2026-12-16",
+          "images": 17
+        }
+      ],
+      "latest": {
+        "n": 92,
+        "u": "?ch=92",
+        "d": "2026-12-16"
+      },
+      "upd": "2026-12-16",
+      "ts": "2026-12-17T13:31:43+07:00",
+      "total": 92
     }
   ]
 }
