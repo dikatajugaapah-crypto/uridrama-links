@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1316,
+  "total": 1317,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -54342,6 +54342,37 @@
       "upd": "2026-12-12",
       "ts": "2026-12-17T23:37:01+07:00",
       "total": 10
+    },
+    {
+      "title": "Hebizuka-san wa Senpai o Tabetai",
+      "link": "https://www.okomikyaki.top/2026/12/hebizuka-san-wa-senpai-o-tabetai.html",
+      "slug": "hebizuka-san-wa-senpai-o-tabetai",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgj-10JNv1KtMxPrn8hJx7I8s6gb3qHCS4fvWpKpx1tNcNOjWiAG29N9abJPwZzIIp70VtBUyjgYxC89pG9BSv5gdphjtNHwaI-rAIrrLedrJU_ICuo1CHMR65idgf5hP88tJF8RoyU95pgySOZU_PgEVCgDh67v7dtNnQ0m_feuo4zjI7jAN5Q-6wUHmSh/s260/hebizuka-san-wa-senpai-o-tabetai.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Romance",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-12-12",
+          "images": 28
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-17T23:49:09+07:00",
+      "total": 1
     }
   ]
 }
