@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1261,
+  "total": 1262,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51934,6 +51934,50 @@
       "upd": "2026-12-14",
       "ts": "2026-12-17T14:57:29+07:00",
       "total": 118
+    },
+    {
+      "title": "The Indomitable Martial King",
+      "link": "https://www.okomikyaki.top/2026/12/the-indomitable-martial-king.html",
+      "slug": "the-indomitable-martial-king",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m1Zzpv16aGJu8PgUXRatJwvE6mrHsYbwyQwkRECyzNBU-FHOrKJ3UQGV1Z6iGR6QwE859hdyuLRn_tZUPAu_jH4w9hmgtLqOHkJ81oWIuAKTj5EWA8bXL-BMmA5zW6o0iOksW3IlkjGrpSuv-Uyy8BuaSp1-_Tg_w8us_6ZVGKvBXihOQj6pfj-xOERK/s260/the-indomitable-martial-king.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 162,
+          "u": "?ch=162",
+          "d": "2026-11-30",
+          "images": 63
+        },
+        {
+          "n": 163,
+          "u": "?ch=163",
+          "d": "2026-12-07",
+          "images": 63
+        },
+        {
+          "n": 164,
+          "u": "?ch=164",
+          "d": "2026-12-14",
+          "images": 70
+        }
+      ],
+      "latest": {
+        "n": 164,
+        "u": "?ch=164",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T15:06:18+07:00",
+      "total": 164
     }
   ]
 }
