@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1310,
+  "total": 1311,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -54083,6 +54083,49 @@
       "upd": "2026-12-03",
       "ts": "2026-12-17T22:56:29+07:00",
       "total": 75
+    },
+    {
+      "title": "Inaka no Home Center Otoko no Jiyuu na Isekai Seikatsu",
+      "link": "https://www.okomikyaki.top/2026/12/inaka-no-home-center-otoko-no-jiyuu-na-isekai-seikatsu.html",
+      "slug": "inaka-no-home-center-otoko-no-jiyuu-na-isekai-seikatsu",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqOf87UlH0ZhaLOQnZpC-kqlXw_Ewb2igsxXRHGrIyFpVr6cEEi5YJNNAu_T6Kh4cT2K_XEzFLg1vqvtO6_TAxzChtwkqU4uLAR9yn0JCGd4EMkb3ea0M2SHJqzzxwmMDqE7TwIsdrnBUtURc-c-DPgJR4qzfZ472dB7gMBR5PfrkHtlU9Y_AEGx6uaRmC/s260/inaka-no-home-center-otoko-no-jiyuu-na-isekai-seikatsu.jpg",
+      "labels": [
+        "Fantasy",
+        "Shounen",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 83.2,
+          "u": "?ch=83.2",
+          "d": "2026-12-12",
+          "images": 16
+        },
+        {
+          "n": 84,
+          "u": "?ch=84",
+          "d": "2026-12-12",
+          "images": 26
+        },
+        {
+          "n": 85,
+          "u": "?ch=85",
+          "d": "2026-12-12",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": 85,
+        "u": "?ch=85",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-17T23:24:44+07:00",
+      "total": 85
     }
   ]
 }
