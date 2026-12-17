@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1318,
+  "total": 1319,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -54419,6 +54419,51 @@
       "upd": "2026-12-12",
       "ts": "2026-12-17T23:49:19+07:00",
       "total": 42
+    },
+    {
+      "title": "The Reincarnated Assassin is a Genius Swordsman",
+      "link": "https://www.okomikyaki.top/2026/12/the-reincarnated-assassin-is-a-genius-swordsman.html",
+      "slug": "the-reincarnated-assassin-is-a-genius-swordsman",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRg5V321gMxDbF0kM-kHHoQmKAPmyYUODTDs9XAHDWhbk_3y3FEOY6feR_Lpe-JZR4hZwGJVVKmbwNIKgqUnBsjbozvHdSN-wsI41mwyt2qtCjJoe7GYUmzUEthiKRHt7HZ6TPg6NJv2bs3A5s1Shsch4OwKH7cmz-wsjyGPHjn00hlFmMuPWjEHdAJkpv/s260/the-reincarnated-assassin-is-a-genius-swordsman.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Supernatural",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 102,
+          "u": "?ch=102",
+          "d": "2026-11-29",
+          "images": 69
+        },
+        {
+          "n": 103,
+          "u": "?ch=103",
+          "d": "2026-12-05",
+          "images": 68
+        },
+        {
+          "n": 104,
+          "u": "?ch=104",
+          "d": "2026-12-12",
+          "images": 74
+        }
+      ],
+      "latest": {
+        "n": 104,
+        "u": "?ch=104",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-17T23:49:29+07:00",
+      "total": 104
     }
   ]
 }
