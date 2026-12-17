@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1257,
+  "total": 1258,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -51758,6 +51758,52 @@
       "upd": "2026-12-08",
       "ts": "2026-12-17T14:30:54+07:00",
       "total": 271
+    },
+    {
+      "title": "Bouryoku Banzai",
+      "link": "https://www.okomikyaki.top/2026/12/bouryoku-banzai.html",
+      "slug": "bouryoku-banzai",
+      "date": "2026-12-17",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSo6lrlrBJUaiDHWaywnBWh3x82UVbX95GY9opXMvxG38pWP_uCveUVxIh5F5QB2zIifeG00maH-1pUlvlMV_B_iBscHoI2fJYs-30726RR1FhsOwu3H1rCMEAXUHl31hyphenhyphenJuX0EhClC94F4saTM-3kAyLCd4m5x0KMAuv2P4j11pgy44IXtSOLJgKMjkNr/s260/bouryoku-banzai.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Martial Arts",
+        "Mature",
+        "School Life",
+        "Seinen",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 79,
+          "u": "?ch=79",
+          "d": "2026-12-01",
+          "images": 19
+        },
+        {
+          "n": 80,
+          "u": "?ch=80",
+          "d": "2026-12-10",
+          "images": 20
+        },
+        {
+          "n": 81,
+          "u": "?ch=81",
+          "d": "2026-12-14",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 81,
+        "u": "?ch=81",
+        "d": "2026-12-14"
+      },
+      "upd": "2026-12-14",
+      "ts": "2026-12-17T14:37:32+07:00",
+      "total": 81
     }
   ]
 }
