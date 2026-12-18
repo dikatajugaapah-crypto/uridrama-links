@@ -47625,12 +47625,6 @@
       "type": "Manhwa",
       "last3": [
         {
-          "n": 11,
-          "u": "?ch=11",
-          "d": "2026-12-16",
-          "images": 91
-        },
-        {
           "n": 12,
           "u": "?ch=12",
           "d": "2026-12-17",
@@ -47641,16 +47635,22 @@
           "u": "?ch=13",
           "d": "2026-12-18",
           "images": 77
+        },
+        {
+          "n": 14,
+          "u": "?ch=14",
+          "d": "2026-12-18",
+          "images": 86
         }
       ],
       "latest": {
-        "n": 13,
-        "u": "?ch=13",
+        "n": 14,
+        "u": "?ch=14",
         "d": "2026-12-18"
       },
       "upd": "2026-12-18",
-      "ts": "2026-12-18T09:20:41+07:00",
-      "total": 13
+      "ts": "2026-12-18T18:14:13+07:00",
+      "total": 14
     },
     {
       "title": "Kyouran Reijou Nia Liston – Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
@@ -49169,12 +49169,6 @@
       "type": "Manhwa",
       "last3": [
         {
-          "n": 39,
-          "u": "?ch=39",
-          "d": "2026-12-14",
-          "images": 55
-        },
-        {
           "n": 40,
           "u": "?ch=40",
           "d": "2026-12-15",
@@ -49185,16 +49179,22 @@
           "u": "?ch=41",
           "d": "2026-12-17",
           "images": 56
+        },
+        {
+          "n": 42,
+          "u": "?ch=42",
+          "d": "2026-12-18",
+          "images": 47
         }
       ],
       "latest": {
-        "n": 41,
-        "u": "?ch=41",
-        "d": "2026-12-17"
+        "n": 42,
+        "u": "?ch=42",
+        "d": "2026-12-18"
       },
-      "upd": "2026-12-17",
-      "ts": "2026-12-18T03:59:53+07:00",
-      "total": 41
+      "upd": "2026-12-18",
+      "ts": "2026-12-18T18:14:13+07:00",
+      "total": 42
     },
     {
       "title": "Buchigire Reijou wa Houfuku wo Chikaimashita. ~Madousho no Chikara de Sokoku wo Tataki Tsubushimasu~",
