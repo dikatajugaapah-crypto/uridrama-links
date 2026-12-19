@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1338,
+  "total": 1339,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55430,6 +55430,38 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T08:23:48+07:00",
       "total": 22
+    },
+    {
+      "title": "Ojousama Zunousen: Ojousama wa Zunou Game no Kanzen Shouri wo Goshomou desu",
+      "link": "https://www.okomikyaki.top/2026/12/ojousama-zunousen-ojousama-wa-zunou-game-no-kanzen-shouri-wo-goshomou-desu.html",
+      "slug": "ojousama-zunousen-ojousama-wa-zunou-game-no-kanzen-shouri-wo-goshomou-desu",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjU46dqt4SxwXLfYMhzaCf-jZgHTWCI3mIEwHyi1xNnyQ0f6HLDalJ2hD1_41s6fzEe84dSgqEhtTxdafHh1PmLxctyN8GIrFuRftvAe9rNISNB0BfqH49skPPfyE6zPEZwvIb6ABGE-cqVSFZYeRgH_ay8ofJLcucITh_icE62QotRVttLKBga6u3gwOav/s260/ojousama-zunousen-ojousama-wa-zunou-game-no-kanzen-shouri-wo-goshomou-desu.jpg",
+      "labels": [
+        "Comedy",
+        "Psychological",
+        "Romance",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1.1,
+          "u": "?ch=1.1",
+          "d": "2026-12-12",
+          "images": 28
+        }
+      ],
+      "latest": {
+        "n": 1.1,
+        "u": "?ch=1.1",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T08:29:57+07:00",
+      "total": 1
     }
   ]
 }
