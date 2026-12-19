@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1348,
+  "total": 1349,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55864,6 +55864,51 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T09:38:12+07:00",
       "total": 31
+    },
+    {
+      "title": "Chronicle of Runes",
+      "link": "https://www.okomikyaki.top/2026/12/chronicle-of-runes.html",
+      "slug": "chronicle-of-runes",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSmNTBTNHWJiSBobqdQMtxYuITYMCDFY3Y8WToS5s2jNuFxhitAJGcGQBUhX-9XYGF0AZKUk9czhuL3I69hrdL1JPGSwFBmCSrxH56w_f0jBSngpKIxgaACGzJujq_orZOdrezH9axwx48lnCIeexFQBNLYxiPHB6R5y0G2i8HPn8UA4kwVBj35naCC6SM/s260/chronicle-of-runes.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Thriller",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 72,
+          "u": "?ch=72",
+          "d": "2026-12-09",
+          "images": 98
+        },
+        {
+          "n": 73,
+          "u": "?ch=73",
+          "d": "2026-12-12",
+          "images": 106
+        },
+        {
+          "n": 74,
+          "u": "?ch=74",
+          "d": "2026-12-17",
+          "images": 95
+        }
+      ],
+      "latest": {
+        "n": 74,
+        "u": "?ch=74",
+        "d": "2026-12-17"
+      },
+      "upd": "2026-12-17",
+      "ts": "2026-12-19T09:44:53+07:00",
+      "total": 74
     }
   ]
 }
