@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1336,
+  "total": 1337,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55344,6 +55344,49 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T08:07:26+07:00",
       "total": 86
+    },
+    {
+      "title": "I Accidentally Resurrected My Dead Husband",
+      "link": "https://www.okomikyaki.top/2026/12/i-accidentally-resurrected-my-dead-husband.html",
+      "slug": "i-accidentally-resurrected-my-dead-husband",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnx6kHRNtfhI5fghE46UhgpVoYafndQCaDgQoxSQfcuOLk2dUEmigCXJBEUwyApxmYSSsOqmTJLnpAW_dtUTqJ0AhyRzSlMHHKfh43-JOhqEVosT7Plp9UY7b2LpwTfOn9GIgpVIzYXTVl61DXaX2E6I8eo2lqFwCCwRXlUJvg6w9svVzvTO4nxmbLGszR/s260/i-accidentally-resurrected-my-dead-husband.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 29,
+          "u": "?ch=29",
+          "d": "2026-12-12",
+          "images": 63
+        },
+        {
+          "n": 30,
+          "u": "?ch=30",
+          "d": "2026-12-12",
+          "images": 66
+        },
+        {
+          "n": 31,
+          "u": "?ch=31",
+          "d": "2026-12-12",
+          "images": 69
+        }
+      ],
+      "latest": {
+        "n": 31,
+        "u": "?ch=31",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T08:14:47+07:00",
+      "total": 31
     }
   ]
 }
