@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1340,
+  "total": 1341,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55506,6 +55506,51 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T08:36:10+07:00",
       "total": 45
+    },
+    {
+      "title": "The Genius Professor Wants an Easy Life",
+      "link": "https://www.okomikyaki.top/2026/12/the-genius-professor-wants-an-easy-life.html",
+      "slug": "the-genius-professor-wants-an-easy-life",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuvGhnUlxgwkUxCR2Q8hKm_KunGjseNMchAL0flujkswi13eHyQ4YKcKLC9aiiJDc8GcCjkaVuAC1gUcgVR6oBNxLdNyy42lXi6YSz0qJnkvskmKgJqWz3UVQIu2b3fDTfmUNVwdNhhMR9P9lkKL8xwB19-olIFLY4hCiz3OVCqpui0au8hesWL4fLfFBD/s260/the-genius-professor-wants-an-easy-life.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "School",
+        "Slice of Life",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 29,
+          "u": "?ch=29",
+          "d": "2026-11-27",
+          "images": 70
+        },
+        {
+          "n": 30,
+          "u": "?ch=30",
+          "d": "2026-12-04",
+          "images": 59
+        },
+        {
+          "n": 31,
+          "u": "?ch=31",
+          "d": "2026-12-12",
+          "images": 71
+        }
+      ],
+      "latest": {
+        "n": 31,
+        "u": "?ch=31",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T08:42:00+07:00",
+      "total": 31
     }
   ]
 }
