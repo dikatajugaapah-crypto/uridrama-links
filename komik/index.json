@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1357,
+  "total": 1358,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -56273,6 +56273,48 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T10:58:52+07:00",
       "total": 109
+    },
+    {
+      "title": "Full-Time Awakening",
+      "link": "https://www.okomikyaki.top/2026/12/full-time-awakening.html",
+      "slug": "full-time-awakening",
+      "date": "2026-12-19",
+      "img": "https://lh3.googleusercontent.com/-kHN16dNaxkk/ayYBsbrYsWI/AAAAAAAAC-0/2wmDUf92eK8VSbL7SqKTm5Z3XYfJBZ0BgCK4BGAsYHQ/s260/full-time-awakening.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Manhua"
+      ],
+      "rate": "13+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 173,
+          "u": "?ch=173",
+          "d": "2026-12-05",
+          "images": 117
+        },
+        {
+          "n": 174,
+          "u": "?ch=174",
+          "d": "2026-12-05",
+          "images": 113
+        },
+        {
+          "n": 175,
+          "u": "?ch=175",
+          "d": "2026-12-12",
+          "images": 89
+        }
+      ],
+      "latest": {
+        "n": 175,
+        "u": "?ch=175",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T11:10:17+07:00",
+      "total": 175
     }
   ]
 }
