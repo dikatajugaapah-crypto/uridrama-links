@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1353,
+  "total": 1354,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -56094,6 +56094,52 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T10:27:22+07:00",
       "total": 19
+    },
+    {
+      "title": "Archmage Restaurant",
+      "link": "https://www.okomikyaki.top/2026/12/archmage-restaurant.html",
+      "slug": "archmage-restaurant",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9USyDHWnVl5HSTSakDbLwDU6vl0NM6ya8aSOReSWV0nI7PSNfFOi700R1im4QPwgUpwgJBQTlvTsC0jr7mx-XHms_8H2QyZuUlOOR6uLF9GG89adksn5_TYBrXpT1wzYRVz92EWogB-nDi7Fyg4km91Fvbj6jDvEac24ZwsyNxTEE92OX2BDSEDmAy3-D/s260/archmage-restaurant.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Shounen",
+        "Slice of Life",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 160,
+          "u": "?ch=160",
+          "d": "2026-11-26",
+          "images": 125
+        },
+        {
+          "n": 161,
+          "u": "?ch=161",
+          "d": "2026-12-04",
+          "images": 139
+        },
+        {
+          "n": 162,
+          "u": "?ch=162",
+          "d": "2026-12-12",
+          "images": 118
+        }
+      ],
+      "latest": {
+        "n": 162,
+        "u": "?ch=162",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T10:35:57+07:00",
+      "total": 162
     }
   ]
 }
