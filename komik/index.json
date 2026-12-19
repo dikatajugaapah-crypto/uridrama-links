@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1358,
+  "total": 1359,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -56315,6 +56315,49 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T11:10:17+07:00",
       "total": 175
+    },
+    {
+      "title": "Return of the Top Player",
+      "link": "https://www.okomikyaki.top/2026/12/return-of-the-top-player.html",
+      "slug": "return-of-the-top-player",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSjkqGHwUtflcp6PiGG-PlaNs70aUu5aygAL9vTg1m1ncyfK9V4UzdF_L9n4lSybVnfA2mLIDgk3Yq2BILtLDN9Qmy5lh_JE18MXgjLD6Qh-Pd0M8Y72ParShyphenhyphenpEUR3ej9dfb4k-G74NXP43mbI_HNH9K3B2StqktGykDn17gPNx6_eezGwikd3PyOfEnx/s260/return-of-the-top-player.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 24,
+          "u": "?ch=24",
+          "d": "2026-11-28",
+          "images": 62
+        },
+        {
+          "n": 25,
+          "u": "?ch=25",
+          "d": "2026-12-04",
+          "images": 52
+        },
+        {
+          "n": 26,
+          "u": "?ch=26",
+          "d": "2026-12-12",
+          "images": 46
+        }
+      ],
+      "latest": {
+        "n": 26,
+        "u": "?ch=26",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T11:21:21+07:00",
+      "total": 26
     }
   ]
 }
