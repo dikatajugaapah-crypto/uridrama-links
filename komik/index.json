@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1344,
+  "total": 1345,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55683,6 +55683,51 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T09:07:41+07:00",
       "total": 28
+    },
+    {
+      "title": "Shihai Shoujo Kubaru-chan",
+      "link": "https://www.okomikyaki.top/2026/12/shihai-shoujo-kubaru-chan.html",
+      "slug": "shihai-shoujo-kubaru-chan",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN1l-csblCrP2nYAgEsbPXRR-hK_iAagUG8_gu9hikz5PmMN54BwS5Uw9BZkUH8QU0HXJ9SrAkC5N7QWv8HlnDcWmQmSC20OZcQCVc9sN-7x-pWkqFfBz7obZQeCeM-8H4r6NLy2irwfSV0Sa_d5bJ2qDyUYJjVDaVu4YVo3NyMAOJBPZJScxDFJ7q1nL-/s260/shihai-shoujo-kubaru-chan.jpg",
+      "labels": [
+        "Drama",
+        "Psychological",
+        "Romance",
+        "School Life",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2025-07-03",
+          "images": 17
+        },
+        {
+          "n": 24,
+          "u": "?ch=24",
+          "d": "2025-11-23",
+          "images": 16
+        },
+        {
+          "n": 25,
+          "u": "?ch=25",
+          "d": "2026-12-12",
+          "images": 17
+        }
+      ],
+      "latest": {
+        "n": 25,
+        "u": "?ch=25",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T09:14:12+07:00",
+      "total": 25
     }
   ]
 }
