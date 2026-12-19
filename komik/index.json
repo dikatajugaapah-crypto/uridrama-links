@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1341,
+  "total": 1342,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55551,6 +55551,49 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T08:42:00+07:00",
       "total": 31
+    },
+    {
+      "title": "Lazy Prince Becomes a Genius",
+      "link": "https://www.okomikyaki.top/2026/12/lazy-prince-becomes-a-genius.html",
+      "slug": "lazy-prince-becomes-a-genius",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgr1S65PijtYxKREx-MmRdVkM6AMNmle_LLeZIr3fct0TLFuxaw8BBK5obrcs9qPUlCSADzcQAepqiCpvgxeMyQnClFaCTGPYa-nPeGYGbhrwNUDFS42ekoJM0xiLIvZEzGD-nIf2mxoqbzTh2NezJjkT0g75GwAbfVOZMGNcvpZZ6FGzdCzc4AA8ukJV6T/s260/lazy-prince-becomes-a-genius.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 170,
+          "u": "?ch=170",
+          "d": "2026-11-28",
+          "images": 101
+        },
+        {
+          "n": 171,
+          "u": "?ch=171",
+          "d": "2026-12-05",
+          "images": 109
+        },
+        {
+          "n": 172,
+          "u": "?ch=172",
+          "d": "2026-12-12",
+          "images": 76
+        }
+      ],
+      "latest": {
+        "n": 172,
+        "u": "?ch=172",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T08:49:49+07:00",
+      "total": 172
     }
   ]
 }
