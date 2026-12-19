@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1339,
+  "total": 1340,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55462,6 +55462,50 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T08:29:57+07:00",
       "total": 1
+    },
+    {
+      "title": "I’m The Only One Who Doesn’t Know That Villainess Is A Man",
+      "link": "https://www.okomikyaki.top/2026/12/im-the-only-one-who-doesnt-know-that-villainess-is-a-man.html",
+      "slug": "im-the-only-one-who-doesnt-know-that-villainess-is-a-man",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvhNY-hqw25XIZTPU2GWjrE_043H2PONltfSyHweXIPSQxDxWxxIxN3Le4OCzP0peCTAJ_Yv2cNoFP-oeQCfMPfRwNOY89lZJpO8m43u7Z0gw93qS-2pXBg_d517h5y_ag6Y2Md5iXZkOcUfLiL5YQXDhXNRp6Vp98STFiVlHHiBXKo5KlaWtKOYS3FUS-/s260/im-the-only-one-who-doesnt-know-that-villainess-is-a-man.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Slice of Life",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 43,
+          "u": "?ch=43",
+          "d": "2026-11-28",
+          "images": 73
+        },
+        {
+          "n": 44,
+          "u": "?ch=44",
+          "d": "2026-12-05",
+          "images": 71
+        },
+        {
+          "n": 45,
+          "u": "?ch=45",
+          "d": "2026-12-12",
+          "images": 75
+        }
+      ],
+      "latest": {
+        "n": 45,
+        "u": "?ch=45",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T08:36:10+07:00",
+      "total": 45
     }
   ]
 }
