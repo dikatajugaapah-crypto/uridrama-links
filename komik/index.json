@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1343,
+  "total": 1344,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55640,6 +55640,49 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T08:57:26+07:00",
       "total": 64
+    },
+    {
+      "title": "The Necromancer Who Spares No Expense",
+      "link": "https://www.okomikyaki.top/2026/12/the-necromancer-who-spares-no-expense.html",
+      "slug": "the-necromancer-who-spares-no-expense",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBcok8vq2yPEhRuyzQVfaqxgPtgcKyH0fm7vccYJ3bqh3ACYhWNFa9u3jn6BJjlOVEkCO0iM5wLGLGpGfCu9b0X1AFLX3uAivRb3bI9nmmn2E_hyphenhyphenBe3OMUfgxNA29NHZ1MKMj2M6WUriuA3uFDdvR0IxD2x0VSTp_chy-fNUT8eYU4vUixY7UekNioDW3h/s260/the-necromancer-who-spares-no-expense.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 26,
+          "u": "?ch=26",
+          "d": "2026-12-12",
+          "images": 68
+        },
+        {
+          "n": 27,
+          "u": "?ch=27",
+          "d": "2026-12-12",
+          "images": 69
+        },
+        {
+          "n": 28,
+          "u": "?ch=28",
+          "d": "2026-12-12",
+          "images": 84
+        }
+      ],
+      "latest": {
+        "n": 28,
+        "u": "?ch=28",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T09:07:41+07:00",
+      "total": 28
     }
   ]
 }
