@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1355,
+  "total": 1356,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -56186,6 +56186,49 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T10:43:00+07:00",
       "total": 26
+    },
+    {
+      "title": "Surviving as a PD Idol",
+      "link": "https://www.okomikyaki.top/2026/12/surviving-as-a-pd-idol.html",
+      "slug": "surviving-as-a-pd-idol",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcpYAIWhYDjxZxICXES_dPRZN_mDg37d8X-5rIGLlIVgiJs4JirYKPOus34Y6lD_gNfCHTGuuLe1tZGhuppqK-p6jMIqxOyPeuRIUTKK71ax_s_zCYOxCIqNp0QTfcOaYQUgkRIUYNXGEfkastdsuNKFaDgujklhnevzO_Llwk4CFDQl-S1MoQt8HzDfIr/s260/surviving-as-a-pd-idol.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 69,
+          "u": "?ch=69",
+          "d": "2026-11-28",
+          "images": 89
+        },
+        {
+          "n": 70,
+          "u": "?ch=70",
+          "d": "2026-12-05",
+          "images": 91
+        },
+        {
+          "n": 71,
+          "u": "?ch=71",
+          "d": "2026-12-12",
+          "images": 76
+        }
+      ],
+      "latest": {
+        "n": 71,
+        "u": "?ch=71",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T10:50:32+07:00",
+      "total": 71
     }
   ]
 }
