@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1335,
+  "total": 1336,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55298,6 +55298,52 @@
       "upd": "2026-12-12",
       "ts": "2026-12-18T01:53:01+07:00",
       "total": 20
+    },
+    {
+      "title": "Kage no Jitsuryokusha ni Naritakute",
+      "link": "https://www.okomikyaki.top/2026/12/kage-no-jitsuryokusha-ni-naritakute.html",
+      "slug": "kage-no-jitsuryokusha-ni-naritakute",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKu7vcKQm5-rEPceYsD0E7UEzjjYv8lHYy2TERmb6K3pUsnoPHoJAvsRVO4FNQUNSUgjhYxm8JP8fAgM9xtrIm40drMhb-AlxBc3GIU3EoautjiuDdR_BVIScH47RRjssRdl4f-cG_nh9Gj2IeYR_OZrJdsGY7CKO7YwRhMKju6k20stzrvtWrV5RFiDRR/s260/kage-no-jitsuryokusha-ni-naritakute.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Seinen",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 84,
+          "u": "?ch=84",
+          "d": "2026-09-11",
+          "images": 30
+        },
+        {
+          "n": 85,
+          "u": "?ch=85",
+          "d": "2026-09-28",
+          "images": 33
+        },
+        {
+          "n": 86,
+          "u": "?ch=86",
+          "d": "2026-12-12",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 86,
+        "u": "?ch=86",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T08:07:26+07:00",
+      "total": 86
     }
   ]
 }
