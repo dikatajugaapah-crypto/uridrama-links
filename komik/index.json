@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1351,
+  "total": 1352,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -56005,6 +56005,51 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T10:05:32+07:00",
       "total": 40
+    },
+    {
+      "title": "Tanbo de Hirotta Onna Kishi, Inaka de Ore no Yome da to Omowareteiru",
+      "link": "https://www.okomikyaki.top/2026/12/tanbo-de-hirotta-onna-kishi-inaka-de-ore-no-yome-da-to-omowareteiru.html",
+      "slug": "tanbo-de-hirotta-onna-kishi-inaka-de-ore-no-yome-da-to-omowareteiru",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-5fFdjMXZdsbT9uqFgASK4AvCBpnLKmNISavEBVDg-TM6xZEpAws6dMq23Az2WyL5dTDmynRsGKstyVXvj06cPZLkY8YiGKCpJz8oonh7IgaE6B65gMEg8EPWmHQuS0boF-XPVFTWoRpmWzwZwU_rV6aNgbfZZG7F3drZk_4G-ZZk5YKSafFoXAN7QmkM/s260/tanbo-de-hirotta-onna-kishi-inaka-de-ore-no-yome-da-to-omowareteiru.jpg",
+      "labels": [
+        "Fantasy",
+        "Isekai",
+        "Romance",
+        "Shounen",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 45,
+          "u": "?ch=45",
+          "d": "2026-10-28",
+          "images": 29
+        },
+        {
+          "n": 46,
+          "u": "?ch=46",
+          "d": "2026-11-28",
+          "images": 24
+        },
+        {
+          "n": 47,
+          "u": "?ch=47",
+          "d": "2026-12-12",
+          "images": 26
+        }
+      ],
+      "latest": {
+        "n": 47,
+        "u": "?ch=47",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T10:19:03+07:00",
+      "total": 47
     }
   ]
 }
