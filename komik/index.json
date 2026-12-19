@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1354,
+  "total": 1355,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -56140,6 +56140,52 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T10:35:57+07:00",
       "total": 162
+    },
+    {
+      "title": "Regenerate Top Players",
+      "link": "https://www.okomikyaki.top/2026/12/regenerate-top-players.html",
+      "slug": "regenerate-top-players",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCPTR2xjxL_St3IT-Abu84P3k3zI5jrpAuvqzCCmOhKmPWKwuPPTX0KnWWMDVXqOwS3RVcvPqRjA2qfqQW3rvB65_cg5diT2CL3d1EkbqfC3ryz_AnGlAsktRNyxvP9l5TJ4yDvIpP6C7cRePMZLAhZk57_CjK0lN60HuHqtXw7nMND5IuR7ixEVNvI3Nt/s260/regenerate-top-players.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Mystery",
+        "Shounen",
+        "Manhua"
+      ],
+      "rate": "13+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 24,
+          "u": "?ch=24",
+          "d": "2026-11-28",
+          "images": 61
+        },
+        {
+          "n": 25,
+          "u": "?ch=25",
+          "d": "2026-12-04",
+          "images": 50
+        },
+        {
+          "n": 26,
+          "u": "?ch=26",
+          "d": "2026-12-12",
+          "images": 45
+        }
+      ],
+      "latest": {
+        "n": 26,
+        "u": "?ch=26",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T10:43:00+07:00",
+      "total": 26
     }
   ]
 }
