@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1356,
+  "total": 1357,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -56229,6 +56229,50 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T10:50:32+07:00",
       "total": 71
+    },
+    {
+      "title": "The Ultimate Shut-In",
+      "link": "https://www.okomikyaki.top/2026/12/the-ultimate-shut-in.html",
+      "slug": "the-ultimate-shut-in",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYne_Yimxvxms3y9W2ajbSuoiYsvfNl8NCUIKV5wj1_IB0zrPjvI8C4fOqdPE-Cqkb2ezAxMDWHybSWbdZNU_H3xEsZE9B-IyEJJIGB26zmBXfrZp_axLrgbbWdL5PNaXyzrFLvJRCK15PQ9adhXK55TzvHoJvX_jL7ZzeEfabVcE0UGMJsITSjjHRry5O/s260/the-ultimate-shut-in.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Shounen",
+        "Supernatural",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 107,
+          "u": "?ch=107",
+          "d": "2026-11-28",
+          "images": 157
+        },
+        {
+          "n": 108,
+          "u": "?ch=108",
+          "d": "2026-12-05",
+          "images": 181
+        },
+        {
+          "n": 109,
+          "u": "?ch=109",
+          "d": "2026-12-12",
+          "images": 172
+        }
+      ],
+      "latest": {
+        "n": 109,
+        "u": "?ch=109",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T10:58:52+07:00",
+      "total": 109
     }
   ]
 }
