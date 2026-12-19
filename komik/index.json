@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1350,
+  "total": 1351,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55955,6 +55955,56 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T09:50:33+07:00",
       "total": 22
+    },
+    {
+      "title": "Yuusha ni Zenbu Ubawareta Ore wa Yuusha no Hahaoya to Party wo Kumimashita!",
+      "link": "https://www.okomikyaki.top/2026/12/yuusha-ni-zenbu-ubawareta-ore-wa-yuusha-no-hahaoya-to-party-wo-kumimashita.html",
+      "slug": "yuusha-ni-zenbu-ubawareta-ore-wa-yuusha-no-hahaoya-to-party-wo-kumimashita",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjQU19EWbXK7t6XCvC9A4cjqsmiYIjED25w4ZzRIIuUP2AW62qZFrVdUuIoyy9Q97bR6OFd2z-5W7uEm0FqenXMlnGiJcDqTKdPjcDp4M0oNe_ylrag4maohsp3udo6dKma1H3pdyF4wm6IBOa9jMgqLHTqhh6H0xFmx-MCqVvCBiExoWElsXpnElHJ5AI/s260/yuusha-ni-zenbu-ubawareta-ore-wa-yuusha-no-hahaoya-to-party-wo-kumimashita.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Mature",
+        "Reincarnation",
+        "Romance",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 38,
+          "u": "?ch=38",
+          "d": "2026-10-27",
+          "images": 36
+        },
+        {
+          "n": 39,
+          "u": "?ch=39",
+          "d": "2026-11-19",
+          "images": 34
+        },
+        {
+          "n": 40,
+          "u": "?ch=40",
+          "d": "2026-12-12",
+          "images": 36
+        }
+      ],
+      "latest": {
+        "n": 40,
+        "u": "?ch=40",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T10:05:32+07:00",
+      "total": 40
     }
   ]
 }
