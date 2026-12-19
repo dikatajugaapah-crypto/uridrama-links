@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1349,
+  "total": 1350,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55909,6 +55909,52 @@
       "upd": "2026-12-17",
       "ts": "2026-12-19T09:44:53+07:00",
       "total": 74
+    },
+    {
+      "title": "Skills have no cooldown, I turned into a natural disaster of undead",
+      "link": "https://www.okomikyaki.top/2026/12/skills-have-no-cooldown-i-turned-into-a-natural-disaster-of-undead.html",
+      "slug": "skills-have-no-cooldown-i-turned-into-a-natural-disaster-of-undead",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjohrdzl0UZEcAweL6Ntgy8aqqj1Tszvx1Etfh8FRYltJpCgFpSzkYPRacmdUqq0ARppTu7MhREk9DK8_pGNoJCQ11xL1ZYYCAk0ghrDktD1VhyphenhyphenWEvBiFQFf6NwHoReH2QZSatptGw3R6dgV8vsW1CzCUrFFQrDkWwm0MSG43GsLaSR1PpC2SNl2S-vQSgB/s260/skills-have-no-cooldown-i-turned-into-a-natural-disaster-of-undead.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Fight",
+        "Long Strip",
+        "Supernatural",
+        "Manhua"
+      ],
+      "rate": "17+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 20,
+          "u": "?ch=20",
+          "d": "2026-12-02",
+          "images": 48
+        },
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-12-07",
+          "images": 54
+        },
+        {
+          "n": 22,
+          "u": "?ch=22",
+          "d": "2026-12-12",
+          "images": 46
+        }
+      ],
+      "latest": {
+        "n": 22,
+        "u": "?ch=22",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T09:50:33+07:00",
+      "total": 22
     }
   ]
 }
