@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1346,
+  "total": 1347,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55773,6 +55773,54 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T09:20:51+07:00",
       "total": 107
+    },
+    {
+      "title": "Teinen-go wa Isekai de Taneuma Seikatsu",
+      "link": "https://www.okomikyaki.top/2026/12/teinen-go-wa-isekai-de-taneuma-seikatsu.html",
+      "slug": "teinen-go-wa-isekai-de-taneuma-seikatsu",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNpVV2fWNf_2iibf6hrSkNjJjUT9zodQpT9TMxym7_5Vlh_WgomcHaVs7X8ia6JqDbOvlrjFw-xJ84xJWU45fMy__uHVP-nb3iZb4o_L0ZyWXQRRNHIfHxxh4C1i2ag8uD5ibzdtTYcEXjOdoIwZMplMAKMMlMJQ6zpigR2s_0C7Fe1mCpMN59O9_JQMeX/s260/teinen-go-wa-isekai-de-taneuma-seikatsu.jpg",
+      "labels": [
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Magic",
+        "Reincarnation",
+        "Romance",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-12-02",
+          "images": 35
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-12-09",
+          "images": 32
+        },
+        {
+          "n": 4,
+          "u": "?ch=4",
+          "d": "2026-12-12",
+          "images": 37
+        }
+      ],
+      "latest": {
+        "n": 4,
+        "u": "?ch=4",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T09:27:37+07:00",
+      "total": 4
     }
   ]
 }
