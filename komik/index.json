@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1342,
+  "total": 1343,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55594,6 +55594,52 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T08:49:49+07:00",
       "total": 172
+    },
+    {
+      "title": "Unrivaled Spear Demon",
+      "link": "https://www.okomikyaki.top/2026/12/unrivaled-spear-demon.html",
+      "slug": "unrivaled-spear-demon",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7pCt8LH1WZ6OB0RWqzz2eEmy4uPlbNJ5QxgTJ6f-z_CH4inKGrjDV8ebIjY10vxm_gLX0TLkQ0qoodptkC50xy8cRNpcsf2WEQGJDMwb8cQDroouxIju7-PgIst3zm54O8_TYOSA6VYEDfVl1V8qm2QHblW1n5kUFQbmsYobSukaN2807WChkDo8u3jNU/s260/unrivaled-spear-demon.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Historical",
+        "Martial Arts",
+        "Seinen",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 62,
+          "u": "?ch=62",
+          "d": "2026-11-27",
+          "images": 68
+        },
+        {
+          "n": 63,
+          "u": "?ch=63",
+          "d": "2026-12-04",
+          "images": 69
+        },
+        {
+          "n": 64,
+          "u": "?ch=64",
+          "d": "2026-12-12",
+          "images": 68
+        }
+      ],
+      "latest": {
+        "n": 64,
+        "u": "?ch=64",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T08:57:26+07:00",
+      "total": 64
     }
   ]
 }
