@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1347,
+  "total": 1348,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55821,6 +55821,49 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T09:27:37+07:00",
       "total": 4
+    },
+    {
+      "title": "World's Strongest Punch",
+      "link": "https://www.okomikyaki.top/2026/12/worlds-strongest-punch.html",
+      "slug": "worlds-strongest-punch",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitlJ47mPkgAP3M_cI2UgQDggoJN5AF-06FzRABWWVPe22Qzk0Rx7tBq67wWRI6-JKUhZKHYtCz-UxQTut5nzK_342wCodjwcFmVedamyI_qdBnoUknmLPLJ6hCdNDOMv4LRImK12TBCxhZ2hMztfQHVGvqTiq-mPAs_rkYUHE91u3Hzm3wrXkEnZlK78sl/s260/worlds-strongest-punch.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 29,
+          "u": "?ch=29",
+          "d": "2026-12-02",
+          "images": 111
+        },
+        {
+          "n": 30,
+          "u": "?ch=30",
+          "d": "2026-12-10",
+          "images": 112
+        },
+        {
+          "n": 31,
+          "u": "?ch=31",
+          "d": "2026-12-12",
+          "images": 106
+        }
+      ],
+      "latest": {
+        "n": 31,
+        "u": "?ch=31",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T09:38:12+07:00",
+      "total": 31
     }
   ]
 }
