@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1352,
+  "total": 1353,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -56050,6 +56050,50 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T10:19:03+07:00",
       "total": 47
+    },
+    {
+      "title": "Kuroneko Nyango no Bouken Reboot",
+      "link": "https://www.okomikyaki.top/2026/12/kuroneko-nyango-no-bouken-reboot.html",
+      "slug": "kuroneko-nyango-no-bouken-reboot",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlvo30CriJUyHxU6qkj_AJoo-RIgBPLDSYGwBr35yjT37e7WM1erZlmzuiXEp04kT4sX3JDZFnllS1xFrGIq8kViopcPFHDFK_wEiy-ZlW-aO7FvGqIJrJuPC3nPpD1y0PO5FCzKSWAfPoMJQtsD5FXKZGrh2gHKBJD2IjMWmKCWidMAYvJpjP0Amx-UcW/s260/kuroneko-nyango-no-bouken-reboot.jpg",
+      "labels": [
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Magic",
+        "Manga"
+      ],
+      "rate": "10+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 10.1,
+          "u": "?ch=10.1",
+          "d": "2026-12-12",
+          "images": 17
+        },
+        {
+          "n": 10.2,
+          "u": "?ch=10.2",
+          "d": "2026-12-12",
+          "images": 18
+        },
+        {
+          "n": 11.1,
+          "u": "?ch=11.1",
+          "d": "2026-12-12",
+          "images": 16
+        }
+      ],
+      "latest": {
+        "n": 11.1,
+        "u": "?ch=11.1",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T10:27:22+07:00",
+      "total": 19
     }
   ]
 }
