@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1345,
+  "total": 1346,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -55728,6 +55728,51 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T09:14:12+07:00",
       "total": 25
+    },
+    {
+      "title": "The Regressed Genius Player’s Legendary Weapon Creation",
+      "link": "https://www.okomikyaki.top/2026/12/the-regressed-genius-players-legendary-weapon-creation.html",
+      "slug": "the-regressed-genius-players-legendary-weapon-creation",
+      "date": "2026-12-19",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsvgavdHcH4t-MTIDelp5OjgTxnbFmyzUbzyxOHMqhAVmf5SwJCvsDLqEtmDi0jHwIl6r-fH2B630PYVTEgDjEb-BKEkyN9bRZm7QgHNIX3ejPGUcPKX0BZl9WiRGbdRU7GPAILlegAgUWU_NULxrj-wFTBDx8nndnBhU-mY81ux2OVTum69B4I65rFJx7/s260/the-regressed-genius-players-legendary-weapon-creation.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Shounen",
+        "Supernatural",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 105,
+          "u": "?ch=105",
+          "d": "2026-11-28",
+          "images": 70
+        },
+        {
+          "n": 106,
+          "u": "?ch=106",
+          "d": "2026-12-05",
+          "images": 65
+        },
+        {
+          "n": 107,
+          "u": "?ch=107",
+          "d": "2026-12-12",
+          "images": 68
+        }
+      ],
+      "latest": {
+        "n": 107,
+        "u": "?ch=107",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-19T09:20:51+07:00",
+      "total": 107
     }
   ]
 }
