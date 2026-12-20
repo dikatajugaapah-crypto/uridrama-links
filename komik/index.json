@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1368,
+  "total": 1371,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -56852,6 +56852,141 @@
       "upd": "2026-12-05",
       "ts": "2026-12-20T09:34:22+07:00",
       "total": 120
+    },
+    {
+      "title": "If You Are Captured by the Devil Please Wave a Carrot",
+      "link": "https://www.okomikyaki.top/2026/12/if-you-are-captured-by-the-devil-please-wave-a-carrot.html",
+      "slug": "if-you-are-captured-by-the-devil-please-wave-a-carrot",
+      "date": "2026-12-20",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg22gbUStg886H8kPbGFgx6gjHjYRE-Ek1oQs6dyZriU-xt7yj0VFta6u74ccI4ldcE23NdMKpRc5TiPM5HLFMGBrU--HWWidyorqASW34XeF61WFukKRd4piDhyTkwZEVHgGVON1Nt9Wm-EGuyLgM_xZ-uXzeTBCs7wHQ2SfkRkRi-UrLU0TP87QchRAxQ/s260/if-you-are-captured-by-the-devil-please-wave-a-carrot.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Shounen",
+        "Supernatural",
+        "Manhua"
+      ],
+      "rate": "17+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 39,
+          "u": "?ch=39",
+          "d": "2026-12-08",
+          "images": 43
+        },
+        {
+          "n": 40,
+          "u": "?ch=40",
+          "d": "2026-12-08",
+          "images": 44
+        },
+        {
+          "n": 41,
+          "u": "?ch=41",
+          "d": "2026-12-12",
+          "images": 46
+        }
+      ],
+      "latest": {
+        "n": 41,
+        "u": "?ch=41",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-20T09:46:10+07:00",
+      "total": 41
+    },
+    {
+      "title": "Fell Into The Murim With An Insta-Kill Skill",
+      "link": "https://www.okomikyaki.top/2026/12/fell-into-the-murim-with-an-insta-kill-skill.html",
+      "slug": "fell-into-the-murim-with-an-insta-kill-skill",
+      "date": "2026-12-20",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjc9FYJ5Oxg4Jxwj-7ATDRsLGqj3mXweHVu5IlSbwBqSJPqFGJjmuu6-gPbg1DbIBv6YorG0oxLf-lnfVNb0PKQcVF17Cx-IdRyVbZSLBoMiN1yCzA6TqJcq0FKHR0GZ5Lq4rdT3TcOZacnwOZwldtB2O6hx9jrLmu8fjx39KPlBkJw0rSj7h-IMnb9BIKN/s260/fell-into-the-murim-with-an-insta-kill-skill.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Martial Arts",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 4,
+          "u": "?ch=4",
+          "d": "2026-12-12",
+          "images": 67
+        },
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-12-12",
+          "images": 79
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-12-12",
+          "images": 66
+        }
+      ],
+      "latest": {
+        "n": 6,
+        "u": "?ch=6",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-20T09:46:10+07:00",
+      "total": 6
+    },
+    {
+      "title": "Murim Login",
+      "link": "https://www.okomikyaki.top/2026/12/murim-login.html",
+      "slug": "murim-login",
+      "date": "2026-12-20",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwIcUMGbMU18J76p-7UzaOhjkfTndrRUKQ7kZ_M5s6Zf6I7zuKqCPmh6X3JGqNiIQRraoam7K-bPwraTt84ZNOYocwscyFl8m3sxUMLC_li2EgKHTvwbzWv351ByF10achTaK-XJjOFkz3_tJO4Vw8PuRGRHY_JviCAM6KO5CXKRXmt9Kri5t4XopcJGj8/s260/murim-login.jpg",
+      "labels": [
+        "Action",
+        "Game",
+        "Martial Arts",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 255,
+          "u": "?ch=255",
+          "d": "2026-11-27",
+          "images": 77
+        },
+        {
+          "n": 256,
+          "u": "?ch=256",
+          "d": "2026-12-04",
+          "images": 45
+        },
+        {
+          "n": 257,
+          "u": "?ch=257",
+          "d": "2026-12-12",
+          "images": 75
+        }
+      ],
+      "latest": {
+        "n": 257,
+        "u": "?ch=257",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-20T09:46:11+07:00",
+      "total": 257
     }
   ]
 }
