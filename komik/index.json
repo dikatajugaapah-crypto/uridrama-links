@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1359,
+  "total": 1360,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -56451,6 +56451,51 @@
       "upd": "2026-12-12",
       "ts": "2026-12-19T11:21:21+07:00",
       "total": 26
+    },
+    {
+      "title": "Evolution Begins With A Big Tree",
+      "link": "https://www.okomikyaki.top/2026/12/evolution-begins-with-a-big-tree.html",
+      "slug": "evolution-begins-with-a-big-tree",
+      "date": "2026-12-20",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1D1bhT0hXI8_b6qKltGf4tC5hbjz7zRFAgey5XtF5joGWpm6-6pjZnHNW1Je43KKEMdpCHhohxh2ReFOR2-zdnvI2sz0MDvw0MLtUtqYADoVD4N5oDESPe6PSNk46BbY4qjIVPcwSMW2cdS7WnH6WICIgk4wZTNF-5xl8r1zGCiPFpRpJPeYq0LIpCFQC/s260/evolution-begins-with-a-big-tree.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Shounen",
+        "Supernatural",
+        "Manhua"
+      ],
+      "rate": "15+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 545,
+          "u": "?ch=545",
+          "d": "2026-11-28",
+          "images": 55
+        },
+        {
+          "n": 546,
+          "u": "?ch=546",
+          "d": "2026-12-05",
+          "images": 51
+        },
+        {
+          "n": 547,
+          "u": "?ch=547",
+          "d": "2026-12-12",
+          "images": 48
+        }
+      ],
+      "latest": {
+        "n": 547,
+        "u": "?ch=547",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-20T08:12:18+07:00",
+      "total": 547
     }
   ]
 }
