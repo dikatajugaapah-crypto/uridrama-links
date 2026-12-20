@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1365,
+  "total": 1368,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -56719,6 +56719,139 @@
       "upd": "2026-12-12",
       "ts": "2026-12-20T09:10:03+07:00",
       "total": 124
+    },
+    {
+      "title": "Reincarnation of the Suicidal Battle God",
+      "link": "https://www.okomikyaki.top/2026/12/reincarnation-of-the-suicidal-battle-god.html",
+      "slug": "reincarnation-of-the-suicidal-battle-god",
+      "date": "2026-12-20",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim6OVdB2lWMW5O-pLx54Ew36vbVRJxzyGwvHyQy05YJqjWZ0HtPRaCRXJDF9FKTGJ-vNq3atunG7gg6Gzl0jcxrd2oP-etnK_kmJcaN4ljCqgukoL1httSjtjEwlzaOBHg-vCWsYOnZzlmxGc1AiMI-RwDwSVl9zOCPhE8BoddOA1hnILXtf5Wq8GV4wxt/s260/reincarnation-of-the-suicidal-battle-god.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Reincarnation",
+        "Shounen",
+        "Supernatural",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 110,
+          "u": "?ch=110",
+          "d": "2026-12-12",
+          "images": 63
+        },
+        {
+          "n": 111,
+          "u": "?ch=111",
+          "d": "2026-12-12",
+          "images": 72
+        },
+        {
+          "n": 112,
+          "u": "?ch=112",
+          "d": "2026-12-12",
+          "images": 73
+        }
+      ],
+      "latest": {
+        "n": 112,
+        "u": "?ch=112",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-20T09:34:22+07:00",
+      "total": 112
+    },
+    {
+      "title": "Slime Saint",
+      "link": "https://www.okomikyaki.top/2026/12/slime-saint.html",
+      "slug": "slime-saint",
+      "date": "2026-12-20",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLFCzAZyn0gX2OLS0HaHAJNtBXyN6sT4lKayDUx4h7b6vLPm-88OKxwBWnjN84oxql4Nyt_3V3JPhZlIjs_kSTQYtA3JhnUcCUnnRIWk-NiLA4R6tZadOIcvtUIG8MaxLvwH_y2uU3rCqOiG0nYVAxE1PmsKTn_oCBGf3JMEcnaI1tBN-Es_DlKwzkl7sw/s260/slime-saint.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 68,
+          "u": "?ch=68",
+          "d": "2026-11-25",
+          "images": 22
+        },
+        {
+          "n": 69,
+          "u": "?ch=69",
+          "d": "2026-12-05",
+          "images": 21
+        },
+        {
+          "n": 70,
+          "u": "?ch=70",
+          "d": "2026-12-12",
+          "images": 21
+        }
+      ],
+      "latest": {
+        "n": 70,
+        "u": "?ch=70",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-20T09:34:22+07:00",
+      "total": 70
+    },
+    {
+      "title": "Absolute Dominion",
+      "link": "https://www.okomikyaki.top/2026/12/absolute-dominion.html",
+      "slug": "absolute-dominion",
+      "date": "2026-12-20",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_fvKRVsdGqMM19u5v2BtLr6Scqfkrj9tQlCZsai9r4MfvQDtWL6hDMmFcDijoUke4waevxkIvjykA6OYY_eHvCw1v6anaa5iVme4CfU6cc9pwmSi_L4DNB3ZUEGOfMSIs6wO8jvkrhZO-8WS_UKWyDIYo3nD4WggdCsXpqnHo4JIO3gd0qWIEln3g_Lqo/s260/absolute-dominion.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Martial Arts",
+        "Seinen",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 118,
+          "u": "?ch=118",
+          "d": "2026-11-26",
+          "images": 87
+        },
+        {
+          "n": 119,
+          "u": "?ch=119",
+          "d": "2026-11-29",
+          "images": 80
+        },
+        {
+          "n": 120,
+          "u": "?ch=120",
+          "d": "2026-12-05",
+          "images": 88
+        }
+      ],
+      "latest": {
+        "n": 120,
+        "u": "?ch=120",
+        "d": "2026-12-05"
+      },
+      "upd": "2026-12-05",
+      "ts": "2026-12-20T09:34:22+07:00",
+      "total": 120
     }
   ]
 }
