@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1374,
+  "total": 1377,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -57116,6 +57116,141 @@
       "upd": "2026-12-12",
       "ts": "2026-12-20T09:56:39+07:00",
       "total": 13
+    },
+    {
+      "title": "Maryoku Zero no Saikyou Kenja ~Mahou Riron o Kiwametara, Sekai Saikyou ni Natte Ita~",
+      "link": "https://www.okomikyaki.top/2026/12/maryoku-zero-no-saikyou-kenja-mahou-riron-o-kiwametara-sekai-saikyou-ni-natte-ita.html",
+      "slug": "maryoku-zero-no-saikyou-kenja-mahou-riron-o-kiwametara-sekai-saikyou-ni-natte-ita",
+      "date": "2026-12-20",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_txlg-4sJANZjhsgITucyM6Nj6FtODl1rCHMS13S3gLOS1Vgzs0BPhTdc2CiCTDAt2kFwoMVD9IhASaVI7Mw9j9NlipyX3xHq0uwJVGJu0I3kAAFMEsCF0xEd2hrEAQ46EAPJAs-wYCKmyCFUXOYBo6O6thx6Hf14qBMO8GbX3Al5n3dud7rOhvPWNPBB/s260/maryoku-zero-no-saikyou-kenja-mahou-riron-o-kiwametara-sekai-saikyou-ni-natte-ita.jpg",
+      "labels": [
+        "Action",
+        "Isekai",
+        "Magic",
+        "Romance",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 9.4,
+          "u": "?ch=9.4",
+          "d": "2026-11-21",
+          "images": 17
+        },
+        {
+          "n": 10.1,
+          "u": "?ch=10.1",
+          "d": "2026-12-05",
+          "images": 13
+        },
+        {
+          "n": 10.2,
+          "u": "?ch=10.2",
+          "d": "2026-12-12",
+          "images": 15
+        }
+      ],
+      "latest": {
+        "n": 10.2,
+        "u": "?ch=10.2",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-20T10:08:27+07:00",
+      "total": 24
+    },
+    {
+      "title": "The Black Market Is a Golden Workplace",
+      "link": "https://www.okomikyaki.top/2026/12/the-black-market-is-a-golden-workplace.html",
+      "slug": "the-black-market-is-a-golden-workplace",
+      "date": "2026-12-20",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLsku3kdC4Onw4FA33-1sArBz0qozlOylN97K7o0vejqEcX1xbjcqQLBpg_11XVwnzngYiZ6Iq6twWQfwbdgS3HZlFCYt06mUnS0N543yylFMmNSeYxYQk_ih-7-HRzN4WwFQY0Bwb4VxZZBYpJukmsQu125FeGvVK5mB8bBYKXO3d22SRMLIYD-W3ynUx/s260/the-black-market-is-a-golden-workplace.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Manhwa"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-12-12",
+          "images": 63
+        },
+        {
+          "n": 16,
+          "u": "?ch=16",
+          "d": "2026-12-12",
+          "images": 73
+        },
+        {
+          "n": 17,
+          "u": "?ch=17",
+          "d": "2026-12-12",
+          "images": 69
+        }
+      ],
+      "latest": {
+        "n": 17,
+        "u": "?ch=17",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-20T10:08:27+07:00",
+      "total": 17
+    },
+    {
+      "title": "Fullmetal Alchemist",
+      "link": "https://www.okomikyaki.top/2026/12/fullmetal-alchemist.html",
+      "slug": "fullmetal-alchemist",
+      "date": "2026-12-20",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy-UHhruGm0n8qdIgKPwU-4OGA7P334OwHdUaLl_j2lZ0BwvM93G1pUB4YIyiye0nUo52b7xVIv_mCr1ACsHp0NJRHQA8kQkPupbSSfhKr0DLfRTRBlnG5z0dhNbmNQYPFCX4jwMRpcptgxi_wgLcIQQtA1QjQ07u4D85Stnbe84yflNHgVAb4nGKE5NTt/s260/fullmetal-alchemist.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Military",
+        "Shounen",
+        "Supernatural",
+        "Manga"
+      ],
+      "rate": "10+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 107,
+          "u": "?ch=107",
+          "d": "2026-12-12",
+          "images": 76
+        },
+        {
+          "n": 108,
+          "u": "?ch=108",
+          "d": "2026-12-12",
+          "images": 109
+        },
+        {
+          "n": 108.5,
+          "u": "?ch=108.5",
+          "d": "2026-12-12",
+          "images": 16
+        }
+      ],
+      "latest": {
+        "n": 108.5,
+        "u": "?ch=108.5",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-20T10:08:28+07:00",
+      "total": 113
     }
   ]
 }
