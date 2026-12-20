@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1363,
+  "total": 1365,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -56630,6 +56630,95 @@
       "upd": "2026-11-29",
       "ts": "2026-12-20T08:33:22+07:00",
       "total": 80
+    },
+    {
+      "title": "KAMUDO – Kaze no Kamudo",
+      "link": "https://www.okomikyaki.top/2026/12/kamudo-kaze-no-kamudo.html",
+      "slug": "kamudo-kaze-no-kamudo",
+      "date": "2026-12-20",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgld3sTMFretmUL-eR7RvjvCLhhWR8316R3EwC9i7AMa1qtUF4QM3CrpfQDrOx63jV4E4otM1v1tVLGD1vXXTmbVgxclFA5ESP49ONvvQQRTt5b9HZvk5_t8HO6HFffHnkzu5F_CUetCf7Trkb8__KBSLFKpasDLTPIuSBhfKTTXgpwwHavyUIefD2UrCQ9/s260/kamudo-kaze-no-kamudo.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 3.1,
+          "u": "?ch=3.1",
+          "d": "2026-12-11",
+          "images": 24
+        },
+        {
+          "n": 3.2,
+          "u": "?ch=3.2",
+          "d": "2026-12-12",
+          "images": 20
+        },
+        {
+          "n": 4.1,
+          "u": "?ch=4.1",
+          "d": "2026-12-17",
+          "images": 22
+        }
+      ],
+      "latest": {
+        "n": 4.1,
+        "u": "?ch=4.1",
+        "d": "2026-12-17"
+      },
+      "upd": "2026-12-17",
+      "ts": "2026-12-20T09:10:02+07:00",
+      "total": 7
+    },
+    {
+      "title": "Ogami Tsumiki to Kinichijou",
+      "link": "https://www.okomikyaki.top/2026/12/ogami-tsumiki-to-kinichijou.html",
+      "slug": "ogami-tsumiki-to-kinichijou",
+      "date": "2026-12-20",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKcOZrz2D052OQj9o-wv6lyaqXesiZ07sNhPOrbtjLg3gIuTbLRRVcCnWwbkVS7d6qmFmRI96zvFOtns9CFvynwi0wkTMSBl8eVQ5-EnDEBdvGLgN1hHqXpv3lladET2iuOFAXOSZid6HqEUIaQ5Fh5qchn7k133-lLatJ2yBBZK-4Ke6Yvg9n9RpgG-fK/s260/ogami-tsumiki-to-kinichijou.jpg",
+      "labels": [
+        "Comedy",
+        "Romance",
+        "School life",
+        "Shounen",
+        "Slice of Life",
+        "Supernatural",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 122,
+          "u": "?ch=122",
+          "d": "2026-12-12",
+          "images": 19
+        },
+        {
+          "n": 123,
+          "u": "?ch=123",
+          "d": "2026-12-12",
+          "images": 19
+        },
+        {
+          "n": 124,
+          "u": "?ch=124",
+          "d": "2026-12-12",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": 124,
+        "u": "?ch=124",
+        "d": "2026-12-12"
+      },
+      "upd": "2026-12-12",
+      "ts": "2026-12-20T09:10:03+07:00",
+      "total": 124
     }
   ]
 }
