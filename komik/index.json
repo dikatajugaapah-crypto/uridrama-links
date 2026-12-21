@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1388,
+  "total": 1390,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -57769,6 +57769,93 @@
       "upd": "2026-12-18",
       "ts": "2026-12-21T09:58:15+07:00",
       "total": 9
+    },
+    {
+      "title": "Nekomimi Shoujo wa Mori de Slow Life wo Okuritai: Mofumofu wa Shomou Shimashita ga, Seijo to ka Ouji-sama to ka wa Chuumongai desu",
+      "link": "https://www.okomikyaki.top/2026/12/nekomimi-shoujo-wa-mori-de-slow-life-wo-okuritai-mofumofu-wa-shomou-shimashita-ga-seijo-to-ka-ouji-sama-to-ka-wa-chuumongai-desu.html",
+      "slug": "nekomimi-shoujo-wa-mori-de-slow-life-wo-okuritai-mofumofu-wa-shomou-shimashita-ga-seijo-to-ka-ouji-sama-to-ka-wa-chuumongai-desu",
+      "date": "2026-12-21",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3DGu4lMrnxQCUxH2gvQBGMlE0-ziYe9Ya5rOBppFJ29y4O_Vu_zUR-jKZglpzerMiT8D_O-gAYgiT7EOH-PezBTNfki-EnBlr351eKXzo9FdoQd6UXbOySv6qUmVbAh2wjJs_p8RzqoYE2-MCKdAHe-1B0Z4oiy9mgWcH1S0JqS7EjdNVX4WYX4LoYZzi/s260/nekomimi-shoujo-wa-mori-de-slow-life-wo-okuritai-mofumofu-wa-shomou-shimashita-ga-seijo-to-ka-ouji-sama-to-ka-wa-chuumongai-desu.jpg",
+      "labels": [
+        "Fantasy",
+        "Isekai",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 16,
+          "u": "?ch=16",
+          "d": "2026-11-27",
+          "images": 25
+        },
+        {
+          "n": 17,
+          "u": "?ch=17",
+          "d": "2026-11-29",
+          "images": 24
+        },
+        {
+          "n": 18,
+          "u": "?ch=18",
+          "d": "2026-12-11",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 18,
+        "u": "?ch=18",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-21T10:12:46+07:00",
+      "total": 18
+    },
+    {
+      "title": "The SS-Rank Freshman at Dawn Academy",
+      "link": "https://www.okomikyaki.top/2026/12/the-ss-rank-freshman-at-dawn-academy.html",
+      "slug": "the-ss-rank-freshman-at-dawn-academy",
+      "date": "2026-12-21",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQLVdNfStwSTx96pM7SmKjVxmtevG67vPRfURVshLtLF874Iqf5T-xNdz87xwMyfhd63vRNgZmJwTqSBpRhVqiuR6sQE8RbGwpE6Is23O46O3y6ojPsesTuCjB5p3d03Sku9-XVutbaQ74H7nzUMkGTb8D2jTyXfvPFEMsDCfvAR5xw_zwJZKqpRlwiiFd/s260/the-ss-rank-freshman-at-dawn-academy.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "School Life",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 43,
+          "u": "?ch=43",
+          "d": "2026-12-11",
+          "images": 55
+        },
+        {
+          "n": 44,
+          "u": "?ch=44",
+          "d": "2026-12-11",
+          "images": 55
+        },
+        {
+          "n": 45,
+          "u": "?ch=45",
+          "d": "2026-12-18",
+          "images": 56
+        }
+      ],
+      "latest": {
+        "n": 45,
+        "u": "?ch=45",
+        "d": "2026-12-18"
+      },
+      "upd": "2026-12-18",
+      "ts": "2026-12-21T10:12:46+07:00",
+      "total": 45
     }
   ]
 }
