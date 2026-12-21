@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1385,
+  "total": 1388,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -57638,6 +57638,137 @@
       "upd": "2026-12-18",
       "ts": "2026-12-21T09:32:54+07:00",
       "total": 149
+    },
+    {
+      "title": "Overgeared New",
+      "link": "https://www.okomikyaki.top/2026/12/overgeared-new.html",
+      "slug": "overgeared-new",
+      "date": "2026-12-21",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwJsDaYh_tsBSigeu-Ba0-BZp5pMJVdQ_vfTkD0h30xTeTZSrUD7QXUy_39hMCDAOjWd_ekZ8Pk7X6f9xGL7_lYJwY7oOVKkkTVTfPml5onvBzxzAPO3u6ucTEGm0gJiRja40S3cMOol3GI_XRKT4dpgJwEmpXg29yn1NQaHR6hUHfgn0kImqKjx8x4j3s/s260/overgeared-new.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 350,
+          "u": "?ch=350",
+          "d": "2026-11-27",
+          "images": 133
+        },
+        {
+          "n": 351,
+          "u": "?ch=351",
+          "d": "2026-12-04",
+          "images": 144
+        },
+        {
+          "n": 352,
+          "u": "?ch=352",
+          "d": "2026-12-11",
+          "images": 142
+        }
+      ],
+      "latest": {
+        "n": 352,
+        "u": "?ch=352",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-21T09:58:14+07:00",
+      "total": 352
+    },
+    {
+      "title": "From Goblin to Goblin God",
+      "link": "https://www.okomikyaki.top/2026/12/from-goblin-to-goblin-god.html",
+      "slug": "from-goblin-to-goblin-god",
+      "date": "2026-12-21",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinu13pZbcnbr07oN9r6DAfQMSf-2DB7egg7mlyyQEN2NDNDG4rdfRHwVIbsp_UbWvP377H6dA_Pf30FwBPL3sI8mleuYmj6au_uneKmeB1ViaPr-Gp7VedG0mXmTeGR85YIQCQ6VDWVYrXQa3VkA9lO2vgYyqVIQ6WKRj_vqZQJpE6T4jZ7f5b7HoHXDa9/s260/from-goblin-to-goblin-god.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Reincarnation",
+        "Shounen",
+        "Manhua"
+      ],
+      "rate": "13+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 131,
+          "u": "?ch=131",
+          "d": "2026-12-04",
+          "images": 82
+        },
+        {
+          "n": 132,
+          "u": "?ch=132",
+          "d": "2026-12-09",
+          "images": 96
+        },
+        {
+          "n": 133,
+          "u": "?ch=133",
+          "d": "2026-12-11",
+          "images": 91
+        }
+      ],
+      "latest": {
+        "n": 133,
+        "u": "?ch=133",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-21T09:58:14+07:00",
+      "total": 133
+    },
+    {
+      "title": "I Was Chosen by a Woman Who Was on the Verge of Freezing to Death",
+      "link": "https://www.okomikyaki.top/2026/12/i-was-chosen-by-a-woman-who-was-on-the-verge-of-freezing-to-death.html",
+      "slug": "i-was-chosen-by-a-woman-who-was-on-the-verge-of-freezing-to-death",
+      "date": "2026-12-21",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1ec9KL3GvP_1jdq1agpa6G49BpB7JJiCqL4i1G2u_hjPlYhbWdACunD4K_xpZL3lFLaxMy1v97Ochr4VAuuIXfsRZTgXZC3tFZJfB4jvFB-icg1OpPZnaU6zHVzG6quoxfdZ8Ahy9F7_tizawuW9-yjoPLaEcf31aB9fnCt4sUeF9wM22w1SNj8MPIbdA/s260/i-was-chosen-by-a-woman-who-was-on-the-verge-of-freezing-to-death.jpg",
+      "labels": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Supernatural",
+        "Manga"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-12-11",
+          "images": 53
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-12-11",
+          "images": 47
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-12-18",
+          "images": 45
+        }
+      ],
+      "latest": {
+        "n": 9,
+        "u": "?ch=9",
+        "d": "2026-12-18"
+      },
+      "upd": "2026-12-18",
+      "ts": "2026-12-21T09:58:15+07:00",
+      "total": 9
     }
   ]
 }
