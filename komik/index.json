@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1382,
+  "total": 1385,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -57506,6 +57506,138 @@
       "upd": "2026-12-11",
       "ts": "2026-12-21T09:12:08+07:00",
       "total": 30
+    },
+    {
+      "title": "Dokushin Kizoku wa Isekai wo Ouka Suru: Kekkon Shinai Otoko no Yuuga na Ohitori-sama Life",
+      "link": "https://www.okomikyaki.top/2026/12/dokushin-kizoku-wa-isekai-wo-ouka-suru-kekkon-shinai-otoko-no-yuuga-na-ohitori-sama-life.html",
+      "slug": "dokushin-kizoku-wa-isekai-wo-ouka-suru-kekkon-shinai-otoko-no-yuuga-na-ohitori-sama-life",
+      "date": "2026-12-21",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdKRihGSV-V-bFuUzpxGRDFSgDXKEksZT4ZN_fW32X_DhoxDPNmQVe1EYM466YyKzouFAL6a7kjnqKG44AQy6JsHQ7ARnmHRVajK_x-UA6NMzj7k3Y8WaaJ3wPNpcplatTN9_tBg3F3H7U11GULyVWaATbBCPaZ_DEP9YJqoXVtxj4KHcsJq9VaZ7FNNPq/s260/dokushin-kizoku-wa-isekai-wo-ouka-suru-kekkon-shinai-otoko-no-yuuga-na-ohitori-sama-life.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Romance",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 31,
+          "u": "?ch=31",
+          "d": "2026-12-11",
+          "images": 21
+        },
+        {
+          "n": 32,
+          "u": "?ch=32",
+          "d": "2026-12-11",
+          "images": 17
+        },
+        {
+          "n": 33,
+          "u": "?ch=33",
+          "d": "2026-12-11",
+          "images": 22
+        }
+      ],
+      "latest": {
+        "n": 33,
+        "u": "?ch=33",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-21T09:32:53+07:00",
+      "total": 33
+    },
+    {
+      "title": "My Exclusive Tower Guide",
+      "link": "https://www.okomikyaki.top/2026/12/my-exclusive-tower-guide.html",
+      "slug": "my-exclusive-tower-guide",
+      "date": "2026-12-21",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxiWk9UCF5mm2Bw52Qko9vn08jT-yuAnMSqOQ96KK6NR27wmLy8ufzHiac64se7-SmkxNPRWmnZkQI_1w2rpOjvj1XgbB-Gyism56Njtt4weuDUq9H_ZkKfLN-H7jY4ImNxtFNgQ2NKl0RcfP-Ce4I2LsX13SXDYCdH334RnRCTViGeMTFJ9teT2l8UEZx/s260/my-exclusive-tower-guide.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 147,
+          "u": "?ch=147",
+          "d": "2026-11-25",
+          "images": 163
+        },
+        {
+          "n": 148,
+          "u": "?ch=148",
+          "d": "2026-12-04",
+          "images": 175
+        },
+        {
+          "n": 149,
+          "u": "?ch=149",
+          "d": "2026-12-11",
+          "images": 172
+        }
+      ],
+      "latest": {
+        "n": 149,
+        "u": "?ch=149",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-21T09:32:54+07:00",
+      "total": 149
+    },
+    {
+      "title": "Genius Hitter Hits Fastball",
+      "link": "https://www.okomikyaki.top/2026/12/genius-hitter-hits-fastball.html",
+      "slug": "genius-hitter-hits-fastball",
+      "date": "2026-12-21",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiveHKSmGORsJOSauG6010v5s7Wjqjss3FkQPd-Tjdl9CHf-bCU96GEqKy3ubsWEivGmEmb28THkX9Gj1UsdB_wP38iZHuE8vKlKL02m5oPlYCZkZjroxGMRM3gGfq7lospoYlAwdvOVFKW1Nkjnj4uSsE1tCe4S1Ol31UBakckTw61ZmvNWDrtlqqvjLI8/s260/genius-hitter-hits-fastball.jpg",
+      "labels": [
+        "Drama",
+        "Romance",
+        "Shounen",
+        "Sports",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 147,
+          "u": "?ch=147",
+          "d": "2026-12-11",
+          "images": 97
+        },
+        {
+          "n": 148,
+          "u": "?ch=148",
+          "d": "2026-12-11",
+          "images": 105
+        },
+        {
+          "n": 149,
+          "u": "?ch=149",
+          "d": "2026-12-18",
+          "images": 76
+        }
+      ],
+      "latest": {
+        "n": 149,
+        "u": "?ch=149",
+        "d": "2026-12-18"
+      },
+      "upd": "2026-12-18",
+      "ts": "2026-12-21T09:32:54+07:00",
+      "total": 149
     }
   ]
 }
