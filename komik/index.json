@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1378,
+  "total": 1379,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -57326,6 +57326,48 @@
       "upd": "2026-12-05",
       "ts": "2026-12-21T08:11:32+07:00",
       "total": 200
+    },
+    {
+      "title": "Killer Peter",
+      "link": "https://www.okomikyaki.top/2026/12/killer-peter.html",
+      "slug": "killer-peter",
+      "date": "2026-12-21",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1-tn82kU1bhVjpyrTHRTuV85L5aCt0F-pVXhxBfsYQcsuhNiiPMWGR5V0p6dUVnLW5H_Z2WjKdhcmRp3xi_3GUMnLalRKHJibnLbrYWwc12outbmg2KXRUxIVcJ3vBJyKfzcJOQTShQ3TWZO4zSkiVxgfS_lk-Kpv_MPyRL3eG53ZsCfVLTesL1j_wIZ_/s260/killer-peter.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 143,
+          "u": "?ch=143",
+          "d": "2026-08-08",
+          "images": 24
+        },
+        {
+          "n": 144,
+          "u": "?ch=144",
+          "d": "2026-08-16",
+          "images": 23
+        },
+        {
+          "n": 146,
+          "u": "?ch=146",
+          "d": "2026-08-31",
+          "images": 21
+        }
+      ],
+      "latest": {
+        "n": 146,
+        "u": "?ch=146",
+        "d": "2026-08-31"
+      },
+      "upd": "2026-08-31",
+      "ts": "2026-12-21T08:17:12+07:00",
+      "total": 146
     }
   ]
 }
