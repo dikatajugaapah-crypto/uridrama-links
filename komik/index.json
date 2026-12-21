@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1377,
+  "total": 1378,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -57283,6 +57283,49 @@
       "upd": "2026-12-12",
       "ts": "2026-12-20T10:08:28+07:00",
       "total": 113
+    },
+    {
+      "title": "Chronicles of the Demon Faction",
+      "link": "https://www.okomikyaki.top/2026/12/chronicles-of-the-demon-faction.html",
+      "slug": "chronicles-of-the-demon-faction",
+      "date": "2026-12-21",
+      "img": "https://lh3.googleusercontent.com/-PkVLU1RIg78/ayh6u13at9I/AAAAAAAADBU/3QfGXRk_IdklWsGeG4Cy_pOCKQ8PGjbdACK4BGAsYHQ/s260/chronicles-of-the-demon-faction.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Demons",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 198,
+          "u": "?ch=198",
+          "d": "2026-11-21",
+          "images": 84
+        },
+        {
+          "n": 199,
+          "u": "?ch=199",
+          "d": "2026-11-28",
+          "images": 88
+        },
+        {
+          "n": 200,
+          "u": "?ch=200",
+          "d": "2026-12-05",
+          "images": 85
+        }
+      ],
+      "latest": {
+        "n": 200,
+        "u": "?ch=200",
+        "d": "2026-12-05"
+      },
+      "upd": "2026-12-05",
+      "ts": "2026-12-21T08:11:32+07:00",
+      "total": 200
     }
   ]
 }
