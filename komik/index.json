@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1393,
+  "total": 1395,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -58008,6 +58008,93 @@
       "upd": "2026-12-11",
       "ts": "2026-12-22T08:20:49+07:00",
       "total": 69
+    },
+    {
+      "title": "The Ordinary Lawyer’s Subspace",
+      "link": "https://www.okomikyaki.top/2026/12/the-ordinary-lawyers-subspace.html",
+      "slug": "the-ordinary-lawyers-subspace",
+      "date": "2026-12-22",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGs_zHA8Ik0kA5yyR4eF5Jvbf3BVchPsXNTmPsUSWI6cBm7S3r7Ljg9zey_MrCRzei_wpK-g_IDy4JwSEKWZnkT-kmuJ9g4nph66ji3gsX7p7i-NYYinzra17WS53xehEZETokPgb9VZ93Vds-cSBW9kdN6UrCFKkt0ISF0DPzyMYukq3V_78cje6YZDDm/s260/the-ordinary-lawyers-subspace.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Seinen",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 53,
+          "u": "?ch=53",
+          "d": "2026-11-27",
+          "images": 78
+        },
+        {
+          "n": 54,
+          "u": "?ch=54",
+          "d": "2026-12-11",
+          "images": 81
+        },
+        {
+          "n": 55,
+          "u": "?ch=55",
+          "d": "2026-12-18",
+          "images": 76
+        }
+      ],
+      "latest": {
+        "n": 55,
+        "u": "?ch=55",
+        "d": "2026-12-18"
+      },
+      "upd": "2026-12-18",
+      "ts": "2026-12-22T08:33:04+07:00",
+      "total": 55
+    },
+    {
+      "title": "Rojiura de Hirotta Onnanoko ga Bad End-go no Otome Game no Heroine Datta Ken",
+      "link": "https://www.okomikyaki.top/2026/12/rojiura-de-hirotta-onnanoko-ga-bad-end-go-no-otome-game-no-heroine-datta-ken.html",
+      "slug": "rojiura-de-hirotta-onnanoko-ga-bad-end-go-no-otome-game-no-heroine-datta-ken",
+      "date": "2026-12-22",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_WQoAbE_LEEP2jPO3hl2E9mUPGbNcfD3I8LCAnO6s80i9-6TqTtkOGphbCRR7HJUKW7uFhegYYUpnk0Vu3gVGr5Fl1UWu2kX4bjiK2bih49cX-ZpUG6IZ11aXHzRZEg6BuiuuaTzsxe-LCQRF55rlk6Gw_C022XUgUdfs1sWlhv0eLLWocqXYiiNraoGP/s260/rojiura-de-hirotta-onnanoko-ga-bad-end-go-no-otome-game-no-heroine-datta-ken.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Romance",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 12.1,
+          "u": "?ch=12.1",
+          "d": "2026-11-12",
+          "images": 16
+        },
+        {
+          "n": 12.2,
+          "u": "?ch=12.2",
+          "d": "2026-11-26",
+          "images": 12
+        },
+        {
+          "n": 13.1,
+          "u": "?ch=13.1",
+          "d": "2026-12-11",
+          "images": 21
+        }
+      ],
+      "latest": {
+        "n": 13.1,
+        "u": "?ch=13.1",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-22T08:33:04+07:00",
+      "total": 14
     }
   ]
 }
