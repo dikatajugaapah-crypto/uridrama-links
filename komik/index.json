@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1390,
+  "total": 1393,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -57870,6 +57870,144 @@
       "upd": "2026-12-18",
       "ts": "2026-12-21T10:12:46+07:00",
       "total": 45
+    },
+    {
+      "title": "Dungeon Odyssey",
+      "link": "https://www.okomikyaki.top/2026/12/dungeon-odyssey.html",
+      "slug": "dungeon-odyssey",
+      "date": "2026-12-22",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9Ez4bNs3B9YUOEnRrtSJRcM4qkQGvppf1IkuNOTxVgV6tufnNn3n_N6bwyb65SBHk7CslqUhCoNBktFRISgiw88QYjrMFM58gNlWLIC6yeqJ7ZP1_HC6CU7JDacSJDHjaBu6jeaSjlKXZJgJCA-kr9ksdJmkW1Or_-7jJMwlSOEiYijL4-dxAFMgZ0zSF/s260/dungeon-odyssey.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 179,
+          "u": "?ch=179",
+          "d": "2026-11-29",
+          "images": 97
+        },
+        {
+          "n": 180,
+          "u": "?ch=180",
+          "d": "2026-12-04",
+          "images": 90
+        },
+        {
+          "n": 181,
+          "u": "?ch=181",
+          "d": "2026-12-11",
+          "images": 92
+        }
+      ],
+      "latest": {
+        "n": 181,
+        "u": "?ch=181",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-22T08:20:48+07:00",
+      "total": 181
+    },
+    {
+      "title": "The Strongest Family Has Arrived!",
+      "link": "https://www.okomikyaki.top/2026/12/the-strongest-family-has-arrived.html",
+      "slug": "the-strongest-family-has-arrived",
+      "date": "2026-12-22",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgeTVVaFy0h8blGRMCBoa0suvJr8BRqKtlOp3J4vn5AMUnuwZj6ASPxonVQ5wqOgnR_S1oPAoRQ6aqQs2yPSkyQ0V3W1wNZzjhBULBkZ5qkTIATdvjKK9lQyfN8mgZQx2GIXoKuzEJUhk6NRuROtSGWHhPbNOAlgl_8DLd3r_A-acTobQmaOg8XxBcxWqY5/s260/the-strongest-family-has-arrived.jpg",
+      "labels": [
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Slice of Life",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-12-11",
+          "images": 81
+        },
+        {
+          "n": 14,
+          "u": "?ch=14",
+          "d": "2026-12-17",
+          "images": 72
+        },
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-12-17",
+          "images": 65
+        }
+      ],
+      "latest": {
+        "n": 15,
+        "u": "?ch=15",
+        "d": "2026-12-17"
+      },
+      "upd": "2026-12-17",
+      "ts": "2026-12-22T08:20:48+07:00",
+      "total": 15
+    },
+    {
+      "title": "The Jaegal Clan’s Son-in-Law for a Bowl of Jjajangmyeon",
+      "link": "https://www.okomikyaki.top/2026/12/the-jaegal-clans-son-in-law-for-a-bowl-of-jjajangmyeon.html",
+      "slug": "the-jaegal-clans-son-in-law-for-a-bowl-of-jjajangmyeon",
+      "date": "2026-12-22",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_5xNvSUu-ZFsJVu0RjZMO2dUyTA5z0iohIkAee_OSRro7HzGhFTQXFvKSZSbaCXKIcNBaINz-8gQMGO1_pgu_NBfSDO5AXlExqefcbY6JPLU3qeeyC7xe45MORly3rhG3iKaIBoRjmP1rhRq4VRc1eCN3ckfKTWDQILgRakpKxhmwOZR_7fKRKYJ0xM28/s260/the-jaegal-clans-son-in-law-for-a-bowl-of-jjajangmyeon.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Harem",
+        "Historical",
+        "Martial Arts",
+        "Romance",
+        "Seinen",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 67,
+          "u": "?ch=67",
+          "d": "2026-11-13",
+          "images": 83
+        },
+        {
+          "n": 68,
+          "u": "?ch=68",
+          "d": "2026-11-19",
+          "images": 88
+        },
+        {
+          "n": 69,
+          "u": "?ch=69",
+          "d": "2026-12-11",
+          "images": 71
+        }
+      ],
+      "latest": {
+        "n": 69,
+        "u": "?ch=69",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-22T08:20:49+07:00",
+      "total": 69
     }
   ]
 }
