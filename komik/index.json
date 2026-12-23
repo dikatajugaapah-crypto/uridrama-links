@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1412,
+  "total": 1413,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -58883,6 +58883,49 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T10:16:04+07:00",
       "total": 13
+    },
+    {
+      "title": "The Cruelty of Salvation",
+      "link": "https://www.okomikyaki.top/2026/12/the-cruelty-of-salvation.html",
+      "slug": "the-cruelty-of-salvation",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcnQkmmB2n9sHXlxniquz7FZGwsgLdExJAr_4P7EtwBivh0WV41HQnR0a4a97Pf8pQH032LwvdOprWZWY6SYrz2dyO0w3bBsMYwtIY3hEPje5KdglvLg_LeT1LSwZMb9Wovmlnz160i9DczXd-sc7waMwJXWMfmKLhpBat740E-dWqobvQUACaslHQrc5A/s260/the-cruelty-of-salvation.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Manhwa"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 29,
+          "u": "?ch=29",
+          "d": "2026-12-11",
+          "images": 80
+        },
+        {
+          "n": 30,
+          "u": "?ch=30",
+          "d": "2026-12-11",
+          "images": 75
+        },
+        {
+          "n": 31,
+          "u": "?ch=31",
+          "d": "2026-12-17",
+          "images": 75
+        }
+      ],
+      "latest": {
+        "n": 31,
+        "u": "?ch=31",
+        "d": "2026-12-17"
+      },
+      "upd": "2026-12-17",
+      "ts": "2026-12-23T10:21:25+07:00",
+      "total": 31
     }
   ]
 }
