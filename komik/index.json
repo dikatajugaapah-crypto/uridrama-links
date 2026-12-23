@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1422,
+  "total": 1423,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59314,6 +59314,55 @@
       "upd": "2026-12-18",
       "ts": "2026-12-23T11:24:43+07:00",
       "total": 61
+    },
+    {
+      "title": "The Extra’s Academy Survival Guide",
+      "link": "https://www.okomikyaki.top/2026/12/the-extras-academy-survival-guide.html",
+      "slug": "the-extras-academy-survival-guide",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEjPovsLneZkDQ9Gw0udrYio18xGsDSRJCW7UQE9WfNK0sJyzRG4W_uAqaVquu6yhNmIvS0dsmKvFjKp93YvoVX5d1C-h-tuzKq41LkeBCRS9EqYNEAOqruXWqDcHuWDldU5_z0bzVpGtqwrmcJRezPyDXua86-MHJBnio7V15S2o2Uuzw1PYmeCX19IAK/s260/the-extras-academy-survival-guide.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Reincarnation",
+        "Romance",
+        "School Life",
+        "Seinen",
+        "Supernatural",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 135,
+          "u": "?ch=135",
+          "d": "2026-12-04",
+          "images": 93
+        },
+        {
+          "n": 136,
+          "u": "?ch=136",
+          "d": "2026-12-11",
+          "images": 92
+        },
+        {
+          "n": 137,
+          "u": "?ch=137",
+          "d": "2026-12-18",
+          "images": 98
+        }
+      ],
+      "latest": {
+        "n": 137,
+        "u": "?ch=137",
+        "d": "2026-12-18"
+      },
+      "upd": "2026-12-18",
+      "ts": "2026-12-23T11:33:29+07:00",
+      "total": 137
     }
   ]
 }
