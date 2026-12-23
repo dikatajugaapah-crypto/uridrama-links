@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1420,
+  "total": 1421,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59227,6 +59227,49 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T11:11:25+07:00",
       "total": 134
+    },
+    {
+      "title": "I Start With 13 Hidden Traits",
+      "link": "https://www.okomikyaki.top/2026/12/i-start-with-13-hidden-traits.html",
+      "slug": "i-start-with-13-hidden-traits",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHJK4cDKG3g8ggppz5S5uVIuUmh44XNUluynJnugbB7A5U8wFP8rcPf83uEq26SlpKFDne2Aj1lpSAsHBAk_ATCmVVi_DrAmXIFy-c3aBP51IkOYvyt1BMKLxWvfZQwYX0nSqojk0SZ27ylAkN_VJQP6RFfkmWa_tI0J-WpEjD5ZIAdw2-6N63-XFggnqs/s260/i-start-with-13-hidden-traits.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 58,
+          "u": "?ch=58",
+          "d": "2026-12-04",
+          "images": 77
+        },
+        {
+          "n": 59,
+          "u": "?ch=59",
+          "d": "2026-12-11",
+          "images": 83
+        },
+        {
+          "n": 60,
+          "u": "?ch=60",
+          "d": "2026-12-19",
+          "images": 86
+        }
+      ],
+      "latest": {
+        "n": 60,
+        "u": "?ch=60",
+        "d": "2026-12-19"
+      },
+      "upd": "2026-12-19",
+      "ts": "2026-12-23T11:18:58+07:00",
+      "total": 60
     }
   ]
 }
