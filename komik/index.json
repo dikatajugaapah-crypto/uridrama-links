@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1443,
+  "total": 1444,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60258,6 +60258,50 @@
       "upd": "2026-12-20",
       "ts": "2026-12-23T14:35:06+07:00",
       "total": 377
+    },
+    {
+      "title": "Dark and Light Martial Emperor",
+      "link": "https://www.okomikyaki.top/2026/12/dark-and-light-martial-emperor.html",
+      "slug": "dark-and-light-martial-emperor",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigsvEbPaWF4zCwPtXXOLocmlpuiymJV8G0F9ffWQU1K8Bj4iS9Dm-yCFOYJ-fPuVm-Qamwtv0oz-y-HD5jayZ59KITV9voD7yBpCGNchE64i9VFaDKUigzXHQHhXKuB2pfYd640Yh9MRTe1rsWcWGAaRKJkvltqE22fnhYIbOVixJ-4I1XvS-1gPwWoyuq/s260/dark-and-light-martial-emperor.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 78,
+          "u": "?ch=78",
+          "d": "2026-12-04",
+          "images": 94
+        },
+        {
+          "n": 79,
+          "u": "?ch=79",
+          "d": "2026-12-20",
+          "images": 53
+        },
+        {
+          "n": 80,
+          "u": "?ch=80",
+          "d": "2026-12-20",
+          "images": 109
+        }
+      ],
+      "latest": {
+        "n": 80,
+        "u": "?ch=80",
+        "d": "2026-12-20"
+      },
+      "upd": "2026-12-20",
+      "ts": "2026-12-23T14:51:12+07:00",
+      "total": 80
     }
   ]
 }
