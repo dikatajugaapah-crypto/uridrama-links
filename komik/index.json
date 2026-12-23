@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1434,
+  "total": 1435,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59852,6 +59852,52 @@
       "upd": "2026-12-22",
       "ts": "2026-12-23T13:14:34+07:00",
       "total": 124
+    },
+    {
+      "title": "Evil Son Does Not Want to Perish",
+      "link": "https://www.okomikyaki.top/2026/12/evil-son-does-not-want-to-perish.html",
+      "slug": "evil-son-does-not-want-to-perish",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLaNXYgZCV_Vjl44YWU_fBKaD-vL7ZHp0-ndCAfprvefSU0eeRd53EWrhhnm3i4bToiHGKd9qMLDRNS0-qUH513Mo1VY_JcbvveOM6YDY9dUydNTsAHtotVP4BHbE4Up5wwzD_rZHB4QYg6uzCDHjP5gAt4ea0_WVCwF2nYY0AhNKULCZ78ppwPp2vUQeq/s260/evil-son-does-not-want-to-perish.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Shounen",
+        "Supernatural",
+        "Manhua"
+      ],
+      "rate": "13+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2025-12-27",
+          "images": 70
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-01-03",
+          "images": 69
+        },
+        {
+          "n": 4,
+          "u": "?ch=4",
+          "d": "2026-01-10",
+          "images": 69
+        }
+      ],
+      "latest": {
+        "n": 4,
+        "u": "?ch=4",
+        "d": "2026-01-10"
+      },
+      "upd": "2026-01-10",
+      "ts": "2026-12-23T13:20:26+07:00",
+      "total": 4
     }
   ]
 }
