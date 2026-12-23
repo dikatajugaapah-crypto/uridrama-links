@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1404,
+  "total": 1405,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -58539,6 +58539,48 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T08:57:01+07:00",
       "total": 21
+    },
+    {
+      "title": "The Lucky Plan of an Idol in His Second Life",
+      "link": "https://www.okomikyaki.top/2026/12/the-lucky-plan-of-an-idol-in-his-second-life.html",
+      "slug": "the-lucky-plan-of-an-idol-in-his-second-life",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRuh4ymovVFl9ZquQS_Q1MAGvoFIU0z7klSnfoAbrkbwlnaHJutYw4Z4Pts9kDPgvhOUHGqhsAb57_SHYh4sEHvrGjRE2kzJpgpqv8Dx_EWorigBKN3e2o-I2Mc48yeVZkha1eWHpoMbOeu_4LtKxSaEGa8KLjMeehZ3B6pXw0dLEMr5TlTcPrDZEel5lu/s260/the-lucky-plan-of-an-idol-in-his-second-life.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 46,
+          "u": "?ch=46",
+          "d": "2026-12-04",
+          "images": 78
+        },
+        {
+          "n": 47,
+          "u": "?ch=47",
+          "d": "2026-12-11",
+          "images": 84
+        },
+        {
+          "n": 48,
+          "u": "?ch=48",
+          "d": "2026-12-18",
+          "images": 73
+        }
+      ],
+      "latest": {
+        "n": 48,
+        "u": "?ch=48",
+        "d": "2026-12-18"
+      },
+      "upd": "2026-12-18",
+      "ts": "2026-12-23T09:04:17+07:00",
+      "total": 48
     }
   ]
 }
