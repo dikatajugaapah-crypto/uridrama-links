@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1426,
+  "total": 1427,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59495,6 +59495,50 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T11:49:04+07:00",
       "total": 11
+    },
+    {
+      "title": "Monopolizing All Opportunities",
+      "link": "https://www.okomikyaki.top/2026/12/monopolizing-all-opportunities.html",
+      "slug": "monopolizing-all-opportunities",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9nna-pYBd20SPjDJoPx-Um3DS8UXwuwDseb8KBGwfqx5q4Ie_xk4dhxzK3PApo-mbGIEdssYNFOJ9chEIEUpc_3YdgQQJcweNWAPi2xwRHDohyGkO2g4IEKpWGtTA0PU66cMPJNHsIx_z5xHU3CbhwKOS2p5XGnp8I48uEqC-ygUENts7VWVXbXE_f_Ue/s260/monopolizing-all-opportunities.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 69,
+          "u": "?ch=69",
+          "d": "2026-11-25",
+          "images": 106
+        },
+        {
+          "n": 70,
+          "u": "?ch=70",
+          "d": "2026-12-03",
+          "images": 102
+        },
+        {
+          "n": 71,
+          "u": "?ch=71",
+          "d": "2026-12-11",
+          "images": 117
+        }
+      ],
+      "latest": {
+        "n": 71,
+        "u": "?ch=71",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T11:54:49+07:00",
+      "total": 71
     }
   ]
 }
