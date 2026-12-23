@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1406,
+  "total": 1407,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -58625,6 +58625,51 @@
       "upd": "2026-12-18",
       "ts": "2026-12-23T09:10:27+07:00",
       "total": 87
+    },
+    {
+      "title": "Fairy Tail Re:Fantasia",
+      "link": "https://www.okomikyaki.top/2026/12/fairy-tail-refantasia.html",
+      "slug": "fairy-tail-refantasia",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgnuKpq4SQTKBptVpL6oTFepKcbVP3hk76Ou49wpt9AaZTSG47cSsGule6pq1oiE_F38aM37VIh2Fn6gfbrLwoi6weuSHBGbseQWSHm7tLGO3KH08-gAuZoeRxkQ3QqkQSOEMqdzxhala-zcJmKKGbpK2q_kDxd9C08T-ieJdDhHIEEuQ6igpJ_0agNVRb/s260/fairy-tail-refantasia.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-12-11",
+          "images": 35
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-12-11",
+          "images": 24
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-12-19",
+          "images": 23
+        }
+      ],
+      "latest": {
+        "n": 3,
+        "u": "?ch=3",
+        "d": "2026-12-19"
+      },
+      "upd": "2026-12-19",
+      "ts": "2026-12-23T09:16:19+07:00",
+      "total": 3
     }
   ]
 }
