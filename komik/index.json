@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1431,
+  "total": 1432,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59716,6 +59716,52 @@
       "upd": "2026-12-22",
       "ts": "2026-12-23T12:22:43+07:00",
       "total": 78
+    },
+    {
+      "title": "Marriagetoxin",
+      "link": "https://www.okomikyaki.top/2026/12/marriagetoxin.html",
+      "slug": "marriagetoxin",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9OQvp02sVFixmENnC_Io6Bjbe1fiJ7gSWvYPOieqOzRyD84Z3B8HCTW9k917NglMLFCp2s2J_gDz5hzt-BHYfQM9FxMeIxqHcXOyHgCVGF6kyxJTchxSSofj6qi-6sTWiUhDU3XSXn_zNi1Pj3K2BLNlXfnkvrg5HU9m2Ifa5pwCPdlP-Hv-S2mu565k/s260/marriagetoxin.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Gender Bender",
+        "Romance",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 172,
+          "u": "?ch=172",
+          "d": "2026-12-03",
+          "images": 21
+        },
+        {
+          "n": 173,
+          "u": "?ch=173",
+          "d": "2026-12-11",
+          "images": 19
+        },
+        {
+          "n": 174,
+          "u": "?ch=174",
+          "d": "2026-12-22",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": 174,
+        "u": "?ch=174",
+        "d": "2026-12-22"
+      },
+      "upd": "2026-12-22",
+      "ts": "2026-12-23T12:39:45+07:00",
+      "total": 174
     }
   ]
 }
