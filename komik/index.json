@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1438,
+  "total": 1439,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60027,6 +60027,55 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T13:40:16+07:00",
       "total": 23
+    },
+    {
+      "title": "The Regressor’s Tale of Cultivation",
+      "link": "https://www.okomikyaki.top/2026/12/the-regressors-tale-of-cultivation.html",
+      "slug": "the-regressors-tale-of-cultivation",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgX7IJfd0y77mNQhqPsSvx4e35q-3DReKkxcbGbi3_AdYrMJqLahMj0PYA-jwWAsPFL7oYxMtKvLCWPC5rKPe9aRfkghhN0KgpFDL8uXO05qGcUB9S3I4sH8vC2EnYgv0tjmy9aum4SWWuF4oQuLXj9MICsx_eGFz2C-m3VR5yq6Vx4vY41NK0Fz19lxuDa/s260/the-regressors-tale-of-cultivation.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Isekai",
+        "Martial Arts",
+        "Psychological",
+        "Shounen",
+        "Supernatural",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 41,
+          "u": "?ch=41",
+          "d": "2026-12-04",
+          "images": 79
+        },
+        {
+          "n": 42,
+          "u": "?ch=42",
+          "d": "2026-12-10",
+          "images": 76
+        },
+        {
+          "n": 43,
+          "u": "?ch=43",
+          "d": "2026-12-18",
+          "images": 93
+        }
+      ],
+      "latest": {
+        "n": 43,
+        "u": "?ch=43",
+        "d": "2026-12-18"
+      },
+      "upd": "2026-12-18",
+      "ts": "2026-12-23T13:50:07+07:00",
+      "total": 43
     }
   ]
 }
