@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1415,
+  "total": 1416,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59014,6 +59014,39 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T10:32:43+07:00",
       "total": 16
+    },
+    {
+      "title": "Bougyaku Hidou no Gokuaku Kizoku wo Enjiteru Dake Nanoni! Tekitai Suru Hazu no Kizoku Reijou-tachi ga Nazeka Zenkoutei de Derete Kuru",
+      "link": "https://www.okomikyaki.top/2026/12/bougyaku-hidou-no-gokuaku-kizoku-wo-enjiteru-dake-nanoni-tekitai-suru-hazu-no-kizoku-reijou-tachi-ga-nazeka-zenkoutei-de-derete-kuru.html",
+      "slug": "bougyaku-hidou-no-gokuaku-kizoku-wo-enjiteru-dake-nanoni-tekitai-suru-hazu-no-kizoku-reijou-tachi-ga-nazeka-zenkoutei-de-derete-kuru",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_eMyCWhwO-Q0WqSUMkRrqlukmQL_0-EWvAXioYO18wDQM8afXaF7aUBi0J29Hg2ORC2jVhYUaG7ssbmUl7DSY3eNwF6FNlg50RxIxq3sNyNER9_nU3N-aaB07U3ntL55uQkdmDsYu9Fwx0aBXVMSxYGTVBBHVNrBdC_VLRrVZRehr7qkbR-K_b1VWQJ3_/s260/bougyaku-hidou-no-gokuaku-kizoku-wo-enjiteru-dake-nanoni-tekitai-suru-hazu-no-kizoku-reijou-tachi-ga-nazeka-zenkoutei-de-derete-kuru.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-12-11",
+          "images": 45
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T10:40:27+07:00",
+      "total": 1
     }
   ]
 }
