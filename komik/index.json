@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1408,
+  "total": 1409,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -58718,6 +58718,51 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T09:26:08+07:00",
       "total": 264
+    },
+    {
+      "title": "Hell Mode: Yarikomi Suki no Gamer wa Hai Settei no Isekai de Musou Suru",
+      "link": "https://www.okomikyaki.top/2026/12/hell-mode-yarikomi-suki-no-gamer-wa-hai-settei-no-isekai-de-musou-suru.html",
+      "slug": "hell-mode-yarikomi-suki-no-gamer-wa-hai-settei-no-isekai-de-musou-suru",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxklIuEhc5kcz0XEMYQqFrENrrQVrBfVFHJtpd2t9DAQh6mHo-ijGjK0KQRwVGX97umaq0vo0KHe_0Eqr46dUkBAa91WL1l4Gq2rPnn65Auwb5rmbQ8orDDGbLee6SEt60j7ntgxbzClToAI1anq5EmHcpuD-8xM0phBcQhcmX5KZW2FbSrDMf6eaaNjBb/s260/hell-mode-yarikomi-suki-no-gamer-wa-hai-settei-no-isekai-de-musou-suru.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 107.1,
+          "u": "?ch=107.1",
+          "d": "2026-11-21",
+          "images": 14
+        },
+        {
+          "n": 107.2,
+          "u": "?ch=107.2",
+          "d": "2026-12-04",
+          "images": 14
+        },
+        {
+          "n": 108.1,
+          "u": "?ch=108.1",
+          "d": "2026-12-11",
+          "images": 12
+        }
+      ],
+      "latest": {
+        "n": 108.1,
+        "u": "?ch=108.1",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T09:34:53+07:00",
+      "total": 129
     }
   ]
 }
