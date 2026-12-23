@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1428,
+  "total": 1429,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59585,6 +59585,49 @@
       "upd": "2026-12-20",
       "ts": "2026-12-23T12:03:54+07:00",
       "total": 67
+    },
+    {
+      "title": "Face Genius, 0 Year-Old Top Star",
+      "link": "https://www.okomikyaki.top/2026/12/face-genius-0-year-old-top-star.html",
+      "slug": "face-genius-0-year-old-top-star",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf7rTsvnVs9qBBnZ-dI0vlZ8Lb5hPI3w4inECq99e94pgEZ1L7AX5G2CM4t06JoBEi9uvBCBR20iCZbBEz3rHXQdOajw7WCXWmCVRwapaPlmzW0Xd87EDawBXhxgGx_EKMB_73Jt5Kf2rcc1KXnpDuPuktDkFEUexWXV-BYY1Jp7DY-8TJrD3uPBC1jgeQ/s260/face-genius-0-year-old-top-star.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 69,
+          "u": "?ch=69",
+          "d": "2026-09-11",
+          "images": 85
+        },
+        {
+          "n": 70,
+          "u": "?ch=70",
+          "d": "2026-09-18",
+          "images": 88
+        },
+        {
+          "n": 71,
+          "u": "?ch=71",
+          "d": "2026-09-25",
+          "images": 66
+        }
+      ],
+      "latest": {
+        "n": 71,
+        "u": "?ch=71",
+        "d": "2026-09-25"
+      },
+      "upd": "2026-09-25",
+      "ts": "2026-12-23T12:09:03+07:00",
+      "total": 71
     }
   ]
 }
