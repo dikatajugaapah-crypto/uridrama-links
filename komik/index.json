@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1442,
+  "total": 1443,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60212,6 +60212,52 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T14:14:41+07:00",
       "total": 23
+    },
+    {
+      "title": "Apex Future Martial Arts",
+      "link": "https://www.okomikyaki.top/2026/12/apex-future-martial-arts.html",
+      "slug": "apex-future-martial-arts",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqymzBD61DQyXj5lBZ0MjoyQDMX5YVKk6rDcOhP5-bd02dVDLDAw-rDDcijtJ3-GKHlhhaPETHowLkGXeKkfnOOXnj4r8ijarwZ0fmh1fL5NvMq_7-BCXN61NJOR16OxHfngsQKmBkIF7Ih511LLQvUEe-3X6oxi20mWuwJv3ejxmtZWJlYu_2eygXlQud/s260/apex-future-martial-arts.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Harem",
+        "Martial Arts",
+        "Shounen",
+        "Manhua"
+      ],
+      "rate": "10+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 375,
+          "u": "?ch=375",
+          "d": "2026-12-10",
+          "images": 84
+        },
+        {
+          "n": 376,
+          "u": "?ch=376",
+          "d": "2026-12-19",
+          "images": 71
+        },
+        {
+          "n": 377,
+          "u": "?ch=377",
+          "d": "2026-12-20",
+          "images": 74
+        }
+      ],
+      "latest": {
+        "n": 377,
+        "u": "?ch=377",
+        "d": "2026-12-20"
+      },
+      "upd": "2026-12-20",
+      "ts": "2026-12-23T14:35:06+07:00",
+      "total": 377
     }
   ]
 }
