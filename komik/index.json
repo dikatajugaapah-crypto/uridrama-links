@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1417,
+  "total": 1418,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59090,6 +59090,50 @@
       },
       "upd": "2026-12-18",
       "ts": "2026-12-23T10:46:24+07:00",
+      "total": 7
+    },
+    {
+      "title": "The Three Genius Siblings Of Wudang",
+      "link": "https://www.okomikyaki.top/2026/12/the-three-genius-siblings-of-wudang.html",
+      "slug": "the-three-genius-siblings-of-wudang",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhH7ITgIgCszFd1cbx7J0EzhDxl9AZJpohxAQzf6EmlTNdBbKowN5FTm1xGoiELfPLvYFS_By8f8oxTmhKE6fS3exBTNDeO4Q7YMtdLLvkmQkKproQl7fv68l8tQoo68DwrCItiEDwDC8vMiGYLEB3jufsyqzisBlBsCIVBl1ipWE_om0BJlqCcEBI-8eeD/s260/the-three-genius-siblings-of-wudang.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Martial Arts",
+        "Murim",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-12-11",
+          "images": 89
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-12-11",
+          "images": 80
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-12-18",
+          "images": 78
+        }
+      ],
+      "latest": {
+        "n": 7,
+        "u": "?ch=7",
+        "d": "2026-12-18"
+      },
+      "upd": "2026-12-18",
+      "ts": "2026-12-23T10:56:58+07:00",
       "total": 7
     }
   ]
