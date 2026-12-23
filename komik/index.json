@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1430,
+  "total": 1431,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59673,6 +59673,49 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T12:15:38+07:00",
       "total": 12
+    },
+    {
+      "title": "The Shaman’s Blade",
+      "link": "https://www.okomikyaki.top/2026/12/the-shamans-blade.html",
+      "slug": "the-shamans-blade",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAoSqfNHadJONxL0tid1TJTHoJwIGYEEMCs-ezSLJDMi_oQ0-UK71WheG8NPIlEvRZdVSNn8f_RX2t3-uzQbQBy-0NWF29ddrliKgMPBMdhRr0kOCivQT7ctoduUBtz-6Xst9WeCY6y1-5XY26Iz6lRBITJFOMEDGfcCCmlXJqNhJUDtiKEuwXoh_l7x9x/s260/the-shamans-blade.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Horror",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 76,
+          "u": "?ch=76",
+          "d": "2026-12-03",
+          "images": 106
+        },
+        {
+          "n": 77,
+          "u": "?ch=77",
+          "d": "2026-12-11",
+          "images": 98
+        },
+        {
+          "n": 78,
+          "u": "?ch=78",
+          "d": "2026-12-22",
+          "images": 116
+        }
+      ],
+      "latest": {
+        "n": 78,
+        "u": "?ch=78",
+        "d": "2026-12-22"
+      },
+      "upd": "2026-12-22",
+      "ts": "2026-12-23T12:22:43+07:00",
+      "total": 78
     }
   ]
 }
