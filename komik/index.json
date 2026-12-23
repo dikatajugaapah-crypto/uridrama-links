@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1424,
+  "total": 1425,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59404,6 +59404,51 @@
       "upd": "2026-12-17",
       "ts": "2026-12-23T11:39:00+07:00",
       "total": 86
+    },
+    {
+      "title": "Rebirth of the Divine Demon (Reincarnation Of The Demonic God)",
+      "link": "https://www.okomikyaki.top/2026/12/rebirth-of-the-divine-demon.html",
+      "slug": "rebirth-of-the-divine-demon",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiW-0cY3CL4Aw936AS4MUdquOwAOAjwgGrT_e5LGxS7OznyMRfFxzn3O5jMS6MZmgzba226Rtk_ntYTRh9_0eriQBk-hoaUJ-hD_B_dUOoE4N33vPCvTGw2eIbFhf8wm-e9x5EtvxVAKKGbeiKemyQg5DSQNPK505-dvcGKjY-gaNjswHl8vrHxQ_cVXbKd/s260/rebirth-of-the-divine-demon.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Martial Arts",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 65,
+          "u": "?ch=65",
+          "d": "2026-12-11",
+          "images": 97
+        },
+        {
+          "n": 66,
+          "u": "?ch=66",
+          "d": "2026-12-21",
+          "images": 83
+        },
+        {
+          "n": 67,
+          "u": "?ch=67",
+          "d": "2026-12-21",
+          "images": 90
+        }
+      ],
+      "latest": {
+        "n": 67,
+        "u": "?ch=67",
+        "d": "2026-12-21"
+      },
+      "upd": "2026-12-21",
+      "ts": "2026-12-23T11:44:21+07:00",
+      "total": 67
     }
   ]
 }
