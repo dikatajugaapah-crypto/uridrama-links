@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1433,
+  "total": 1434,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59806,6 +59806,52 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T13:03:52+07:00",
       "total": 23
+    },
+    {
+      "title": "Shut Up, Evil Dragon, I Don’t Want to Raise a Child With You Anymore",
+      "link": "https://www.okomikyaki.top/2026/12/shut-up-evil-dragon-i-dont-want-to-raise-a-child-with-you-anymore.html",
+      "slug": "shut-up-evil-dragon-i-dont-want-to-raise-a-child-with-you-anymore",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijDqhS3Av0tOfaNSYomcE0f2sl_ssiO7y9wcpOcZY-O-hQPGtc_jVJKkchblHMuXb_xyH_557vevs-bvJw4Sr6wPRsJgSWeHK1D01IWd09BbOnYpA5nI8mUhAafmwDV-0miYpjdBut5HX-zQ55Va1O3G7psLzAJ5s4-5rGt2tbnCFMaYqVLJqiDcD9-ea4/s260/shut-up-evil-dragon-i-dont-want-to-raise-a-child-with-you-anymore.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Seinen",
+        "Manhua"
+      ],
+      "rate": "15+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 122,
+          "u": "?ch=122",
+          "d": "2026-12-05",
+          "images": 36
+        },
+        {
+          "n": 123,
+          "u": "?ch=123",
+          "d": "2026-12-11",
+          "images": 34
+        },
+        {
+          "n": 124,
+          "u": "?ch=124",
+          "d": "2026-12-22",
+          "images": 31
+        }
+      ],
+      "latest": {
+        "n": 124,
+        "u": "?ch=124",
+        "d": "2026-12-22"
+      },
+      "upd": "2026-12-22",
+      "ts": "2026-12-23T13:14:34+07:00",
+      "total": 124
     }
   ]
 }
