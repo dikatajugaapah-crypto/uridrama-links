@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1414,
+  "total": 1415,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -58970,6 +58970,50 @@
       "upd": "2026-12-18",
       "ts": "2026-12-23T10:27:02+07:00",
       "total": 4
+    },
+    {
+      "title": "Yamiochi Last Boss Reijou no Osananajimi ni Tensei Shita. Ore ga Shindara Bad End Kakutei nanode Saikyou ni Natta kedo, Mou Yamiochi “Yandereka” Shitemasen ka?",
+      "link": "https://www.okomikyaki.top/2026/12/yamiochi-last-boss-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-nanode-saikyou-ni-natta-kedo-mou-yamiochi-yandereka-shitemasen-ka.html",
+      "slug": "yamiochi-last-boss-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-nanode-saikyou-ni-natta-kedo-mou-yamiochi-yandereka-shitemasen-ka",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuoKhyphenhyphenOb1ExdPsWMj6_3kjhPSrf4MGHRyteOAhJewnAXWPenyNYLgE9cH06YQ_V-gyz07CFeuCRPaPvXVtH7tiZkLDZ6Z2vB_xRATW4nszPWxOWwYKHq0F3ukCDd2tn9sFr6FM4u2O8HKMP8JfDOdzFgk7cvcI2jMd3TA0dMzB1WQF7lFWezswDcI0gc0A/s260/yamiochi-last-boss-reijou-no-osananajimi-ni-tensei-shita-ore-ga-shindara-bad-end-kakutei-nanode-saikyou-ni-natta-kedo-mou-yamiochi-yandereka-shitemasen-ka.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Isekai",
+        "Romance",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 14,
+          "u": "?ch=14",
+          "d": "2026-12-11",
+          "images": 32
+        },
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-12-11",
+          "images": 32
+        },
+        {
+          "n": 16,
+          "u": "?ch=16",
+          "d": "2026-12-11",
+          "images": 36
+        }
+      ],
+      "latest": {
+        "n": 16,
+        "u": "?ch=16",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T10:32:43+07:00",
+      "total": 16
     }
   ]
 }
