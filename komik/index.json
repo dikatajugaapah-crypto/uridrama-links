@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1418,
+  "total": 1419,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59135,6 +59135,52 @@
       "upd": "2026-12-18",
       "ts": "2026-12-23T10:56:58+07:00",
       "total": 7
+    },
+    {
+      "title": "Marrying With Vegetative Marriage",
+      "link": "https://www.okomikyaki.top/2026/12/marrying-with-vegetative-marriage.html",
+      "slug": "marrying-with-vegetative-marriage",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGi18sorOz8QJqtwPIpb5pII9OwK_E5J23f1amXA_crAjj_c_Xzatr2SIgnYxhy-oemF-D5J42Wi5mwCffHEoOOfg3MiltC-riGMztPGSzEp68VAP5M8XCvzmEieOHg-ws6vJGdwpVz8iYRFK8zQRxQZY1jSdwEsrWMU6cY53ox9Pnfw3zXFwzsdKUHns_/s260/marrying-with-vegetative-marriage.jpg",
+      "labels": [
+        "Drama",
+        "Josei",
+        "Regression",
+        "Romance",
+        "Shoujo",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 96,
+          "u": "?ch=96",
+          "d": "2026-12-11",
+          "images": 66
+        },
+        {
+          "n": 97,
+          "u": "?ch=97",
+          "d": "2026-12-11",
+          "images": 59
+        },
+        {
+          "n": 98,
+          "u": "?ch=98",
+          "d": "2026-12-11",
+          "images": 93
+        }
+      ],
+      "latest": {
+        "n": 98,
+        "u": "?ch=98",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T11:02:55+07:00",
+      "total": 98
     }
   ]
 }
