@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1441,
+  "total": 1442,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60168,6 +60168,50 @@
       "upd": "2026-12-20",
       "ts": "2026-12-23T14:07:20+07:00",
       "total": 100
+    },
+    {
+      "title": "Te ni Ireta Saimin Appli de Yume no Harem Seikatsu o Okuritai",
+      "link": "https://www.okomikyaki.top/2026/12/te-ni-ireta-saimin-appli-de-yume-no-harem-seikatsu-o-okuritai.html",
+      "slug": "te-ni-ireta-saimin-appli-de-yume-no-harem-seikatsu-o-okuritai",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXuvgQXvY_SiMcWg2ykqpp68G32qbp_8FTjf_OmO3medOBpElHQknsPAW7y6vnOJ2d4OJohUT-z9UKmLZ8kpUUKBtCJg7ku_Klokx3Hj3IfLJtfOopyWNKy3NkuNu6wv9NmDLZm9q_yUSlIVbuxRvjeOftDbAOFpUSdyeOlIJkQNUxl5feYooKOMnrLrmQ/s260/te-ni-ireta-saimin-appli-de-yume-no-harem-seikatsu-o-okuritai.jpg",
+      "labels": [
+        "Comedy",
+        "Ecchi",
+        "Harem",
+        "Mature",
+        "Manga"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-10-24",
+          "images": 25
+        },
+        {
+          "n": 22,
+          "u": "?ch=22",
+          "d": "2026-10-24",
+          "images": 24
+        },
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-12-11",
+          "images": 21
+        }
+      ],
+      "latest": {
+        "n": 23,
+        "u": "?ch=23",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T14:14:41+07:00",
+      "total": 23
     }
   ]
 }
