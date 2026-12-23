@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1397,
+  "total": 1398,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -58224,6 +58224,50 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T08:16:02+07:00",
       "total": 97
+    },
+    {
+      "title": "Second Life Ranker",
+      "link": "https://www.okomikyaki.top/2026/12/ranker-who-lives-a-second-time.html",
+      "slug": "ranker-who-lives-a-second-time",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjc-mPiVGPAzuBu8kUvvYlEV_D0JNrEKtzw3WuP_1dkLr4FFOtf_daoIuzSeGLf_faVruP_rNelqHwwVwBm02KUVA-CtSHtHszfRJ0VNMA3-bCw6BKS6-FbSvFAoucg4Vi4_S8_bJLGWyIeTqVHLvZlNwbN-brgWV2tpJRzeNNuIG8LWl_Nb4DI9dnF5ndP/s260/ranker-who-lives-a-second-time.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Game",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 237,
+          "u": "?ch=237",
+          "d": "2026-11-06",
+          "images": 73
+        },
+        {
+          "n": 238,
+          "u": "?ch=238",
+          "d": "2026-11-20",
+          "images": 65
+        },
+        {
+          "n": 239,
+          "u": "?ch=239",
+          "d": "2026-12-11",
+          "images": 66
+        }
+      ],
+      "latest": {
+        "n": 239,
+        "u": "?ch=239",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T08:22:44+07:00",
+      "total": 239
     }
   ]
 }
