@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1432,
+  "total": 1433,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59762,6 +59762,50 @@
       "upd": "2026-12-22",
       "ts": "2026-12-23T12:39:45+07:00",
       "total": 174
+    },
+    {
+      "title": "Jinsei Gyakuten Uwaki Sare, Enzai o Kiserareta Ore ga, Gakuen Ichi no Bishoujo ni Natsukareru",
+      "link": "https://www.okomikyaki.top/2026/12/jinsei-gyakuten-uwaki-sare-enzai-o-kiserareta-ore-ga-gakuen-ichi-no-bishoujo-ni-natsukareru.html",
+      "slug": "jinsei-gyakuten-uwaki-sare-enzai-o-kiserareta-ore-ga-gakuen-ichi-no-bishoujo-ni-natsukareru",
+      "date": "2026-12-23",
+      "img": "https://lh3.googleusercontent.com/-h3v2FkXGN6c/aytjp0quaTI/AAAAAAAADIM/KGRBMctv-McYEpHtTfN-jLL0CdN2I4Y0QCK4BGAsYHQ/s260/jinsei-gyakuten-uwaki-sare-enzai-o-kiserareta-ore-ga-gakuen-ichi-no-bishoujo-ni-natsukareru.jpg",
+      "labels": [
+        "Drama",
+        "Psychological",
+        "Romance",
+        "School Life",
+        "Manga"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 12.2,
+          "u": "?ch=12.2",
+          "d": "2026-10-23",
+          "images": 20
+        },
+        {
+          "n": 13.1,
+          "u": "?ch=13.1",
+          "d": "2026-11-20",
+          "images": 18
+        },
+        {
+          "n": 13.2,
+          "u": "?ch=13.2",
+          "d": "2026-12-11",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 13.2,
+        "u": "?ch=13.2",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T13:03:52+07:00",
+      "total": 23
     }
   ]
 }
