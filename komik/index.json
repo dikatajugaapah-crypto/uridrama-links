@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1435,
+  "total": 1436,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59898,6 +59898,47 @@
       "upd": "2026-01-10",
       "ts": "2026-12-23T13:20:26+07:00",
       "total": 4
+    },
+    {
+      "title": "Necromancer: Becoming A God Starting With Skeleton Clone",
+      "link": "https://www.okomikyaki.top/2026/12/necromancer-becoming-a-god-starting-with-skeleton-clone.html",
+      "slug": "necromancer-becoming-a-god-starting-with-skeleton-clone",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXCh1EOsDUrF0N6f44bE3l-bzgEWsJE3lFSSVU5w4_AaOGmEmU-OWeg_q9wJ9TWqVBycNEdpslyTC5ybGVAy9ioUyqDaV8DYU177lBOMAYSWlOc3HcqgdwwUqgFE_ILHOfCReRH5vDiZkmM3iaqZQmj8ANDowF4p-yDLB3IfEQXzra8p1JqycCjCtrZVs/s260/necromancer-becoming-a-god-starting-with-skeleton-clone.jpg",
+      "labels": [
+        "Action",
+        "Manhua"
+      ],
+      "rate": "15+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 32,
+          "u": "?ch=32",
+          "d": "2026-12-04",
+          "images": 34
+        },
+        {
+          "n": 33,
+          "u": "?ch=33",
+          "d": "2026-12-11",
+          "images": 33
+        },
+        {
+          "n": 34,
+          "u": "?ch=34",
+          "d": "2026-12-18",
+          "images": 37
+        }
+      ],
+      "latest": {
+        "n": 34,
+        "u": "?ch=34",
+        "d": "2026-12-18"
+      },
+      "upd": "2026-12-18",
+      "ts": "2026-12-23T13:25:15+07:00",
+      "total": 34
     }
   ]
 }
