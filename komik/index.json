@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1401,
+  "total": 1402,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -58407,6 +58407,50 @@
       "upd": "2026-12-18",
       "ts": "2026-12-23T08:41:28+07:00",
       "total": 292
+    },
+    {
+      "title": "Moto Tansakusha no Ojii-chan: Mago ni Segamarete Dungeon Haishin o Hajimeta njaga, Nazeka Bazuriotta wai",
+      "link": "https://www.okomikyaki.top/2026/12/moto-tansakusha-no-ojii-chan-mago-ni.html",
+      "slug": "moto-tansakusha-no-ojii-chan-mago-ni-segamarete-dungeon-haishin-o-hajimeta-njaga-nazeka-bazuriotta-wai",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg28tmh9Cw5_OXaaosogDpManSOAngXtA92D0cCoO5WhueHJAubCYz0Jd-kMQz8l1ffEEPu0lXlWQglHuuvviBl_iwixqmEMFg-_ag_L1d2zwSfFIukBUz5P6Bd7nBTTKFrbLxs-jrBz90IlCP7VABbIrM_xCOJ78Lbcl2SKdMr5SXw0bFkpZefOL1DpMXl/s260/moto-tansakusha-no-ojii-chan-mago-ni-segamarete-dungeon-haishin-o-hajimeta-njaga-nazeka-bazuriotta-wai.jpg",
+      "labels": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 13.1,
+          "u": "?ch=13.1",
+          "d": "2026-10-25",
+          "images": 35
+        },
+        {
+          "n": 13.2,
+          "u": "?ch=13.2",
+          "d": "2026-11-13",
+          "images": 28
+        },
+        {
+          "n": 14.1,
+          "u": "?ch=14.1",
+          "d": "2026-12-11",
+          "images": 16
+        }
+      ],
+      "latest": {
+        "n": 14.1,
+        "u": "?ch=14.1",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T08:46:44+07:00",
+      "total": 18
     }
   ]
 }
