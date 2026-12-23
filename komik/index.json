@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1425,
+  "total": 1426,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59449,6 +59449,52 @@
       "upd": "2026-12-21",
       "ts": "2026-12-23T11:44:21+07:00",
       "total": 67
+    },
+    {
+      "title": "Tantei wa Mou, Shindeiru",
+      "link": "https://www.okomikyaki.top/2026/12/tantei-wa-mou-shindeiru.html",
+      "slug": "tantei-wa-mou-shindeiru",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiq5aHI1xQPF-406pYZjphlV7gT5UP5CccEw1WoyFeYKPxLzeGiUMDl15YROxythwrUNVAt4i3-wpzvQjSGwV15-tbrx037nUcFWsS7mABd2kNX44wuFHlm5smOm1bsGsxeShSyIg28307VUBHwm5RQ1QjnSatIAn3hJOZYlA93FZRD2-fGIrwxpVjjqHL0/s260/tantei-wa-mou-shindeiru.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Romance",
+        "School Life",
+        "Seinen",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-11-27",
+          "images": 32
+        },
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-12-04",
+          "images": 37
+        },
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-12-11",
+          "images": 42
+        }
+      ],
+      "latest": {
+        "n": 11,
+        "u": "?ch=11",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T11:49:04+07:00",
+      "total": 11
     }
   ]
 }
