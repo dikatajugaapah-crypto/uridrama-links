@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1396,
+  "total": 1397,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -58177,6 +58177,53 @@
       "upd": "2026-12-17",
       "ts": "2026-12-23T08:09:07+07:00",
       "total": 16
+    },
+    {
+      "title": "Supreme Curse Master",
+      "link": "https://www.okomikyaki.top/2026/12/supreme-curse-master.html",
+      "slug": "supreme-curse-master",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5rlWpvX7jNuIr9V1VbZ-tJdiDLti6lm2509KBsPP-kD2GcZxC3kVFWYtjeuDAtlvVX_W-f2qFJemwOAjbxMvvKjamUs_bc3NjvMprZwHMk1U73hZys-JM1azdKJ4a9kdt9sGRJcfUsge9Iv8eXS7s4rwRVudaHrM8zA1Jl-HYV64WnntUrV65lqDYnaht/s260/supreme-curse-master.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Magic",
+        "Martial Arts",
+        "Supernatural",
+        "Manhua"
+      ],
+      "rate": "13+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 95,
+          "u": "?ch=95",
+          "d": "2026-11-28",
+          "images": 50
+        },
+        {
+          "n": 96,
+          "u": "?ch=96",
+          "d": "2026-12-04",
+          "images": 43
+        },
+        {
+          "n": 97,
+          "u": "?ch=97",
+          "d": "2026-12-11",
+          "images": 44
+        }
+      ],
+      "latest": {
+        "n": 97,
+        "u": "?ch=97",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T08:16:02+07:00",
+      "total": 97
     }
   ]
 }
