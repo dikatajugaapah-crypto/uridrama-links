@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1437,
+  "total": 1438,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59984,6 +59984,49 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T13:31:05+07:00",
       "total": 4
+    },
+    {
+      "title": "Ochinai Yogore wo Boku wa Nanto Yobeba Yokatta noka",
+      "link": "https://www.okomikyaki.top/2026/12/ochinai-yogore-wo-boku-wa-nanto-yobeba-yokatta-noka.html",
+      "slug": "ochinai-yogore-wo-boku-wa-nanto-yobeba-yokatta-noka",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZ1ma9t2wDCo9PP_5hZeC_1IKpY7IY9RI4RNWL00DnCZlezdDXT9cBjbf874Hz9cVjjv0MGKuy8Gy0yBI0tWlQyVaGfpQMIZR3PQMk1EUNg8IyxjHQMAK_jAEdFDC5vuX5n52RR75mjLzUOhiYWpP6LY8e-U44vnv4EaeDmttbguG3TPULqFHbt04H6gFG/s260/ochinai-yogore-wo-boku-wa-nanto-yobeba-yokatta-noka.jpg",
+      "labels": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-10-29",
+          "images": 30
+        },
+        {
+          "n": 22,
+          "u": "?ch=22",
+          "d": "2026-11-13",
+          "images": 6
+        },
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-12-11",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": 23,
+        "u": "?ch=23",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T13:40:16+07:00",
+      "total": 23
     }
   ]
 }
