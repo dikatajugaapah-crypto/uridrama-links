@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1405,
+  "total": 1406,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -58581,6 +58581,50 @@
       "upd": "2026-12-18",
       "ts": "2026-12-23T09:04:17+07:00",
       "total": 48
+    },
+    {
+      "title": "The Joseon Prince Who Went to America and Never Returned",
+      "link": "https://www.okomikyaki.top/2026/12/the-joseon-prince-who-went-to-america-and-never-returned.html",
+      "slug": "the-joseon-prince-who-went-to-america-and-never-returned",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSb_ZcWexX7HvV6puQ7PhW8gr-q-eqa3MuIp895oEwH6TrT0OPOrvfTt0Lv8n4sRYjd3qTQuoLtfbPuZYhNTOLHyLzhED4PcumuzwybW4Ft8bzOE7dWVHhxZQjMD8Rj5jw2H7IPsIzBHcjYFaditI75MYXCV2puSuHpsKKrr-cp9HOF0VYD3F3nVs0n3Ol/s260/the-joseon-prince-who-went-to-america-and-never-returned.jpg",
+      "labels": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 85,
+          "u": "?ch=85",
+          "d": "2026-12-05",
+          "images": 56
+        },
+        {
+          "n": 86,
+          "u": "?ch=86",
+          "d": "2026-12-11",
+          "images": 89
+        },
+        {
+          "n": 87,
+          "u": "?ch=87",
+          "d": "2026-12-18",
+          "images": 89
+        }
+      ],
+      "latest": {
+        "n": 87,
+        "u": "?ch=87",
+        "d": "2026-12-18"
+      },
+      "upd": "2026-12-18",
+      "ts": "2026-12-23T09:10:27+07:00",
+      "total": 87
     }
   ]
 }
