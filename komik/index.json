@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1409,
+  "total": 1410,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -58763,6 +58763,39 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T09:34:53+07:00",
       "total": 129
+    },
+    {
+      "title": "Mikazuki no Kuni: Ottoman Senya Ichiya",
+      "link": "https://www.okomikyaki.top/2026/12/mikazuki-no-kuni-ottoman-senya-ichiya.html",
+      "slug": "mikazuki-no-kuni-ottoman-senya-ichiya",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZoAiAt4UKBhR_Tldih3lL2-WiNv-T9_taI-GBY-MS2W92KKlb3F6ZtdCWy87UzpL42kDKpdiv2eDhetDfGyQH-ItqAdqC5zCh3ECWt2w9OCAIEcBOwOt4xddZTglGPPtYfXbUBB7lI5cfinBu61sexysr025Ey4J4tPd0yDnwFCShgcXGsvi7XmRqmJLU/s260/mikazuki-no-kuni-ottoman-senya-ichiya.jpg",
+      "labels": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Seinen",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-12-11",
+          "images": 56
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T09:41:37+07:00",
+      "total": 1
     }
   ]
 }
