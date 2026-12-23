@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1419,
+  "total": 1420,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59181,6 +59181,52 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T11:02:55+07:00",
       "total": 98
+    },
+    {
+      "title": "Zombie Apocalypse 82-08",
+      "link": "https://www.okomikyaki.top/2026/12/zombie-apocalypse-82-08.html",
+      "slug": "zombie-apocalypse-82-08",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2XA_XbBnby5m0JKpUiLXltQLZl8l23M4rSF2WoxavK86uOoGg6LNzcUdvYAHcjPES1Mf8kCISRBaUKxcoYTaOU00vPEhITG2fLspEBXMxDnK25GWhXHui90_B6MAcpElfG3eTMU5xYk6dsagQaE6r9MjxFvzJ5eQz9lKBrzOCWsy_9NXsuUvQ3Pki25xr/s260/zombie-apocalypse-82-08.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Mature",
+        "Seinen",
+        "Supernatural",
+        "Manhwa"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 132,
+          "u": "?ch=132",
+          "d": "2026-11-25",
+          "images": 126
+        },
+        {
+          "n": 133,
+          "u": "?ch=133",
+          "d": "2026-12-03",
+          "images": 132
+        },
+        {
+          "n": 134,
+          "u": "?ch=134",
+          "d": "2026-12-11",
+          "images": 115
+        }
+      ],
+      "latest": {
+        "n": 134,
+        "u": "?ch=134",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T11:11:25+07:00",
+      "total": 134
     }
   ]
 }
