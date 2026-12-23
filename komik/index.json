@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1423,
+  "total": 1424,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59363,6 +59363,47 @@
       "upd": "2026-12-18",
       "ts": "2026-12-23T11:33:29+07:00",
       "total": 137
+    },
+    {
+      "title": "The Third Prince Of The Fallen Kingdom has Regressed",
+      "link": "https://www.okomikyaki.top/2026/12/the-third-prince-of-the-fallen-kingdom-has-regressed.html",
+      "slug": "the-third-prince-of-the-fallen-kingdom-has-regressed",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiU2l5-2-_vEno3AUCBdiHn6kPSscds7YT0hALPZp5ZigXvuVXLnWToDYJQJ1k4gbZITLEyE2wT-vS4rqO7ixjmz0esYahof6BqbqKlglstccVem5n9XbV3fVfisLD6lo1SIyJohQMNdob62ggGL6IXe71q-zI862UoveJPmzwOcVZ4Ja8o7Bcj69fBEyHJ/s260/the-third-prince-of-the-fallen-kingdom-has-regressed.jpg",
+      "labels": [
+        "Action",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 84,
+          "u": "?ch=84",
+          "d": "2026-12-04",
+          "images": 83
+        },
+        {
+          "n": 85,
+          "u": "?ch=85",
+          "d": "2026-12-11",
+          "images": 82
+        },
+        {
+          "n": 86,
+          "u": "?ch=86",
+          "d": "2026-12-17",
+          "images": 73
+        }
+      ],
+      "latest": {
+        "n": 86,
+        "u": "?ch=86",
+        "d": "2026-12-17"
+      },
+      "upd": "2026-12-17",
+      "ts": "2026-12-23T11:39:00+07:00",
+      "total": 86
     }
   ]
 }
