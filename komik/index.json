@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1421,
+  "total": 1422,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59270,6 +59270,50 @@
       "upd": "2026-12-19",
       "ts": "2026-12-23T11:18:58+07:00",
       "total": 60
+    },
+    {
+      "title": "The Demon King Overrun by Heroes",
+      "link": "https://www.okomikyaki.top/2026/12/the-demon-king-overrun-by-heroes.html",
+      "slug": "the-demon-king-overrun-by-heroes",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3wEuaBEvF6-DUVIKicLLDV25U06A9sZkz3795FxoCtiT5D7wCRADTcjTmAiXktLZ43n_UDN1foQ5-K_A23DOz8ja9lFrxQIdQS4GfPHIQRe4qHhkAE6bliTqfQPFmVjdX7q7gKliZmMChdhtHng6F4clVmlw89rAbfNOkEIufKXH54yCNItldKTxAIqyP/s260/the-demon-king-overrun-by-heroes.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Regression",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 59,
+          "u": "?ch=59",
+          "d": "2026-12-04",
+          "images": 109
+        },
+        {
+          "n": 60,
+          "u": "?ch=60",
+          "d": "2026-12-11",
+          "images": 114
+        },
+        {
+          "n": 61,
+          "u": "?ch=61",
+          "d": "2026-12-18",
+          "images": 104
+        }
+      ],
+      "latest": {
+        "n": 61,
+        "u": "?ch=61",
+        "d": "2026-12-18"
+      },
+      "upd": "2026-12-18",
+      "ts": "2026-12-23T11:24:43+07:00",
+      "total": 61
     }
   ]
 }
