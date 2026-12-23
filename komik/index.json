@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1444,
+  "total": 1445,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60302,6 +60302,49 @@
       "upd": "2026-12-20",
       "ts": "2026-12-23T14:51:12+07:00",
       "total": 80
+    },
+    {
+      "title": "The Knight King Who Returned with a God",
+      "link": "https://www.okomikyaki.top/2026/12/the-knight-king-who-returned-with-a-god.html",
+      "slug": "the-knight-king-who-returned-with-a-god",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYd5BhxosojfcinC5T1umhEyNo1eAenEt2r1XlvtYzNksV49sFSaVYFgekLmwlc5eQE_AClePGK2QIc_h9jy4VUaV5pv8o_5FTcM9uzJcaKn6GAjO1HhfbhD0mnodKRfon2cfAHGnBb9V4y8LJRHR1qOoMp7Ho5xay0Nd29LTxpnhX_gkCj7ErHOMl95ZI/s260/the-knight-king-who-returned-with-a-god.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 186,
+          "u": "?ch=186",
+          "d": "2026-10-19",
+          "images": 157
+        },
+        {
+          "n": 187,
+          "u": "?ch=187",
+          "d": "2026-12-11",
+          "images": 84
+        },
+        {
+          "n": 188,
+          "u": "?ch=188",
+          "d": "2026-12-17",
+          "images": 90
+        }
+      ],
+      "latest": {
+        "n": 188,
+        "u": "?ch=188",
+        "d": "2026-12-17"
+      },
+      "upd": "2026-12-17",
+      "ts": "2026-12-23T15:00:08+07:00",
+      "total": 188
     }
   ]
 }
