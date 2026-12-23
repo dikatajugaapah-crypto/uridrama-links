@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1416,
+  "total": 1417,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59047,6 +59047,50 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T10:40:27+07:00",
       "total": 1
+    },
+    {
+      "title": "Saving the Male Lead’s Brother Before His Time Runs Out",
+      "link": "https://www.okomikyaki.top/2026/12/saving-the-male-leads-brother-before-his-time-runs-out.html",
+      "slug": "saving-the-male-leads-brother-before-his-time-runs-out",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbsN2YLHyGdn0MTGlg5SGGZfM9YFFJitnM0AA-OPbD4t4pswmsERKADCv1UlHqV9s9BGskgZQev3JoVD56PTOp66TtHw1EE8hCPkF7pzGxOXNZ2z11XO5pKoIuP5UOLmuTy-ukCvgdw0q8vha2NJcOeft-qUqM1QO1aRt3ljQNoslnfzdNIMvl9QVvsV6c/s260/saving-the-male-leads-brother-before-his-time-runs-out.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Shoujo",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-12-11",
+          "images": 65
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-12-18",
+          "images": 59
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-12-18",
+          "images": 68
+        }
+      ],
+      "latest": {
+        "n": 7,
+        "u": "?ch=7",
+        "d": "2026-12-18"
+      },
+      "upd": "2026-12-18",
+      "ts": "2026-12-23T10:46:24+07:00",
+      "total": 7
     }
   ]
 }
