@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1436,
+  "total": 1437,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59939,6 +59939,51 @@
       "upd": "2026-12-18",
       "ts": "2026-12-23T13:25:15+07:00",
       "total": 34
+    },
+    {
+      "title": "Dungeon Ni Sunde ita Ossan, Saikyou Haishin-sha Ni Naru: Shokugyou tekisei “thief SSS” No Sei De Tsuihou sareta Ore, Musou Suru Tokoro ga Yatara Bazutte Densetsu Ni Naru",
+      "link": "https://www.okomikyaki.top/2026/12/dungeon-ni-sunde-ita-ossan-saikyou-haishin-sha-ni-naru-shokugyou-tekisei-thief-sss-no-sei-de-tsuihou-sareta-ore-musou-suru-tokoro-ga-yatara-bazutte-densetsu-ni-naru.html",
+      "slug": "dungeon-ni-sunde-ita-ossan-saikyou-haishin-sha-ni-naru-shokugyou-tekisei-thief-sss-no-sei-de-tsuihou-sareta-ore-musou-suru-tokoro-ga-yatara-bazutte-densetsu-ni-naru",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWiASnP69hs44MC3393jqmigq6wb7mjKbATtG-lVbl5BX3BqEQo2Bew37spf5K8ukOtXfv7hbbAU8tVxZSZ4-m7vLxy4R8gKahyphenhyphen3gfJN2srMZYVd4SAScsIoqz4ldaxiEgziVjGckYOkPArzY0S7SGs89AP6WwLtslFnAqb81qyOFJlqR6hQRr0JCKC_EG/s260/dungeon-ni-sunde-ita-ossan-saikyou-haishin-sha-ni-naru-shokugyou-tekisei-thief-sss-no-sei-de-tsuihou-sareta-ore-musou-suru-tokoro-ga-yatara-bazutte-densetsu-ni-naru.jpg",
+      "labels": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Shounen",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-10-20",
+          "images": 32
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-11-16",
+          "images": 37
+        },
+        {
+          "n": 4,
+          "u": "?ch=4",
+          "d": "2026-12-11",
+          "images": 34
+        }
+      ],
+      "latest": {
+        "n": 4,
+        "u": "?ch=4",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T13:31:05+07:00",
+      "total": 4
     }
   ]
 }
