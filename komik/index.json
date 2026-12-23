@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1440,
+  "total": 1441,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60124,6 +60124,50 @@
       "upd": "2026-12-20",
       "ts": "2026-12-23T14:00:43+07:00",
       "total": 182
+    },
+    {
+      "title": "Return of the Sword God-Rank Civil Servant",
+      "link": "https://www.okomikyaki.top/2026/12/return-of-the-sword-god-rank-civil-servant.html",
+      "slug": "return-of-the-sword-god-rank-civil-servant",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaNrZTBBAZuvlf4cOIo80PLINm7wSrkFd2OudlBTvUc2rh9TVGLzxAMPjpy8-_0-94F3zZEQocs-B6v7DxIOqUl1dTP-2eUs2puuDjskOQUSzacaOGoMf9uAxpPVnAaOkRDsAFUrp0mVey86yzp4T0CtcZkomeHBIo1tqxdpjeOkkU7exz62F-jrvSIVt4/s260/return-of-the-sword-god-rank-civil-servant.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 98,
+          "u": "?ch=98",
+          "d": "2026-12-07",
+          "images": 80
+        },
+        {
+          "n": 99,
+          "u": "?ch=99",
+          "d": "2026-12-10",
+          "images": 119
+        },
+        {
+          "n": 100,
+          "u": "?ch=100",
+          "d": "2026-12-20",
+          "images": 108
+        }
+      ],
+      "latest": {
+        "n": 100,
+        "u": "?ch=100",
+        "d": "2026-12-20"
+      },
+      "upd": "2026-12-20",
+      "ts": "2026-12-23T14:07:20+07:00",
+      "total": 100
     }
   ]
 }
