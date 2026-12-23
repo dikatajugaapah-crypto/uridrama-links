@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1427,
+  "total": 1428,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -59539,6 +59539,52 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T11:54:49+07:00",
       "total": 71
+    },
+    {
+      "title": "Psyren",
+      "link": "https://www.okomikyaki.top/2026/12/psyren.html",
+      "slug": "psyren",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAexwoY5gtUZEx79z9FbRy5pOtXumUv92P4FYfqqTG4qJ__3YvKPML_3FprWaT7MVM86sZQZsGQ7GnN6k7RZTDr6-oFAMnyF5JnJ6P-XX2VEWxcB-0tKiM44Y0eiHNjR5qo6vOv1S9hkEkH4dU4T8U1EDuywG421IkxnFRw-Dydnhqrcs5_ZKBQwFtZcvf/s260/psyren.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Psychological",
+        "Supernatural",
+        "Supranatural",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 65,
+          "u": "?ch=65",
+          "d": "2026-12-06",
+          "images": 20
+        },
+        {
+          "n": 66,
+          "u": "?ch=66",
+          "d": "2026-12-11",
+          "images": 22
+        },
+        {
+          "n": 67,
+          "u": "?ch=67",
+          "d": "2026-12-20",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": 67,
+        "u": "?ch=67",
+        "d": "2026-12-20"
+      },
+      "upd": "2026-12-20",
+      "ts": "2026-12-23T12:03:54+07:00",
+      "total": 67
     }
   ]
 }
