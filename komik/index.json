@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1413,
+  "total": 1414,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -58926,6 +58926,50 @@
       "upd": "2026-12-17",
       "ts": "2026-12-23T10:21:25+07:00",
       "total": 31
+    },
+    {
+      "title": "Arigatou Cheat! Tonzura Youjo wa My Pace ni Isekai o Tannou Suru koto ni shimashita",
+      "link": "https://www.okomikyaki.top/2026/12/arigatou-cheat-tonzura-youjo-wa-my-pace-ni-isekai-o-tannou-suru-koto-ni-shimashita.html",
+      "slug": "arigatou-cheat-tonzura-youjo-wa-my-pace-ni-isekai-o-tannou-suru-koto-ni-shimashita",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVCByzt11fxLKro0Mo8UWv4ryFKUGcvOUO7jisn4M-Exhq2je7NbOJ_vSMug-TugpRlBzQDhOePGdp8EkNiHaaj_jFKunQpFeWSwadRoh9w94KOgLIo885HYHF-UjcH_dr_Q6tKS8k-EJOf60sWMAyD4Y8nDkiBnw3dWyAlqJ8zeAlp_YCb7Ec3M59AsdA/s260/arigatou-cheat-tonzura-youjo-wa-my-pace-ni-isekai-o-tannou-suru-koto-ni-shimashita.jpg",
+      "labels": [
+        "Animals",
+        "Fantasy",
+        "Isekai",
+        "Reincarnation",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-12-11",
+          "images": 24
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-12-18",
+          "images": 27
+        },
+        {
+          "n": 4,
+          "u": "?ch=4",
+          "d": "2026-12-18",
+          "images": 26
+        }
+      ],
+      "latest": {
+        "n": 4,
+        "u": "?ch=4",
+        "d": "2026-12-18"
+      },
+      "upd": "2026-12-18",
+      "ts": "2026-12-23T10:27:02+07:00",
+      "total": 4
     }
   ]
 }
