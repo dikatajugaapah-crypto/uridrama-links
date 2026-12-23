@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1439,
+  "total": 1440,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60076,6 +60076,54 @@
       "upd": "2026-12-18",
       "ts": "2026-12-23T13:50:07+07:00",
       "total": 43
+    },
+    {
+      "title": "Scoring the Sacred Body of the Ancients from the Get-go",
+      "link": "https://www.okomikyaki.top/2026/12/scoring-the-sacred-body-of-the-ancients-from-the-get-go.html",
+      "slug": "scoring-the-sacred-body-of-the-ancients-from-the-get-go",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjboID7qzw2rd6ZwW2cCpbR7tdCbPUigiJBt7kyU_c24e77MXfb2WKfFt7GwG7kfc9dE5LeixgYGN3B2Zx4L812hhLIDvkYHLc9oIMWlMnrvmNHzvUdnh4Bf8DG1TAGF-018rxddABpXcgZAnyMyzTxstaEJ-JVfkQz22AioErzHKpCxERvS-hX7mZjbms/s260/scoring-the-sacred-body-of-the-ancients-from-the-get-go.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Harem",
+        "Martial Arts",
+        "Shounen",
+        "Supernatural",
+        "Manhua"
+      ],
+      "rate": "13+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 180,
+          "u": "?ch=180",
+          "d": "2026-12-03",
+          "images": 60
+        },
+        {
+          "n": 181,
+          "u": "?ch=181",
+          "d": "2026-12-10",
+          "images": 76
+        },
+        {
+          "n": 182,
+          "u": "?ch=182",
+          "d": "2026-12-20",
+          "images": 67
+        }
+      ],
+      "latest": {
+        "n": 182,
+        "u": "?ch=182",
+        "d": "2026-12-20"
+      },
+      "upd": "2026-12-20",
+      "ts": "2026-12-23T14:00:43+07:00",
+      "total": 182
     }
   ]
 }
