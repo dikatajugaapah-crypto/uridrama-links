@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1411,
+  "total": 1412,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -58839,6 +58839,50 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T09:49:38+07:00",
       "total": 24
+    },
+    {
+      "title": "Watashi, Kumo na Monster wo Tame Shitanode, Spider Silk de Saiho wo Ganbarimasu!",
+      "link": "https://www.okomikyaki.top/2026/12/watashi-kumo-na-monster-wo-tame-shitanode-spider-silk-de-saiho-wo-ganbarimasu.html",
+      "slug": "watashi-kumo-na-monster-wo-tame-shitanode-spider-silk-de-saiho-wo-ganbarimasu",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBxB_IJDmx07qATq8GhaGv038g7Jbd9coEok1gdnFD8jbLK1qY8-x2P66Nz7euVA_ojE1iizoaVmK1S2lK_Hc20A0KAHJ7aIevhnSyaKNoA2da75wAXGIoFYsIpNE9UgHihRKzgVJ2wKkruEfCvrnLN0c3q9V3r1mpoqyo76p9MqrGI0xKAFi6Y4QFhi0f/s260/watashi-kumo-na-monster-wo-tame-shitanode-spider-silk-de-saiho-wo-ganbarimasu.jpg",
+      "labels": [
+        "Adventure",
+        "Fantasy",
+        "Shounen",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-12-11",
+          "images": 30
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-12-11",
+          "images": 34
+        },
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-12-11",
+          "images": 33
+        }
+      ],
+      "latest": {
+        "n": 13,
+        "u": "?ch=13",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-23T10:16:04+07:00",
+      "total": 13
     }
   ]
 }
