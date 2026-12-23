@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1399,
+  "total": 1400,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -58311,6 +58311,52 @@
       "upd": "2026-12-11",
       "ts": "2026-12-23T08:27:47+07:00",
       "total": 107
+    },
+    {
+      "title": "Trash of the Count’s Family",
+      "link": "https://www.okomikyaki.top/2026/12/trash-of-the-counts-family.html",
+      "slug": "trash-of-the-counts-family",
+      "date": "2026-12-23",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqcn6d1WTVr_GmRvxGtWtLyA3ATgHwOlZeADwbvuqz1aPHN7EHOWeNUGohjvQcGnesezPyFfDiF-vOKlplZp8AlJYZ_DXIeO_NzKgnNuelTyfZGg-abaEaI-OmLOhyv5l223ZC4DbtCEO-vJ8Kw6u8IwWCCn5EAmqH3x1A7AGg-ZLXvQQZl6S3v789UNne/s260/trash-of-the-counts-family.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Seinen",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 184,
+          "u": "?ch=184",
+          "d": "2026-08-06",
+          "images": 31
+        },
+        {
+          "n": 186,
+          "u": "?ch=186",
+          "d": "2026-08-27",
+          "images": 28
+        },
+        {
+          "n": 186.2,
+          "u": "?ch=186.2",
+          "d": "2026-08-27",
+          "images": 91
+        }
+      ],
+      "latest": {
+        "n": 186.2,
+        "u": "?ch=186.2",
+        "d": "2026-08-27"
+      },
+      "upd": "2026-08-27",
+      "ts": "2026-12-23T08:33:42+07:00",
+      "total": 185
     }
   ]
 }
