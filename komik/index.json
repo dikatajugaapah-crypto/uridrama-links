@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1445,
+  "total": 1446,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60397,6 +60397,50 @@
       "upd": "2026-12-17",
       "ts": "2026-12-23T15:00:08+07:00",
       "total": 188
+    },
+    {
+      "title": "Inkyā no ore ga sekigae de S-kyū bishoujo ni kakomaretara himitsu no kankei ga hajimatta",
+      "link": "https://www.okomikyaki.top/2026/12/inkya-no-ore-ga-sekigae-de-s-kyu-bishoujo-ni-kakomaretara-himitsu-no-kankei-ga-hajimatta.html",
+      "slug": "inkya-no-ore-ga-sekigae-de-s-kyu-bishoujo-ni-kakomaretara-himitsu-no-kankei-ga-hajimatta",
+      "date": "2026-12-24",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi788gU4ARHnCkfP4cUM8a57fnWEkqukGO8TtiZSenaR5kgRKN6VbNzeafXZ9s-bvjkVMB9LK7V-VMX5flLulHVxHNqBp5mIMs89eRAUIbYMMZiWOkvmi_UnhDHGKvnpueq3KGuj9J4_kiIlG7RjxGJ906sgYMTrVfyY5y7c0xk9NXRdCpvzl0fLYRivJf7/s260/inkya-no-ore-ga-sekigae-de-s-kyu-bishoujo-ni-kakomaretara-himitsu-no-kankei-ga-hajimatta.jpg",
+      "labels": [
+        "Comedy",
+        "Romance",
+        "School Life",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 18,
+          "u": "?ch=18",
+          "d": "2026-04-17",
+          "images": 41
+        },
+        {
+          "n": 19,
+          "u": "?ch=19",
+          "d": "2026-05-01",
+          "images": 40
+        },
+        {
+          "n": 20,
+          "u": "?ch=20",
+          "d": "2026-12-11",
+          "images": 42
+        }
+      ],
+      "latest": {
+        "n": 20,
+        "u": "?ch=20",
+        "d": "2026-12-11"
+      },
+      "upd": "2026-12-11",
+      "ts": "2026-12-24T08:06:05+07:00",
+      "total": 20
     }
   ]
 }
