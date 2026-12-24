@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1451,
+  "total": 1452,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60660,6 +60660,49 @@
       "upd": "2026-12-10",
       "ts": "2026-12-24T08:58:26+07:00",
       "total": 22
+    },
+    {
+      "title": "S-Class Boukensha ga Ayumu Michi ~Tsuihou Sareta Shounen wa Shin no Nouryoku “Buki Master” de Sekai Saikyou ni Itaru~",
+      "link": "https://www.okomikyaki.top/2026/12/s-class-boukensha-ga-ayumu-michi-tsuihou-sareta-shounen-wa-shin-no-nouryoku-buki-master-de-sekai-saikyou-ni-itaru.html",
+      "slug": "s-class-boukensha-ga-ayumu-michi-tsuihou-sareta-shounen-wa-shin-no-nouryoku-buki-master-de-sekai-saikyou-ni-itaru",
+      "date": "2026-12-24",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpdSYZaPpYpEv3knHR5yJ70VvX3qJVbNyWGEAmuhKe1Wri9a0b6C1QMj0LlRNwQoVpYKN0zi8Qf8eyj07H9mB_D-cgFs8S_1TOe_N5UavyKBo0PRmodu1XYVMmjKAjBWRV7MjuIqRmGExKxfazZA3cSN6s1q-33evMudJ15SmdIGZhf_6yJmzalip2oxF1/s260/s-class-boukensha-ga-ayumu-michi-tsuihou-sareta-shounen-wa-shin-no-nouryoku-buki-master-de-sekai-saikyou-ni-itaru.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Manga"
+      ],
+      "rate": "10+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 16,
+          "u": "?ch=16",
+          "d": "2026-08-19",
+          "images": 31
+        },
+        {
+          "n": 17,
+          "u": "?ch=17",
+          "d": "2026-09-03",
+          "images": 36
+        },
+        {
+          "n": 18,
+          "u": "?ch=18",
+          "d": "2026-12-10",
+          "images": 33
+        }
+      ],
+      "latest": {
+        "n": 18,
+        "u": "?ch=18",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-10",
+      "ts": "2026-12-24T09:07:00+07:00",
+      "total": 18
     }
   ]
 }
