@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1450,
+  "total": 1451,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60616,6 +60616,50 @@
       "upd": "2026-12-17",
       "ts": "2026-12-24T08:50:45+07:00",
       "total": 178
+    },
+    {
+      "title": "Mandragora tte Baretara Toubatsu desu ka?: Hana no Majo no Hohoemi wa Kanchigai no Tane o Maku",
+      "link": "https://www.okomikyaki.top/2026/12/mandragora-tte-baretara-toubatsu-desu-ka-hana-no-majo-no-hohoemi-wa-kanchigai-no-tane-o-maku.html",
+      "slug": "mandragora-tte-baretara-toubatsu-desu-ka-hana-no-majo-no-hohoemi-wa-kanchigai-no-tane-o-maku",
+      "date": "2026-12-24",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMpGKBpl7moma6e_kp-IIju7vjQEm9r9KUJEvoqgs7oy0-8gLNKYZBViO80xphHCoqu7VxLLY1njpQ1pAk7tNyux__zRdKNUCamY3sE-_ZjOO2XdvAAfoRMQZvWCnWHtV79WfNm3GIPyfnLcd3JOmCiKrkn-RKuSx1sWNo6GtpUYN49yIpEt7oKB0gdNvb/s260/mandragora-tte-baretara-toubatsu-desu-ka-hana-no-majo-no-hohoemi-wa-kanchigai-no-tane-o-maku.jpg",
+      "labels": [
+        "Comedy",
+        "Fantasy",
+        "Shoujo",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "10+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 11.1,
+          "u": "?ch=11.1",
+          "d": "2026-05-14",
+          "images": 25
+        },
+        {
+          "n": 11.2,
+          "u": "?ch=11.2",
+          "d": "2026-05-20",
+          "images": 21
+        },
+        {
+          "n": 12.1,
+          "u": "?ch=12.1",
+          "d": "2026-12-10",
+          "images": 22
+        }
+      ],
+      "latest": {
+        "n": 12.1,
+        "u": "?ch=12.1",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-10",
+      "ts": "2026-12-24T08:58:26+07:00",
+      "total": 22
     }
   ]
 }
