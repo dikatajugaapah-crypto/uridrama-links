@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1447,
+  "total": 1448,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60482,6 +60482,50 @@
       "upd": "2026-12-17",
       "ts": "2026-12-24T08:30:29+07:00",
       "total": 241
+    },
+    {
+      "title": "Prosecutor Kim Seojin",
+      "link": "https://www.okomikyaki.top/2026/12/prosecutor-kim-seojin.html",
+      "slug": "prosecutor-kim-seojin",
+      "date": "2026-12-24",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijHx1_u2SIepYasm63xh5qb5GITwMDDwwWi2zYN-hkgW_lnYXWSW6Dxa1iV6CMuzm5u00x8q13EZVhYOxJtyqMDs2rDkv4DjLdVOhlw7zn1nKFucVlvGkHKQunIt1e9jRRrb3OtJQULxRd9fHvorzEsYCsrsFUBL2W4wu9YVmJ5k7Fv89207O2RAOXhWph/s260/prosecutor-kim-seojin.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Mature",
+        "Reincarnation",
+        "Manhwa"
+      ],
+      "rate": "10+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 48,
+          "u": "?ch=48",
+          "d": "2026-11-26",
+          "images": 86
+        },
+        {
+          "n": 49,
+          "u": "?ch=49",
+          "d": "2026-12-03",
+          "images": 67
+        },
+        {
+          "n": 50,
+          "u": "?ch=50",
+          "d": "2026-12-10",
+          "images": 72
+        }
+      ],
+      "latest": {
+        "n": 50,
+        "u": "?ch=50",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-10",
+      "ts": "2026-12-24T08:36:33+07:00",
+      "total": 50
     }
   ]
 }
