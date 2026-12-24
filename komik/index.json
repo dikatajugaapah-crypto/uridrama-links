@@ -60647,12 +60647,6 @@
       "type": "Manga",
       "last3": [
         {
-          "n": 11.1,
-          "u": "?ch=11.1",
-          "d": "2026-05-14",
-          "images": 25
-        },
-        {
           "n": 11.2,
           "u": "?ch=11.2",
           "d": "2026-05-20",
@@ -60663,16 +60657,22 @@
           "u": "?ch=12.1",
           "d": "2026-12-10",
           "images": 22
+        },
+        {
+          "n": 12.2,
+          "u": "?ch=12.2",
+          "d": "2026-12-24",
+          "images": 23
         }
       ],
       "latest": {
-        "n": 12.1,
-        "u": "?ch=12.1",
-        "d": "2026-12-10"
+        "n": 12.2,
+        "u": "?ch=12.2",
+        "d": "2026-12-24"
       },
-      "upd": "2026-12-10",
-      "ts": "2026-12-24T08:58:26+07:00",
-      "total": 22
+      "upd": "2026-12-24",
+      "ts": "2026-12-24T22:16:47+07:00",
+      "total": 23
     },
     {
       "title": "S-Class Boukensha ga Ayumu Michi ~Tsuihou Sareta Shounen wa Shin no Nouryoku “Buki Master” de Sekai Saikyou ni Itaru~",
