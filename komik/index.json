@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1452,
+  "total": 1453,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60703,6 +60703,50 @@
       "upd": "2026-12-10",
       "ts": "2026-12-24T09:07:00+07:00",
       "total": 18
+    },
+    {
+      "title": "High School Musical Genius Is Paganini Reincarnated",
+      "link": "https://www.okomikyaki.top/2026/12/high-school-musical-genius-is-paganini-reincarnated.html",
+      "slug": "high-school-musical-genius-is-paganini-reincarnated",
+      "date": "2026-12-24",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBY7FebgLPN8PkVBi6_vzn_PdlPREh0m2XNdVQK180QP6XR4TMs92aLDQe3QoTgciTwZvwUC6JsrMZf73_eJm74dmapJAOduh-lQ5dHeAJWkFxEWwuMG2ExJL6-UHbV4dnixFpLMCMt1sZqGhdLUxyLhmZMhbo9riO1-GdXOd-JehtOv9lNxh3PLsNSl84/s260/high-school-musical-genius-is-paganini-reincarnated.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "School Life",
+        "Slice of Life",
+        "Manhwa"
+      ],
+      "rate": "10+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 122,
+          "u": "?ch=122",
+          "d": "2026-12-10",
+          "images": 55
+        },
+        {
+          "n": 123,
+          "u": "?ch=123",
+          "d": "2026-12-16",
+          "images": 45
+        },
+        {
+          "n": 124,
+          "u": "?ch=124",
+          "d": "2026-12-17",
+          "images": 53
+        }
+      ],
+      "latest": {
+        "n": 124,
+        "u": "?ch=124",
+        "d": "2026-12-17"
+      },
+      "upd": "2026-12-17",
+      "ts": "2026-12-24T09:12:16+07:00",
+      "total": 124
     }
   ]
 }
