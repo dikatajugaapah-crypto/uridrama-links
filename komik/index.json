@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1446,
+  "total": 1447,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60441,6 +60441,47 @@
       "upd": "2026-12-11",
       "ts": "2026-12-24T08:06:05+07:00",
       "total": 20
+    },
+    {
+      "title": "The Youngest Son Of A Rich Family",
+      "link": "https://www.okomikyaki.top/2026/12/the-youngest-son-of-a-rich-family.html",
+      "slug": "the-youngest-son-of-a-rich-family",
+      "date": "2026-12-24",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLmmgeOytBexFjwUh4td0l9hb77K6CG4XgRBdWETC0XQ4dZZkiWvVMp6wmVaw3yiLuq2FZ-NNLMmuXov58lJrXMG9USC0tY8bh8MNXSfbl4KZAq5uWIvv-JJ0MVSsfZqNOk6xLh6z59J1gKAjLhe7LPATywNBBfxQscSMNYrWimfriDQ23dXdPXmB1N30p/s260/the-youngest-son-of-a-rich-family.jpg",
+      "labels": [
+        "Drama",
+        "Manhwa"
+      ],
+      "rate": "10+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 239,
+          "u": "?ch=239",
+          "d": "2026-12-09",
+          "images": 69
+        },
+        {
+          "n": 240,
+          "u": "?ch=240",
+          "d": "2026-12-10",
+          "images": 86
+        },
+        {
+          "n": 241,
+          "u": "?ch=241",
+          "d": "2026-12-17",
+          "images": 64
+        }
+      ],
+      "latest": {
+        "n": 241,
+        "u": "?ch=241",
+        "d": "2026-12-17"
+      },
+      "upd": "2026-12-17",
+      "ts": "2026-12-24T08:30:29+07:00",
+      "total": 241
     }
   ]
 }
