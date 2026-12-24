@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1453,
+  "total": 1454,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60747,6 +60747,49 @@
       "upd": "2026-12-17",
       "ts": "2026-12-24T09:12:16+07:00",
       "total": 124
+    },
+    {
+      "title": "When a Genius Office Worker Goes Too Far",
+      "link": "https://www.okomikyaki.top/2026/12/when-a-genius-office-worker-goes-too-far.html",
+      "slug": "when-a-genius-office-worker-goes-too-far",
+      "date": "2026-12-24",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg9JsVlIXbUSPmE-vG-uhMDU7stOPcTHldqo13OwHUOf7BaC2cPrkMucaSY2WDlMGdChoXb9LqR7vL23Yp63cEjo7d4GuZ2ZNgvl7umfDU6EG6EaN6gnXR_JliK4H6OrHEwwOTQTSf_rL0YEcifCbkkW13-UWlkw_RPNg-NlfIzDOh0BQUqhx7iS5t-VXD/s260/when-a-genius-office-worker-goes-too-far.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Manhwa"
+      ],
+      "rate": "10+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 70,
+          "u": "?ch=70",
+          "d": "2026-12-04",
+          "images": 52
+        },
+        {
+          "n": 71,
+          "u": "?ch=71",
+          "d": "2026-12-11",
+          "images": 70
+        },
+        {
+          "n": 72,
+          "u": "?ch=72",
+          "d": "2026-12-17",
+          "images": 73
+        }
+      ],
+      "latest": {
+        "n": 72,
+        "u": "?ch=72",
+        "d": "2026-12-17"
+      },
+      "upd": "2026-12-17",
+      "ts": "2026-12-24T09:16:29+07:00",
+      "total": 72
     }
   ]
 }
