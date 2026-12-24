@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1454,
+  "total": 1455,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60790,6 +60790,50 @@
       "upd": "2026-12-17",
       "ts": "2026-12-24T09:16:29+07:00",
       "total": 72
+    },
+    {
+      "title": "A Wicked Husband",
+      "link": "https://www.okomikyaki.top/2026/12/a-wicked-husband.html",
+      "slug": "a-wicked-husband",
+      "date": "2026-12-24",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgC6R8BAFc-eZfkpzepl4g3n_5LiPParegnDLPw2yPkiLoac2raXktha9z-bCywgteJS5QzxlZ93hfZ6zbhKf9Uxh9395j4kQmtaDV7Eo7kIOxFDTZDbR4LDkEqcDH7JMw_HHrPIL6_-L0S8iBX59FJyVTnmDhC_IDuxDwFFEXpot7Iihfz0o62m8oybZq4/s260/a-wicked-husband.jpg",
+      "labels": [
+        "Fantasy",
+        "Josei",
+        "Mature",
+        "Romance",
+        "Manhwa"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 56,
+          "u": "?ch=56",
+          "d": "2026-12-10",
+          "images": 63
+        },
+        {
+          "n": 57,
+          "u": "?ch=57",
+          "d": "2026-12-17",
+          "images": 65
+        },
+        {
+          "n": 58,
+          "u": "?ch=58",
+          "d": "2026-12-21",
+          "images": 54
+        }
+      ],
+      "latest": {
+        "n": 58,
+        "u": "?ch=58",
+        "d": "2026-12-21"
+      },
+      "upd": "2026-12-21",
+      "ts": "2026-12-24T09:23:06+07:00",
+      "total": 58
     }
   ]
 }
