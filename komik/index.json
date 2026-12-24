@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1457,
+  "total": 1458,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60920,6 +60920,52 @@
       "upd": "2026-12-17",
       "ts": "2026-12-24T09:31:46+07:00",
       "total": 25
+    },
+    {
+      "title": "Rebuild World",
+      "link": "https://www.okomikyaki.top/2026/12/rebuild-world.html",
+      "slug": "rebuild-world",
+      "date": "2026-12-24",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjX3ZojosuOfitqiLjlGSR4z7z0xPDSbOtNmx_Xh1TssmaLMljBcgOUBg66VUJKdBicDz0D7rds2kT0okTfJ9jqq1TAOTmzlI270-qkr16iiqVbeIby0E6Mq8JFtBWt4FSVmNZc34XwZiVXz3l1kMMjjR0bMH9J7Ju4B7vOR-fnZAo6_JfW_zZEBNUegqCq/s260/rebuild-world.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Mature",
+        "Mystery",
+        "Sci-fi",
+        "Seinen",
+        "Manga"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 87,
+          "u": "?ch=87",
+          "d": "2026-10-18",
+          "images": 31
+        },
+        {
+          "n": 88,
+          "u": "?ch=88",
+          "d": "2026-11-08",
+          "images": 31
+        },
+        {
+          "n": 89,
+          "u": "?ch=89",
+          "d": "2026-12-10",
+          "images": 33
+        }
+      ],
+      "latest": {
+        "n": 89,
+        "u": "?ch=89",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-10",
+      "ts": "2026-12-24T09:38:49+07:00",
+      "total": 89
     }
   ]
 }
