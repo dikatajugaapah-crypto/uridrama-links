@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1456,
+  "total": 1457,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60877,6 +60877,49 @@
       "upd": "2026-12-23",
       "ts": "2026-12-24T09:27:43+07:00",
       "total": 45
+    },
+    {
+      "title": "Revenge of Reborn Villainess",
+      "link": "https://www.okomikyaki.top/2026/12/revenge-of-reborn-villainess.html",
+      "slug": "revenge-of-reborn-villainess",
+      "date": "2026-12-24",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuEKtPMHDT3xWK6Q_PxK5ffbPoeK0Mdb0UK_NDjN9jlLqOUPs48FORjwoMx4XluUu9zQKnEDtzU55bOfogIBZA7BY3ch9dX9aNg1hh-xhcAYBX5OzLlrOqRSSjP2fYq_1jAI8PqmACIj3wU6Bsp4s9PjgtlLULIIKqS1CwVx9MPsPKHbbe3O9WVxZee1-6/s260/revenge-of-reborn-villainess.jpg",
+      "labels": [
+        "Fantasy",
+        "Romance",
+        "Shoujo",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-11-23",
+          "images": 67
+        },
+        {
+          "n": 24,
+          "u": "?ch=24",
+          "d": "2026-12-10",
+          "images": 66
+        },
+        {
+          "n": 25,
+          "u": "?ch=25",
+          "d": "2026-12-17",
+          "images": 66
+        }
+      ],
+      "latest": {
+        "n": 25,
+        "u": "?ch=25",
+        "d": "2026-12-17"
+      },
+      "upd": "2026-12-17",
+      "ts": "2026-12-24T09:31:46+07:00",
+      "total": 25
     }
   ]
 }
