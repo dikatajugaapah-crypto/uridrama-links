@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1455,
+  "total": 1456,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60834,6 +60834,49 @@
       "upd": "2026-12-21",
       "ts": "2026-12-24T09:23:06+07:00",
       "total": 58
+    },
+    {
+      "title": "I Became the Most Terrifying Stepmother in History?!",
+      "link": "https://www.okomikyaki.top/2026/12/i-became-the-most-terrifying-stepmother-in-history.html",
+      "slug": "i-became-the-most-terrifying-stepmother-in-history",
+      "date": "2026-12-24",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmdBGGFUYFqMKewpAIlSbrMuqKeyQJwG4vV1jOy5TiMrC86W9L9SWiqf4PBH9726Hz-Xkf3HtxCpgP6wY651sFvNpTJW9S__dZVDhh0B40wiJq5g55OlifcHUjjgxI9gyqk-DtCY2UbozvEGscaXj6-DGItnjYKvnZfPpcVDS_eycyf6_f2csRxz4Hq_sA/s260/i-became-the-most-terrifying-stepmother-in-history.jpg",
+      "labels": [
+        "Fantasy",
+        "Romance",
+        "Shoujo",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 43,
+          "u": "?ch=43",
+          "d": "2026-12-10",
+          "images": 56
+        },
+        {
+          "n": 44,
+          "u": "?ch=44",
+          "d": "2026-12-18",
+          "images": 56
+        },
+        {
+          "n": 45,
+          "u": "?ch=45",
+          "d": "2026-12-23",
+          "images": 50
+        }
+      ],
+      "latest": {
+        "n": 45,
+        "u": "?ch=45",
+        "d": "2026-12-23"
+      },
+      "upd": "2026-12-23",
+      "ts": "2026-12-24T09:27:43+07:00",
+      "total": 45
     }
   ]
 }
