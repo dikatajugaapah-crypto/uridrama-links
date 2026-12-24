@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1448,
+  "total": 1449,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60526,6 +60526,51 @@
       "upd": "2026-12-10",
       "ts": "2026-12-24T08:36:33+07:00",
       "total": 50
+    },
+    {
+      "title": "Barbarian’s Adventure In A Fantasy World",
+      "link": "https://www.okomikyaki.top/2026/12/barbarians-adventure-in-a-fantasy-world.html",
+      "slug": "barbarians-adventure-in-a-fantasy-world",
+      "date": "2026-12-24",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkM7-blCTG1tGBV7W_lWPKTIcBuPzzzn0qrlJLSTjQ0rCDjd98Gf2-5NYroqG9Hyl76CLZnFXkV-gbRzGtaJsw8igq0EgqTa9OwbYs_n7-pp9jztelNBRzWQQGSVRYOQ2tkAlxSqfsUwvx_OsRQuijDC3NmRy_pgzVwvd8rHptgp9SuiadWG9RyMSjOqmz/s260/barbarians-adventure-in-a-fantasy-world.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "10+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 76,
+          "u": "?ch=76",
+          "d": "2026-12-04",
+          "images": 54
+        },
+        {
+          "n": 77,
+          "u": "?ch=77",
+          "d": "2026-12-09",
+          "images": 60
+        },
+        {
+          "n": 78,
+          "u": "?ch=78",
+          "d": "2026-12-10",
+          "images": 68
+        }
+      ],
+      "latest": {
+        "n": 78,
+        "u": "?ch=78",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-10",
+      "ts": "2026-12-24T08:44:58+07:00",
+      "total": 78
     }
   ]
 }
