@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1461,
+  "total": 1462,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61117,6 +61117,51 @@
       "upd": "2026-12-10",
       "ts": "2026-12-25T08:12:49+07:00",
       "total": 140
+    },
+    {
+      "title": "Baby Trouble Maker",
+      "link": "https://www.okomikyaki.top/2026/12/baby-trouble-maker.html",
+      "slug": "baby-trouble-maker",
+      "date": "2026-12-25",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwSE7AXx4sriGSTO7DD_ja9omm0c20GHETjlYCWD5aohwj1kcdkuFbbc8TqxrKw3lZwJE-mgqBEkUkFrRqR_7SS6jbBbUe1FxCtnQxR24M0SYk84ktjLuBUTHSvuXLGh_FptmsdwFPA7qgPge0KfRpjet8aLjWXsw80uQGhKZgkrh3wdlUwU4y-Kac92Y/s260/baby-trouble-maker.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Reincarnation",
+        "Romance",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 55,
+          "u": "?ch=55",
+          "d": "2026-12-07",
+          "images": 74
+        },
+        {
+          "n": 56,
+          "u": "?ch=56",
+          "d": "2026-12-10",
+          "images": 81
+        },
+        {
+          "n": 57,
+          "u": "?ch=57",
+          "d": "2026-12-17",
+          "images": 75
+        }
+      ],
+      "latest": {
+        "n": 57,
+        "u": "?ch=57",
+        "d": "2026-12-17"
+      },
+      "upd": "2026-12-17",
+      "ts": "2026-12-25T08:15:33+07:00",
+      "total": 57
     }
   ]
 }
