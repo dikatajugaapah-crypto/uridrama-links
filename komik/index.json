@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1475,
+  "total": 1476,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61744,6 +61744,53 @@
       "upd": "2023-11-26",
       "ts": "2026-12-25T11:41:44+07:00",
       "total": 44
+    },
+    {
+      "title": "Arifureta Shokugyou de Sekai Saikyou",
+      "link": "https://www.okomikyaki.top/2026/12/arifureta-shokugyou-de-sekai-saikyou.html",
+      "slug": "arifureta-shokugyou-de-sekai-saikyou",
+      "date": "2026-12-25",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdv6SJTlUTFPeOgOo0YusngSLEGghTk7kik_1JqJE3DJp7-RWQRBLt9n7En2PEeazUUTJZRO9c1r8fOayCPIClNScxezxG_FSgCwvuai1Rtb79U2DBYHF5dHg-1Pd0WZz8EzvEahTIyae6OknmFh5C8wY1_t9db2ZiGalLihRWG5W_FKyiq2-4Gue_npq6/s260/arifureta-shokugyou-de-sekai-saikyou.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Romance",
+        "Seinen",
+        "Manga"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 92,
+          "u": "?ch=92",
+          "d": "2026-12-10",
+          "images": 31
+        },
+        {
+          "n": 93,
+          "u": "?ch=93",
+          "d": "2026-12-10",
+          "images": 31
+        },
+        {
+          "n": 94,
+          "u": "?ch=94",
+          "d": "2026-12-10",
+          "images": 29
+        }
+      ],
+      "latest": {
+        "n": 94,
+        "u": "?ch=94",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-10",
+      "ts": "2026-12-25T11:46:58+07:00",
+      "total": 94
     }
   ]
 }
