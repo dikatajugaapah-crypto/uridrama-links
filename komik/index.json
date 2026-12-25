@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1460,
+  "total": 1461,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61073,6 +61073,50 @@
       "upd": "2026-12-10",
       "ts": "2026-12-25T08:06:00+07:00",
       "total": 17
+    },
+    {
+      "title": "Mayonaka Heart Tune",
+      "link": "https://www.okomikyaki.top/2026/12/mayonaka-heart-tune.html",
+      "slug": "mayonaka-heart-tune",
+      "date": "2026-12-25",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5iZNiRY5Zc6OYyefItkKfbGD4yMehb7UFbUMoaog1UrYooQLfVwF_ynS9vRa6IZJHzHiidvMnFfzESdZ0FLyS3aN9iLT6w3tptL8brtG6YmoRFLc-dhpKp7wCIxKpEduOSDr1tmYfLnZ8fA94bTaGymSX4H3myYlAi0qKo4urCv5T_EhnWUn8xImM2cOC/s260/mayonaka-heart-tune.jpg",
+      "labels": [
+        "Comedy",
+        "Harem",
+        "Romance",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 138,
+          "u": "?ch=138",
+          "d": "2026-11-26",
+          "images": 22
+        },
+        {
+          "n": 139,
+          "u": "?ch=139",
+          "d": "2026-12-04",
+          "images": 21
+        },
+        {
+          "n": 140,
+          "u": "?ch=140",
+          "d": "2026-12-10",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 140,
+        "u": "?ch=140",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-10",
+      "ts": "2026-12-25T08:12:49+07:00",
+      "total": 140
     }
   ]
 }
