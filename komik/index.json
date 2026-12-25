@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1469,
+  "total": 1470,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61465,6 +61465,54 @@
       "upd": "2026-12-24",
       "ts": "2026-12-25T08:40:11+07:00",
       "total": 42
+    },
+    {
+      "title": "Necromancer Academy’s Genius Summoner",
+      "link": "https://www.okomikyaki.top/2026/12/necromancer-academys-genius-summoner.html",
+      "slug": "necromancer-academys-genius-summoner",
+      "date": "2026-12-25",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjduBL6RMq9PhlN80M9X-mrgt7noGCQSrappcImAqKLxOrRhw-xf_htDMaJV5WaAr97RToPAFPjkA-XFw6qD7-UDSqEuOYaS9_Jx3F0uBCtdJboeZaeq5Cy3qum6p9EY6BvNIkHtlGgvlnJYGwzSgyopv_LQe4za6J69wB7obnDVDT--S0afRWE-Sook3E9/s260/necromancer-academys-genius-summoner.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Magic",
+        "Mystery",
+        "School",
+        "Shounen",
+        "Supernatural",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 228,
+          "u": "?ch=228",
+          "d": "2026-12-10",
+          "images": 66
+        },
+        {
+          "n": 229,
+          "u": "?ch=229",
+          "d": "2026-12-17",
+          "images": 52
+        },
+        {
+          "n": 230,
+          "u": "?ch=230",
+          "d": "2026-12-23",
+          "images": 66
+        }
+      ],
+      "latest": {
+        "n": 230,
+        "u": "?ch=230",
+        "d": "2026-12-23"
+      },
+      "upd": "2026-12-23",
+      "ts": "2026-12-25T10:32:43+07:00",
+      "total": 230
     }
   ]
 }
