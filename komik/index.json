@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1467,
+  "total": 1468,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61378,6 +61378,50 @@
       "upd": "2026-12-10",
       "ts": "2026-12-25T08:32:07+07:00",
       "total": 93
+    },
+    {
+      "title": "Kon’ya Coin Randorii de Aimashou",
+      "link": "https://www.okomikyaki.top/2026/12/konya-coin-randorii-de-aimashou.html",
+      "slug": "konya-coin-randorii-de-aimashou",
+      "date": "2026-12-25",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgs5XjVMmJL13HjTL32Fi6yfSw_dRgo_CRiSABCgh-a9cMGcKaetGnerRZHcuJlj3JVMLwu7CuL22vuetxaMjkH6L9lO71eYbTt4onSpHCEkAnVDpMeFNE3Hvjj3nkH02tD5KCmEikeiTryupLJIf6R2oz1aENLUyFF88cnjtrwecLnjvUbfFfW9a952liV/s260/konya-coin-randorii-de-aimashou.jpg",
+      "labels": [
+        "Comedy",
+        "Romance",
+        "Seinen",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-06-04",
+          "images": 28
+        },
+        {
+          "n": 14,
+          "u": "?ch=14",
+          "d": "2026-12-09",
+          "images": 30
+        },
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-12-10",
+          "images": 16
+        }
+      ],
+      "latest": {
+        "n": 15,
+        "u": "?ch=15",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-10",
+      "ts": "2026-12-25T08:34:38+07:00",
+      "total": 15
     }
   ]
 }
