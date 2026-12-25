@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1476,
+  "total": 1477,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61791,6 +61791,52 @@
       "upd": "2026-12-10",
       "ts": "2026-12-25T11:46:58+07:00",
       "total": 94
+    },
+    {
+      "title": "Kidnapped Dragons",
+      "link": "https://www.okomikyaki.top/2026/12/kidnapped-dragons.html",
+      "slug": "kidnapped-dragons",
+      "date": "2026-12-25",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrUllKrYKYZkESKT_rgcRgUtGW6DqZWhLyZqHRwN_lCOyUmxYES4Zwo7KRZqb3RY33pqwaJIzNnHpAg7Givqe3QdrS-5cgCzxdb1kgj45mKiX4TjOh6IumZapX4WJNJsw0U9utmNQjGyI9RolAlphABIcPkZS4lsYAhFJOfiSSA6rv8gCn_PHGRm4l0M29/s260/kidnapped-dragons.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Magic",
+        "Regression",
+        "Romance",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 70,
+          "u": "?ch=70",
+          "d": "2026-08-20",
+          "images": 59
+        },
+        {
+          "n": 71,
+          "u": "?ch=71",
+          "d": "2026-08-27",
+          "images": 67
+        },
+        {
+          "n": 72,
+          "u": "?ch=72",
+          "d": "2026-09-03",
+          "images": 70
+        }
+      ],
+      "latest": {
+        "n": 72,
+        "u": "?ch=72",
+        "d": "2026-09-03"
+      },
+      "upd": "2026-09-03",
+      "ts": "2026-12-25T11:55:01+07:00",
+      "total": 72
     }
   ]
 }
