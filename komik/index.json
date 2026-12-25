@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1474,
+  "total": 1475,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61696,6 +61696,54 @@
       "upd": "2026-12-22",
       "ts": "2026-12-25T11:38:21+07:00",
       "total": 563
+    },
+    {
+      "title": "Nito no Taidana Isekai Shoukougun",
+      "link": "https://www.okomikyaki.top/2026/12/nito-no-taidana-isekai-shoukougun.html",
+      "slug": "nito-no-taidana-isekai-shoukougun",
+      "date": "2026-12-25",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFqAiM2yI2vm20YrvHt9xImNgs8aem1FHzURUIMYsGDwDLiInlNhSlYFCKiEaHCfZFJSiUc7iIXexS5zh1NAx2ZH0lQmjyw4H30FLn8vIsHIDR7JQJESyzrKpxunntjZQ4SCwGYbxul_jE2TTh_OPIOT1xk5wQCdTC4UdB9LAphyphenhyphent6eq0zqlP0FdDR-S2c/s260/nito-no-taidana-isekai-shoukougun.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Romance",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 42,
+          "u": "?ch=42",
+          "d": "2023-09-24",
+          "images": 35
+        },
+        {
+          "n": 43,
+          "u": "?ch=43",
+          "d": "2023-10-22",
+          "images": 40
+        },
+        {
+          "n": 44,
+          "u": "?ch=44",
+          "d": "2023-11-26",
+          "images": 41
+        }
+      ],
+      "latest": {
+        "n": 44,
+        "u": "?ch=44",
+        "d": "2023-11-26"
+      },
+      "upd": "2023-11-26",
+      "ts": "2026-12-25T11:41:44+07:00",
+      "total": 44
     }
   ]
 }
