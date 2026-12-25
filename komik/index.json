@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1462,
+  "total": 1463,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61162,6 +61162,49 @@
       "upd": "2026-12-17",
       "ts": "2026-12-25T08:15:33+07:00",
       "total": 57
+    },
+    {
+      "title": "I Was Mistaken as a S-Class Employee",
+      "link": "https://www.okomikyaki.top/2026/12/i-was-mistaken-as-a-s-class-employee.html",
+      "slug": "i-was-mistaken-as-a-s-class-employee",
+      "date": "2026-12-25",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYFhN0hNU17C-m0Lx-kGr0C2WESEkQvsQPwgazxHjVpf8wcOkZeGdsbr81agigUIG_WPrXPHQOfH5IiHgoegAs8Zjn_AZ7nHKdTtznoCO1lYdggseEwjZGmBefJDhdtxJr7k6TDibn1cnW9buOr41KMN5CcS7ux2fA6HZum40_b7KHDAFWwrWxVceNwGFn/s260/i-was-mistaken-as-a-s-class-employee.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-12-05",
+          "images": 54
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-12-10",
+          "images": 72
+        },
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-12-22",
+          "images": 75
+        }
+      ],
+      "latest": {
+        "n": 13,
+        "u": "?ch=13",
+        "d": "2026-12-22"
+      },
+      "upd": "2026-12-22",
+      "ts": "2026-12-25T08:18:09+07:00",
+      "total": 13
     }
   ]
 }
