@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1471,
+  "total": 1472,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61559,6 +61559,48 @@
       "upd": "2026-12-19",
       "ts": "2026-12-25T10:36:04+07:00",
       "total": 58
+    },
+    {
+      "title": "Damedol to Sekai ni Hitori Dake no Fan (Serialization)",
+      "link": "https://www.okomikyaki.top/2026/12/damedol-to-sekai-ni-hitori-dake-no-fan-serialization.html",
+      "slug": "damedol-to-sekai-ni-hitori-dake-no-fan-serialization",
+      "date": "2026-12-25",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6FU9-dADAEygfKNJJWRWkCZ2jRYej7vKRmR2xygmMwwJB6CeUvp8FPiUnZ9gNlzUZCGB2nGKZOFbko-keEFpgyDxArnvC53ifaReV0ThbmEF3vikpHchs9UFQNQi7Y607KFwvJNHM7k4HTJ1r5cb5089EKMHNKsy8K73LQuqKlLGkeRW_pJkKrcskwb-v/s260/damedol-to-sekai-ni-hitori-dake-no-fan-serialization.jpg",
+      "labels": [
+        "Comedy",
+        "Romance",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 51,
+          "u": "?ch=51",
+          "d": "2026-07-15",
+          "images": 24
+        },
+        {
+          "n": 52,
+          "u": "?ch=52",
+          "d": "2026-08-26",
+          "images": 17
+        },
+        {
+          "n": 53,
+          "u": "?ch=53",
+          "d": "2026-12-10",
+          "images": 21
+        }
+      ],
+      "latest": {
+        "n": 53,
+        "u": "?ch=53",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-10",
+      "ts": "2026-12-25T10:39:50+07:00",
+      "total": 53
     }
   ]
 }
