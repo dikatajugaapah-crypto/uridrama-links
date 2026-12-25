@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1466,
+  "total": 1467,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61336,6 +61336,48 @@
       "upd": "2026-12-18",
       "ts": "2026-12-25T08:28:24+07:00",
       "total": 35
+    },
+    {
+      "title": "The Corporate Underdog Who Does Everything Right",
+      "link": "https://www.okomikyaki.top/2026/12/the-corporate-underdog-who-does-everything-right.html",
+      "slug": "the-corporate-underdog-who-does-everything-right",
+      "date": "2026-12-25",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3hkC35epiMV4s-3xaY32qD5nP5OEGeq2lRtqA0QG3QKKcbIQjY9B71tlQRhvAlveEnDGxadJk0STq6h-ikrbdeM8IxC0jQiO1Vysy_jBmADL65wpCGhv8G3cCslvctWhyphenhyphenAaVLgQX6X8v7BHVxtMdHnZBlV5FxQKAS9mHh9wnoOuKaVJANwV75nyWQhxMK/s260/the-corporate-underdog-who-does-everything-right.jpg",
+      "labels": [
+        "Drama",
+        "Seinen",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 91,
+          "u": "?ch=91",
+          "d": "2026-11-26",
+          "images": 85
+        },
+        {
+          "n": 92,
+          "u": "?ch=92",
+          "d": "2026-12-07",
+          "images": 74
+        },
+        {
+          "n": 93,
+          "u": "?ch=93",
+          "d": "2026-12-10",
+          "images": 72
+        }
+      ],
+      "latest": {
+        "n": 93,
+        "u": "?ch=93",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-10",
+      "ts": "2026-12-25T08:32:07+07:00",
+      "total": 93
     }
   ]
 }
