@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1459,
+  "total": 1460,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61029,6 +61029,50 @@
       "upd": "2026-12-21",
       "ts": "2026-12-25T08:02:51+07:00",
       "total": 77
+    },
+    {
+      "title": "Haitatsusaki no Oneesan ga Kowasugiru Hanashi",
+      "link": "https://www.okomikyaki.top/2026/12/haitatsusaki-no-oneesan-ga-kowasugiru-hanashi.html",
+      "slug": "haitatsusaki-no-oneesan-ga-kowasugiru-hanashi",
+      "date": "2026-12-25",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgm1-bfTTmkeBXv3wFrapL5GFTTfHuh84vFDAfecmk1lAstaAet8P2eI5KnEN9L8IJIHI4Aal38brVzJeFMQ8bH3mcjGteI59J_GzSuSnnRbnEMbOeauw5ZSbEHOhB_quU83sJYMIO561602FksQw95OEd0zu_3bcS2PyYpLKnUjyTXoV_mgT_Um3sZjEl/s260/haitatsusaki-no-oneesan-ga-kowasugiru-hanashi.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-11-23",
+          "images": 22
+        },
+        {
+          "n": 16,
+          "u": "?ch=16",
+          "d": "2026-11-25",
+          "images": 35
+        },
+        {
+          "n": 17,
+          "u": "?ch=17",
+          "d": "2026-12-10",
+          "images": 28
+        }
+      ],
+      "latest": {
+        "n": 17,
+        "u": "?ch=17",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-10",
+      "ts": "2026-12-25T08:06:00+07:00",
+      "total": 17
     }
   ]
 }
