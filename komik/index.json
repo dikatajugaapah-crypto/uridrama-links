@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1464,
+  "total": 1465,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61250,6 +61250,49 @@
       "upd": "2026-12-10",
       "ts": "2026-12-25T08:21:15+07:00",
       "total": 158
+    },
+    {
+      "title": "Villain To Kill",
+      "link": "https://www.okomikyaki.top/2026/12/villain-to-kill.html",
+      "slug": "villain-to-kill",
+      "date": "2026-12-25",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDAVtAySgjQtqu6QFGYsE-KMqTUO7uEW7mbzkKTYGB0eE4RO4CPetsAu1AO8vO7GCxWLcmRK6Em3g0Uee6DPqRFpSV6-78Z1-KqB56CfD1kCsOZaawVJFk3URZddRYkIcLe8jJgdCNGg32G-og7nTo8EsFiyb3u_oSwbmUQWsy-7wyuNteJN9H5qxDFdNC/s260/villain-to-kill.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Reincarnation",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 263,
+          "u": "?ch=263",
+          "d": "2026-12-05",
+          "images": 67
+        },
+        {
+          "n": 264,
+          "u": "?ch=264",
+          "d": "2026-12-10",
+          "images": 75
+        },
+        {
+          "n": 265,
+          "u": "?ch=265",
+          "d": "2026-12-19",
+          "images": 69
+        }
+      ],
+      "latest": {
+        "n": 265,
+        "u": "?ch=265",
+        "d": "2026-12-19"
+      },
+      "upd": "2026-12-19",
+      "ts": "2026-12-25T08:25:23+07:00",
+      "total": 265
     }
   ]
 }
