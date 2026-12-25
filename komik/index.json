@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1465,
+  "total": 1466,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61293,6 +61293,49 @@
       "upd": "2026-12-19",
       "ts": "2026-12-25T08:25:23+07:00",
       "total": 265
+    },
+    {
+      "title": "The Butler of the Swordmaster Family Was the Hero Emperor",
+      "link": "https://www.okomikyaki.top/2026/12/the-butler-of-the-swordmaster-family-was-the-hero-emperor.html",
+      "slug": "the-butler-of-the-swordmaster-family-was-the-hero-emperor",
+      "date": "2026-12-25",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJH0jJVlESpRtwrbcAy0G2nl8DXuAUf_md_tBPhoWmnkUy-ARg4rT3BllzW7ujprDkTRLdKxqJsWmxlS_pxD1niWh4qeVuCr03wC-RIP0F0zf1lJx0ujh38gxXzaYR6Riejf4_CBsWa6rPpF10WKv0CG-Fm4mroaLkSjO_1f-zcSLxWm0tn_kBLBqGH8Xm/s260/the-butler-of-the-swordmaster-family-was-the-hero-emperor.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Seinen",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 33,
+          "u": "?ch=33",
+          "d": "2026-11-29",
+          "images": 74
+        },
+        {
+          "n": 34,
+          "u": "?ch=34",
+          "d": "2026-12-10",
+          "images": 65
+        },
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-12-18",
+          "images": 67
+        }
+      ],
+      "latest": {
+        "n": 35,
+        "u": "?ch=35",
+        "d": "2026-12-18"
+      },
+      "upd": "2026-12-18",
+      "ts": "2026-12-25T08:28:24+07:00",
+      "total": 35
     }
   ]
 }
