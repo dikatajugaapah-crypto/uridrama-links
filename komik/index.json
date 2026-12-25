@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1458,
+  "total": 1459,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -60984,6 +60984,51 @@
       "upd": "2026-12-10",
       "ts": "2026-12-24T09:38:49+07:00",
       "total": 89
+    },
+    {
+      "title": "The Returned C-Rank Tank Won’t Die!",
+      "link": "https://www.okomikyaki.top/2026/12/the-returned-c-rank-tank-wont-die.html",
+      "slug": "the-returned-c-rank-tank-wont-die",
+      "date": "2026-12-25",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlOSHsoL00ELbhSA4Ug5xWdIbh168lWQxA_JfjhMs0HASTVfdkQXytzff14kJr_ZzItrq0RLLoHKW_tWb6vnBeG2BcHM-UtvrM4G79TjT1aeYUZSnG6cwAFcB7IN_wvuMeuqbnSzfrCcAwBghZk7NIsnOrM-4JOAhkJb0C6KJoBiVJAg6lScNbUkewaxZ1/s260/the-returned-c-rank-tank-wont-die.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Psychological",
+        "Manhwa"
+      ],
+      "rate": "17+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 75,
+          "u": "?ch=75",
+          "d": "2026-12-12",
+          "images": 127
+        },
+        {
+          "n": 76,
+          "u": "?ch=76",
+          "d": "2026-12-19",
+          "images": 153
+        },
+        {
+          "n": 77,
+          "u": "?ch=77",
+          "d": "2026-12-21",
+          "images": 114
+        }
+      ],
+      "latest": {
+        "n": 77,
+        "u": "?ch=77",
+        "d": "2026-12-21"
+      },
+      "upd": "2026-12-21",
+      "ts": "2026-12-25T08:02:51+07:00",
+      "total": 77
     }
   ]
 }
