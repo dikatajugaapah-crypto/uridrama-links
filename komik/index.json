@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1477,
+  "total": 1478,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61866,6 +61866,49 @@
       "upd": "2026-09-03",
       "ts": "2026-12-25T11:55:01+07:00",
       "total": 72
+    },
+    {
+      "title": "Shiryoumajutsu no Yougisha",
+      "link": "https://www.okomikyaki.top/2026/12/shiryoumajutsu-no-yougisha.html",
+      "slug": "shiryoumajutsu-no-yougisha",
+      "date": "2026-12-26",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiT19NDSjqnRcvH6kuw3DgdEt5MIR8JcOw6_WJoei0fVj8z4fVP1mNtO4SnGPfjMcakHu-wc-F1mZpu0hnDkWxsuAjMQE5-PuyoWuQ56MLQkXPMHzemFckK93xn34bDwZqLHyQPc4wzVdUrpd3C9v1Iw-NXz2zXjWC153orb4hcIoyU_36jAh1AHX91AjVF/s260/shiryoumajutsu-no-yougisha.jpg",
+      "labels": [
+        "Fantasy",
+        "Romance",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "15+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-12-19",
+          "images": 32
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-12-19",
+          "images": 36
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-12-19",
+          "images": 39
+        }
+      ],
+      "latest": {
+        "n": 9,
+        "u": "?ch=9",
+        "d": "2026-12-19"
+      },
+      "upd": "2026-12-19",
+      "ts": "2026-12-26T08:06:29+07:00",
+      "total": 9
     }
   ]
 }
