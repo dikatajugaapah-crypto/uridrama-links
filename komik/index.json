@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1478,
+  "total": 1479,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61909,6 +61909,50 @@
       "upd": "2026-12-19",
       "ts": "2026-12-26T08:06:29+07:00",
       "total": 9
+    },
+    {
+      "title": "Netorare Tsuihousareta Saikyou Kishi Danchou No Ossan, Katainaka De Eiyuu Ni Matsuriagerareru",
+      "link": "https://www.okomikyaki.top/2026/12/netorare-tsuihousareta-saikyou-kishi-danchou-no-ossan-katainaka-de-eiyuu-ni-matsuriagerareru.html",
+      "slug": "netorare-tsuihousareta-saikyou-kishi-danchou-no-ossan-katainaka-de-eiyuu-ni-matsuriagerareru",
+      "date": "2026-12-26",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguW4zNdRHNuhHNBb8bl7BbWWEhd1ppYd4mke1KUTpS26maYKKMTNLlwXFUyJG6aja7Ll4k1srfLR3twJxi7w4XwrAr-9aVZXk0xjk_bD3Ol_IWM51J51B2rDY_8-IO9tbiWx0453Q2P2kaRVXYnL6xUII9UsZYU7VUdDVVD8OoFOPUqQ4Yn7p4XF-PKyLL/s260/netorare-tsuihousareta-saikyou-kishi-danchou-no-ossan-katainaka-de-eiyuu-ni-matsuriagerareru.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Isekai",
+        "Magic",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 14.3,
+          "u": "?ch=14.3",
+          "d": "2026-11-26",
+          "images": 11
+        },
+        {
+          "n": 15.1,
+          "u": "?ch=15.1",
+          "d": "2026-12-10",
+          "images": 12
+        },
+        {
+          "n": 15.2,
+          "u": "?ch=15.2",
+          "d": "2026-12-17",
+          "images": 23
+        }
+      ],
+      "latest": {
+        "n": 15.2,
+        "u": "?ch=15.2",
+        "d": "2026-12-17"
+      },
+      "upd": "2026-12-17",
+      "ts": "2026-12-26T08:18:46+07:00",
+      "total": 33
     }
   ]
 }
