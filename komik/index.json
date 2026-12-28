@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1495,
+  "total": 1496,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62706,6 +62706,49 @@
       "upd": "2026-12-23",
       "ts": "2026-12-28T10:24:44+07:00",
       "total": 48
+    },
+    {
+      "title": "A Bad Person",
+      "link": "https://www.okomikyaki.top/2026/12/a-bad-person.html",
+      "slug": "a-bad-person",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqwOWSQ66b_Dw9zNVVSqkoeqoMmgfl_RqCrYu7xfHsTxyg08hEa02REI5qeSMSYjpowX_kJ6-Mmgm4vxva_F7W1t9mD0X2yZ2oT7Pkyseg3tMmndobXU9oQkHjGP8ZP-Yr2y2oUQUm5AigBTXHJJhtgdDb0zTCAp_LQZTVF2DtRbVEQMomYCm2TaxDTaT0/s260/a-bad-person-cover.jpg",
+      "labels": [
+        "Drama",
+        "Slice of Life",
+        "Psychological",
+        "Manhwa"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 332,
+          "u": "?ch=332",
+          "d": "2026-12-09",
+          "images": 71
+        },
+        {
+          "n": 333,
+          "u": "?ch=333",
+          "d": "2026-12-17",
+          "images": 67
+        },
+        {
+          "n": 334,
+          "u": "?ch=334",
+          "d": "2026-12-23",
+          "images": 54
+        }
+      ],
+      "latest": {
+        "n": 334,
+        "u": "?ch=334",
+        "d": "2026-12-23"
+      },
+      "upd": "2026-12-23",
+      "ts": "2026-12-28T10:57:42+07:00",
+      "total": 334
     }
   ]
 }
