@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1489,
+  "total": 1490,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62439,6 +62439,52 @@
       "upd": "2026-12-09",
       "ts": "2026-12-28T09:38:22+07:00",
       "total": 55
+    },
+    {
+      "title": "Supreme Academy Genius",
+      "link": "https://www.okomikyaki.top/2026/12/supreme-academy-genius.html",
+      "slug": "supreme-academy-genius",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEXtbHbELUJj8gvWP81psWBI8akVWA9SjDx98Ax4bZ3dgocrX5kx8I16zKbu_m_8OZ9IvgqMN_ukbL5vMJpr74QFSYRR9Gb6rBhmvk8D69riYyOMMTWAj_gdfouR_a7fjG2oZ4VdcjqW8utwYQGyT4gchwKX-W1xV1jxYc-UHHVawGvKCL6QYsSkqDM0Ul/s260/supreme-academy-genius.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 116,
+          "u": "?ch=116",
+          "d": "2026-12-09",
+          "images": 88
+        },
+        {
+          "n": 117,
+          "u": "?ch=117",
+          "d": "2026-12-20",
+          "images": 95
+        },
+        {
+          "n": 118,
+          "u": "?ch=118",
+          "d": "2026-12-25",
+          "images": 76
+        }
+      ],
+      "latest": {
+        "n": 118,
+        "u": "?ch=118",
+        "d": "2026-12-25"
+      },
+      "upd": "2026-12-25",
+      "ts": "2026-12-28T09:46:21+07:00",
+      "total": 118
     }
   ]
 }
