@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1485,
+  "total": 1486,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62256,6 +62256,53 @@
       "upd": "2026-12-23",
       "ts": "2026-12-28T09:02:56+07:00",
       "total": 60
+    },
+    {
+      "title": "The Lord’s Coins Aren’t Decreasing?!",
+      "link": "https://www.okomikyaki.top/2026/12/the-lords-coins-arent-decreasing.html",
+      "slug": "the-lords-coins-arent-decreasing",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0i8e9CrqMTYTjPIHSs6dmFsCCgycN6GgED1o3FAiF3xt4k7-H9EEPL9RwUbzU1Cx5YGylyhAJOO_2NegwNC4xjKoHTsI-24WKtsaiEznpmay-JwDidSIupRh6MfxHRMqY8FF_7GPDaxw4l-roA7AAhzqbtnM5Ye9ZkwMP64MJR7xhPE4KrbOEbXLa-4AS/s260/the-lords-coins-arent-decreasing.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Isekai",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 230,
+          "u": "?ch=230",
+          "d": "2026-12-12",
+          "images": 113
+        },
+        {
+          "n": 231,
+          "u": "?ch=231",
+          "d": "2026-12-19",
+          "images": 106
+        },
+        {
+          "n": 232,
+          "u": "?ch=232",
+          "d": "2026-12-26",
+          "images": 112
+        }
+      ],
+      "latest": {
+        "n": 232,
+        "u": "?ch=232",
+        "d": "2026-12-26"
+      },
+      "upd": "2026-12-26",
+      "ts": "2026-12-28T09:21:28+07:00",
+      "total": 232
     }
   ]
 }
