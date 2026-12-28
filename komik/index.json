@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1490,
+  "total": 1491,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62485,6 +62485,50 @@
       "upd": "2026-12-25",
       "ts": "2026-12-28T09:46:21+07:00",
       "total": 118
+    },
+    {
+      "title": "Kurotsuki no Yaergnacht",
+      "link": "https://www.okomikyaki.top/2026/12/kurotsuki-no-yaergnacht.html",
+      "slug": "kurotsuki-no-yaergnacht",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimBDgxdSbjpioeL4CyhJfxLvNAMD5aUSBWG6pMCeg7N-zt2p4AHNKJQrS2DZ-E1Tz8a24pcgi0se2PkhnvLyuitgUmEPveI-O5IOdWWhmMiijRBow_y6OyaSOjXxdeky1GJ8effIymXxFMj2b1bzGUYdnkgaG-EUYKRr1T7jgZ_k8o6yQg96m17Sa3tXaG/s260/kurotsuki-no-yaergnacht.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Romance",
+        "Supernatural",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 68,
+          "u": "?ch=68",
+          "d": "2026-11-25",
+          "images": 20
+        },
+        {
+          "n": 69,
+          "u": "?ch=69",
+          "d": "2026-12-02",
+          "images": 16
+        },
+        {
+          "n": 70,
+          "u": "?ch=70",
+          "d": "2026-12-09",
+          "images": 17
+        }
+      ],
+      "latest": {
+        "n": 70,
+        "u": "?ch=70",
+        "d": "2026-12-09"
+      },
+      "upd": "2026-12-09",
+      "ts": "2026-12-28T09:56:36+07:00",
+      "total": 70
     }
   ]
 }
