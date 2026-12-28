@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1479,
+  "total": 1480,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -61990,6 +61990,49 @@
       "upd": "2026-12-17",
       "ts": "2026-12-26T08:18:46+07:00",
       "total": 33
+    },
+    {
+      "title": "Danjohi 1:39 no Heikou Sekai wa Omoi no Hoka Futsuu",
+      "link": "https://www.okomikyaki.top/2026/12/danjohi-139-no-heikou-sekai-wa-omoi-no-hoka-futsuu.html",
+      "slug": "danjohi-139-no-heikou-sekai-wa-omoi-no-hoka-futsuu",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUvhCjWH80Z9nLLqwXdS9wKa1Mn2WQgRKLB83tcDvD-_yKdpnlO4B9Skqoh4HcgLIw8gVECP4HuutKf8ftTOs3gIFYjS165HUykfOsa8oMgQqmHqYzPMk67SaQVhbjYEXAA3R5mok-KeI_iA6L7nt3YeBjB1kBBma_IAQve0OoCtd3bJTz45BizPIuXVo-/s260/danjohi-139-no-heikou-sekai-wa-omoi-no-hoka-futsuu.jpg",
+      "labels": [
+        "Drama",
+        "Isekai",
+        "Romance",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 297,
+          "u": "?ch=297",
+          "d": "2026-12-10",
+          "images": 9
+        },
+        {
+          "n": 298,
+          "u": "?ch=298",
+          "d": "2026-12-10",
+          "images": 11
+        },
+        {
+          "n": 299,
+          "u": "?ch=299",
+          "d": "2026-12-10",
+          "images": 9
+        }
+      ],
+      "latest": {
+        "n": 299,
+        "u": "?ch=299",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-10",
+      "ts": "2026-12-28T08:08:34+07:00",
+      "total": 299
     }
   ]
 }
