@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1493,
+  "total": 1494,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62619,6 +62619,50 @@
       "upd": "2026-12-17",
       "ts": "2026-12-28T10:08:57+07:00",
       "total": 25
+    },
+    {
+      "title": "Domestication of Divine Beasts at the Beginning",
+      "link": "https://www.okomikyaki.top/2026/12/domestication-of-divine-beasts-at-the-beginning.html",
+      "slug": "domestication-of-divine-beasts-at-the-beginning",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6bFF-7dKKsMIQjEe2xqGUQnFuAgB6lWLUhKy-hhSNKRILP6zBED1wcs9YpcafwWz8OEH8_j1COsaz-M0oL8FwUETZCXK-dtGOKbCRRnbGjr6Hli21VvsiPWssOJWBweqNEgqjQub5QhQLBDBb97FudWpWH2JyfhSVnQRRd7vjgkce2rx5-cnGjQ8bcZM9/s260/domestication-cover.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Animals",
+        "Manhua"
+      ],
+      "rate": null,
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 95,
+          "u": "?ch=95",
+          "d": "2026-08-21",
+          "images": 61
+        },
+        {
+          "n": 96,
+          "u": "?ch=96",
+          "d": "2026-08-29",
+          "images": 61
+        },
+        {
+          "n": 97,
+          "u": "?ch=97",
+          "d": "2026-12-09",
+          "images": 44
+        }
+      ],
+      "latest": {
+        "n": 97,
+        "u": "?ch=97",
+        "d": "2026-12-09"
+      },
+      "upd": "2026-12-09",
+      "ts": "2026-12-28T10:15:41+07:00",
+      "total": 97
     }
   ]
 }
