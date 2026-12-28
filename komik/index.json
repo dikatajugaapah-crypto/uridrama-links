@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1486,
+  "total": 1487,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62303,6 +62303,51 @@
       "upd": "2026-12-26",
       "ts": "2026-12-28T09:21:28+07:00",
       "total": 232
+    },
+    {
+      "title": "Unveiling the Emperor’s Secret",
+      "link": "https://www.okomikyaki.top/2026/12/unveiling-the-emperors-secret.html",
+      "slug": "unveiling-the-emperors-secret",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaS4eXltK-s67MqDIGmkHnCz13RHGXPEpmcDr6rtyzl1OxPQyWbRdPCjuvukkSM89kU8u_R-HbOlXIdm5H6Py0SQnzqeRdDZonlq_inFlJGHlTVSWH4vpJXj1NkB6Xzc5nPTFeA0Q7oQrHbF6IZqr0GarBNi20VS2AgTQLemTExIFi0N6KbvXa9hudX-HK/s260/unveiling-the-emperors-secret.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Historical",
+        "Shounen",
+        "Manhua"
+      ],
+      "rate": "13+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 94,
+          "u": "?ch=94",
+          "d": "2026-09-27",
+          "images": 33
+        },
+        {
+          "n": 95,
+          "u": "?ch=95",
+          "d": "2026-11-15",
+          "images": 35
+        },
+        {
+          "n": 96,
+          "u": "?ch=96",
+          "d": "2026-12-10",
+          "images": 32
+        }
+      ],
+      "latest": {
+        "n": 96,
+        "u": "?ch=96",
+        "d": "2026-12-10"
+      },
+      "upd": "2026-12-10",
+      "ts": "2026-12-28T09:28:08+07:00",
+      "total": 96
     }
   ]
 }
