@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1483,
+  "total": 1484,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62161,6 +62161,51 @@
       "upd": "2026-12-21",
       "ts": "2026-12-28T08:30:23+07:00",
       "total": 124
+    },
+    {
+      "title": "Kanojo Okarishimasu",
+      "link": "https://www.okomikyaki.top/2026/12/kanojo-okarishimasu.html",
+      "slug": "kanojo-okarishimasu",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiITneNNUodkBqcNMT9TKFZo_70WGxTgZTAPYvRGGIMjvxo5L_d9YqlJRX1JGmmNnZ9CEDC4BB7cQaqkg-pFenS-ESMrMQ5mVfYEADPMgWFYFHucGMnoQc4GPB8FK03XzdpEozcXvcWnTGmIp5IoXmpUUg0RTJEZ6jG-vF3pSJe7but8-ROHFGBrxsx7TuE/s260/kanojo-okarishimasu.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "School Life",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 451,
+          "u": "?ch=451",
+          "d": "2026-12-02",
+          "images": 19
+        },
+        {
+          "n": 452,
+          "u": "?ch=452",
+          "d": "2026-12-09",
+          "images": 20
+        },
+        {
+          "n": 453,
+          "u": "?ch=453",
+          "d": "2026-12-23",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 453,
+        "u": "?ch=453",
+        "d": "2026-12-23"
+      },
+      "upd": "2026-12-23",
+      "ts": "2026-12-28T08:55:35+07:00",
+      "total": 453
     }
   ]
 }
