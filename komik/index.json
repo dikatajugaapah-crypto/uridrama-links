@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1494,
+  "total": 1495,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62663,6 +62663,49 @@
       "upd": "2026-12-09",
       "ts": "2026-12-28T10:15:41+07:00",
       "total": 97
+    },
+    {
+      "title": "Jadi Pewaris? Males, Pengen Healing Aja",
+      "link": "https://www.okomikyaki.top/2026/12/jadi-pewaris-males-pengen-healing-aja.html",
+      "slug": "jadi-pewaris-males-pengen-healing-aja",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsPwqJwIg2B3DYdt7goLjvYzZ-P-5_7Is3BP5EedW1NKhbXLQ6Yz0oGYW52khXAlr_HKeJHGR5OZ-iD3GjoqRUqUNJ07CAQ6GxPw0WKJwXKKueAmKQyNeXVzqv7W5cRTobxh2YZeJ7uesGKxWtZElxQklYXOxLy3mevXAhMqJXJdnnN3h-fywzoWUpojD0/s260/jadi-pewaris-cover.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 46,
+          "u": "?ch=46",
+          "d": "2026-12-09",
+          "images": 104
+        },
+        {
+          "n": 47,
+          "u": "?ch=47",
+          "d": "2026-12-23",
+          "images": 106
+        },
+        {
+          "n": 48,
+          "u": "?ch=48",
+          "d": "2026-12-23",
+          "images": 92
+        }
+      ],
+      "latest": {
+        "n": 48,
+        "u": "?ch=48",
+        "d": "2026-12-23"
+      },
+      "upd": "2026-12-23",
+      "ts": "2026-12-28T10:24:44+07:00",
+      "total": 48
     }
   ]
 }
