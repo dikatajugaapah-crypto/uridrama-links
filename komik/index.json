@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1480,
+  "total": 1481,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62033,6 +62033,45 @@
       "upd": "2026-12-10",
       "ts": "2026-12-28T08:08:34+07:00",
       "total": 299
+    },
+    {
+      "title": "Beautiful Legends",
+      "link": "https://www.okomikyaki.top/2026/12/beautiful-legends.html",
+      "slug": "beautiful-legends",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLp4Bc9SAUfotSdo-HfXisDeL1M_iL8UGNkVW5qn-KPtLToiEJB99Xk4gJHlU7GRKhifyzJXj0gasL7IDhs0eXzjEW7m1Qiq7OObT9cvNGlf7qCFCZ8VmgHf4bsD0_lYHU9SNssMmk1HYOPbiccds3tVh_TQuc91YChzwpT-zMkshzKNjst45-ep1pdil/s260/beautiful-legends.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Shounen",
+        "Manhua"
+      ],
+      "rate": "13+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-12-09",
+          "images": 35
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-12-09",
+          "images": 29
+        }
+      ],
+      "latest": {
+        "n": 2,
+        "u": "?ch=2",
+        "d": "2026-12-09"
+      },
+      "upd": "2026-12-09",
+      "ts": "2026-12-28T08:12:30+07:00",
+      "total": 2
     }
   ]
 }
