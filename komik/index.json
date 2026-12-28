@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1482,
+  "total": 1483,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62118,6 +62118,49 @@
       "upd": "2026-12-02",
       "ts": "2026-12-28T08:20:39+07:00",
       "total": 54
+    },
+    {
+      "title": "I Was Immediately Mistaken for a Monster Genius Actor",
+      "link": "https://www.okomikyaki.top/2026/12/i-was-immediately-mistaken-for-a-monster-genius-actor.html",
+      "slug": "i-was-immediately-mistaken-for-a-monster-genius-actor",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6t0LX50wIixFhEBSyOCU31oExQo_DkwE68PfZoR-cwxiUf-h-x8JZSUmkIVZDM9nWKwReZpG0DWgzlOiBCkjWvo9dFLsIjvqHSBQbc8kB2cUxZ1Fd_dRBecb8DZ4A8yVIVZe0PKOk8p8RMo4jkLXxKFXx_W7zElvJSe0kT89ldwkzLq0ZF3OrWj1u5rm-/s260/i-was-immediately-mistaken-for-a-monster-genius-actor.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Seinen",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 122,
+          "u": "?ch=122",
+          "d": "2026-12-09",
+          "images": 129
+        },
+        {
+          "n": 123,
+          "u": "?ch=123",
+          "d": "2026-12-19",
+          "images": 105
+        },
+        {
+          "n": 124,
+          "u": "?ch=124",
+          "d": "2026-12-21",
+          "images": 113
+        }
+      ],
+      "latest": {
+        "n": 124,
+        "u": "?ch=124",
+        "d": "2026-12-21"
+      },
+      "upd": "2026-12-21",
+      "ts": "2026-12-28T08:30:23+07:00",
+      "total": 124
     }
   ]
 }
