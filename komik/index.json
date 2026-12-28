@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1487,
+  "total": 1488,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62348,6 +62348,51 @@
       "upd": "2026-12-10",
       "ts": "2026-12-28T09:28:08+07:00",
       "total": 96
+    },
+    {
+      "title": "Kimi to Issho ja Mama Naranai",
+      "link": "https://www.okomikyaki.top/2026/12/kimi-to-issho-ja-mama-naranai.html",
+      "slug": "kimi-to-issho-ja-mama-naranai",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8wQtHX_Ni9_UEwkbJtXnUm76VsvH-Jup5RD-J_YRMMonkd4zXi3WUC9vsoSwWKFm_GI8qBguGFAPQYrMswS698OUjdX93rSoYXWv8eGm3NU21dWgCv9wAOPMbwKZKaVavV1AQ6UW8f2h1VXOZ3XK_BeFTEkQlQvT3T-n6qjQP874vi_f-dQetEN4T-0un/s260/kimi-to-issho-ja-mama-naranai.jpg",
+      "labels": [
+        "Comedy",
+        "Romance",
+        "School Life",
+        "Shounen",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-12-19",
+          "images": 28
+        },
+        {
+          "n": 2,
+          "u": "?ch=2",
+          "d": "2026-12-19",
+          "images": 29
+        },
+        {
+          "n": 3,
+          "u": "?ch=3",
+          "d": "2026-12-23",
+          "images": 26
+        }
+      ],
+      "latest": {
+        "n": 3,
+        "u": "?ch=3",
+        "d": "2026-12-23"
+      },
+      "upd": "2026-12-23",
+      "ts": "2026-12-28T09:34:57+07:00",
+      "total": 3
     }
   ]
 }
