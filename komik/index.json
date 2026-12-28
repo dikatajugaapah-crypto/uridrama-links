@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1492,
+  "total": 1493,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62574,6 +62574,51 @@
       "upd": "2026-12-26",
       "ts": "2026-12-28T10:03:53+07:00",
       "total": 44
+    },
+    {
+      "title": "Shura Youjo no Eiyuutan ~Hanpa-sha to Iwa Reta Youhei, Youjo ni Tensei Shite Nariagaru~",
+      "link": "https://www.okomikyaki.top/2026/12/shura-youjo-no-eiyuutan-hanpa-sha-to-iwa-reta-youhei-youjo-ni-tensei-shite-nariagaru.html",
+      "slug": "shura-youjo-no-eiyuutan-hanpa-sha-to-iwa-reta-youhei-youjo-ni-tensei-shite-nariagaru",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg9DXCgpdcRPq_OoFBOxlEQb87QSrp_1oYC58hK5WeKPpt4ck0uWlPK8gN_ZqyGwEC0GuO4IH9PVrUh2AZADZ88CA4Em7-CWFLcsC5GZEgS0r5Ht5eFTcnCOa7Z2olX2yeLEPUFbOSziGLcq91Pl0BttcNdxc4Ttp1KXTmmY3sFJMuT9UtN-AN79KkEjuA/s260/shura-youjo.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Military",
+        "Reincarnation",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-12-02",
+          "images": 38
+        },
+        {
+          "n": 24,
+          "u": "?ch=24",
+          "d": "2026-12-09",
+          "images": 20
+        },
+        {
+          "n": 25,
+          "u": "?ch=25",
+          "d": "2026-12-17",
+          "images": 32
+        }
+      ],
+      "latest": {
+        "n": 25,
+        "u": "?ch=25",
+        "d": "2026-12-17"
+      },
+      "upd": "2026-12-17",
+      "ts": "2026-12-28T10:08:57+07:00",
+      "total": 25
     }
   ]
 }
