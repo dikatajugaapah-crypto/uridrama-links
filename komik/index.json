@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1491,
+  "total": 1492,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62529,6 +62529,51 @@
       "upd": "2026-12-09",
       "ts": "2026-12-28T09:56:36+07:00",
       "total": 70
+    },
+    {
+      "title": "Takou no Hiki wo Tasuketara, Otomodachi kara Hajimeru Koto ni narimashita (After Helping “Ice Princess” from Another School, I Decided to Start As a Friend)",
+      "link": "https://www.okomikyaki.top/2026/12/takou-no-hiki-wo-tasuketara-otomodachi-kara-hajimeru-koto-ni-narimashita-after-helping-ice-princess-from-another-school-i-decided-to-start-as-a-friend.html",
+      "slug": "takou-no-hiki-wo-tasuketara-otomodachi-kara-hajimeru-koto-ni-narimashita-after-helping-ice-princess-from-another-school-i-decided-to-start-as-a-friend",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3etxVGEVUhBh6SjzWOa6AUhbHdc2evks1bkZbsXcowQq_u0r2TSNVlCV2VDOv3AevkpRnN1nbGdzFWY1K7i2sgNK9wqmaumfYy9MALzy_7p3_tbwx6rOnIhGdr3HXa3339BEZ0x8QkdGa2VYzLqgpXM5J5p9iiRK9mXy8mC3N-SRGWVVtZVpLYn8H8mPO/s260/takou-no-hiki.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "School Life",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 24.2,
+          "u": "?ch=24.2",
+          "d": "2026-11-26",
+          "images": 17
+        },
+        {
+          "n": 25.1,
+          "u": "?ch=25.1",
+          "d": "2026-12-09",
+          "images": 21
+        },
+        {
+          "n": 25.2,
+          "u": "?ch=25.2",
+          "d": "2026-12-26",
+          "images": 16
+        }
+      ],
+      "latest": {
+        "n": 25.2,
+        "u": "?ch=25.2",
+        "d": "2026-12-26"
+      },
+      "upd": "2026-12-26",
+      "ts": "2026-12-28T10:03:53+07:00",
+      "total": 44
     }
   ]
 }
