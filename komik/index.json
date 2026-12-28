@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1481,
+  "total": 1482,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62072,6 +62072,52 @@
       "upd": "2026-12-09",
       "ts": "2026-12-28T08:12:30+07:00",
       "total": 2
+    },
+    {
+      "title": "The Eight Empresses Betrayed Me, Only to Deeply Regret It After Being Reborn",
+      "link": "https://www.okomikyaki.top/2026/12/the-eight-empresses-betrayed-me-only-to-deeply-regret-it-after-being-reborn.html",
+      "slug": "the-eight-empresses-betrayed-me-only-to-deeply-regret-it-after-being-reborn",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilGDq6US-uzESw2PSqfDt72BP3jUvc6BlEhEiK1hrjuHVgw8X1zXiXJepGy1QC1mL3T9_g0RLuhKu_dMmQLJ9ZlP_l4_9lW_wfJ4yqJhIDxTZnr0cOQa2dI6XHeZieieudHTAMtAb9u9xaucHkIWDR6ZgIQa1-djbOKu-a-Jd1pOqyh3GFnxwpXaR-8qTS/s260/the-eight-empresses-betrayed-me-only-to-deeply-regret-it-after-being-reborn.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Harem",
+        "Historical",
+        "Romance",
+        "Manhua"
+      ],
+      "rate": "15+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 52,
+          "u": "?ch=52",
+          "d": "2026-11-27",
+          "images": 42
+        },
+        {
+          "n": 53,
+          "u": "?ch=53",
+          "d": "2026-12-01",
+          "images": 35
+        },
+        {
+          "n": 54,
+          "u": "?ch=54",
+          "d": "2026-12-02",
+          "images": 35
+        }
+      ],
+      "latest": {
+        "n": 54,
+        "u": "?ch=54",
+        "d": "2026-12-02"
+      },
+      "upd": "2026-12-02",
+      "ts": "2026-12-28T08:20:39+07:00",
+      "total": 54
     }
   ]
 }
