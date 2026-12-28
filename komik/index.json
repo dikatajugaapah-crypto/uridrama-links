@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1484,
+  "total": 1485,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62206,6 +62206,56 @@
       "upd": "2026-12-23",
       "ts": "2026-12-28T08:55:35+07:00",
       "total": 453
+    },
+    {
+      "title": "Sono Akuyaku Kizoku, Mama Heroine ga Suki Sugiru ~Shinshi na Doryoku de Saikyou to Nari Fuguu na Oshi Chara Tasukemakuru~",
+      "link": "https://www.okomikyaki.top/2026/12/sono-akuyaku-kizoku-mama-heroine-ga-suki-sugiru-shinshi-na-doryoku-de-saikyou-to-nari-fuguu-na-oshi-chara-tasukemakuru.html",
+      "slug": "sono-akuyaku-kizoku-mama-heroine-ga-suki-sugiru-shinshi-na-doryoku-de-saikyou-to-nari-fuguu-na-oshi-chara-tasukemakuru",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAMyDbU96D8dfLzaxN6Jb-Y3qErPSHwtf-exMpsE50wmNmrFJHatUHDrTM4MNM9Y5u3eTs_5YetCA8LkZqchraGlnjY9stA4XELEwGau5yvQpaSjKI2Yqu71nEwjL0aiOCmgtfMvX7b4fiLJ65tPjviEHLEPwj0BSHUIcvYeHQjXRoa6o-dK9S4XPTlpQE/s260/sono-akuyaku.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Ecchi",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Romance",
+        "Seinen",
+        "Manga"
+      ],
+      "rate": "17+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 58.5,
+          "u": "?ch=58.5",
+          "d": "2026-01-26",
+          "images": 16
+        },
+        {
+          "n": 59,
+          "u": "?ch=59",
+          "d": "2026-12-16",
+          "images": 18
+        },
+        {
+          "n": 60,
+          "u": "?ch=60",
+          "d": "2026-12-23",
+          "images": 22
+        }
+      ],
+      "latest": {
+        "n": 60,
+        "u": "?ch=60",
+        "d": "2026-12-23"
+      },
+      "upd": "2026-12-23",
+      "ts": "2026-12-28T09:02:56+07:00",
+      "total": 60
     }
   ]
 }
