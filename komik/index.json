@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1488,
+  "total": 1489,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62393,6 +62393,52 @@
       "upd": "2026-12-23",
       "ts": "2026-12-28T09:34:57+07:00",
       "total": 3
+    },
+    {
+      "title": "I Became the Target of the Harem in Another World",
+      "link": "https://www.okomikyaki.top/2026/12/i-became-the-target-of-the-harem-in-another-world.html",
+      "slug": "i-became-the-target-of-the-harem-in-another-world",
+      "date": "2026-12-28",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKrR7rbBhTyaqxV2t3Ztv8S9TAY5E-rtGRU3CLzzD0CcGJZC631fecpMLqNUi_dilK0V1KyyNVfAu314h9_-6s7DEiEP4PjPaMQ1SVPECBZ8A2bn2x_chFj8unk7q_uH3tQiFJPbrr6nT-lIypIwbgmGUZqbWLAmqEy89HzBU0K3U6yLGIehNIagaGp7EM/s260/i-became-the-target-of-the-harem-in-another-world.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Harem",
+        "Isekai",
+        "Romance",
+        "Manhwa"
+      ],
+      "rate": "15+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 53,
+          "u": "?ch=53",
+          "d": "2026-12-05",
+          "images": 36
+        },
+        {
+          "n": 54,
+          "u": "?ch=54",
+          "d": "2026-12-07",
+          "images": 40
+        },
+        {
+          "n": 55,
+          "u": "?ch=55",
+          "d": "2026-12-09",
+          "images": 46
+        }
+      ],
+      "latest": {
+        "n": 55,
+        "u": "?ch=55",
+        "d": "2026-12-09"
+      },
+      "upd": "2026-12-09",
+      "ts": "2026-12-28T09:38:22+07:00",
+      "total": 55
     }
   ]
 }
