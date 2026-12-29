@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1496,
+  "total": 1497,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62771,6 +62771,49 @@
       "upd": "2026-12-23",
       "ts": "2026-12-28T10:57:42+07:00",
       "total": 334
+    },
+    {
+      "title": "Karetsu na Seijo-sama",
+      "link": "https://www.okomikyaki.top/2026/12/karetsu-na-seijo-sama.html",
+      "slug": "karetsu-na-seijo-sama",
+      "date": "2026-12-29",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJWV_n6FJIiCM_u0nYNzb64ye_bKS8qEz2eITCkE0bDrtcATyR-Bn41kshPENHojZsNGeY4rh8k4evdqG4yjJz2DC0yrTd0nWxtlI82Bz6riVKZWnXX3uJC5Uug9viksMM-W-VE0Z7GYAR4xg0D4VtaUYo8mmEq752GgL9cwmH3uyC0Tv7DRCxz3qN1Ddr/s260/karetsu-na-seijo-sama.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-12-09",
+          "images": 26
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-12-09",
+          "images": 37
+        },
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-12-24",
+          "images": 43
+        }
+      ],
+      "latest": {
+        "n": 13,
+        "u": "?ch=13",
+        "d": "2026-12-24"
+      },
+      "upd": "2026-12-24",
+      "ts": "2026-12-29T08:56:21+07:00",
+      "total": 13
     }
   ]
 }
