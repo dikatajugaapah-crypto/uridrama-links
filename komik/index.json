@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1497,
+  "total": 1498,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62814,6 +62814,40 @@
       "upd": "2026-12-24",
       "ts": "2026-12-29T08:56:21+07:00",
       "total": 13
+    },
+    {
+      "title": "Shibou Route Kakutei no Akuyaku Kizoku ~Doryoku Shinai Chou Tensai Majutsushi ni Tensei Shita Ore",
+      "link": "https://www.okomikyaki.top/2026/12/shibou-route-kakutei-no-akuyaku-kizoku-doryoku-shinai-chou-tensai-majutsushi-ni-tensei-shita-ore.html",
+      "slug": "shibou-route-kakutei-no-akuyaku-kizoku-doryoku-shinai-chou-tensai-majutsushi-ni-tensei-shita-ore",
+      "date": "2026-12-29",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhn66Je6bQeLdDFYfWEAGmKjBSyPWPVNwI6EoggRCiKSWBrcBzwP2CqLnYjGKS83N_TCqlKLxRKhaeYaTldHy2FSauKMbEgoMK2AUdmXRfaKXDveUngA5WXNTxAfWS71LrCfzaWjtzi5SMEsllmU5YYdeM2tv3W0Ti-14S2k6cjnC-8d4jilInZDhIeiPH/s260/shibou-route-kakutei-no-akuyaku-kizoku-doryoku-shinai-chou-tensai-majutsushi-ni-tensei-shita-ore.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Reincarnation",
+        "Magic",
+        "Villain",
+        "Isekai",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 1,
+          "u": "?ch=1",
+          "d": "2026-12-09",
+          "images": 55
+        }
+      ],
+      "latest": {
+        "n": 1,
+        "u": "?ch=1",
+        "d": "2026-12-09"
+      },
+      "upd": "2026-12-09",
+      "ts": "2026-12-29T09:01:43+07:00",
+      "total": 1
     }
   ]
 }
