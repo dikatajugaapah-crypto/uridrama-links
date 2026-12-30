@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1521,
+  "total": 1522,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63892,6 +63892,49 @@
       "upd": "2026-12-17",
       "ts": "2026-12-30T11:55:30+07:00",
       "total": 20
+    },
+    {
+      "title": "Intai Shita Saikyou Ansatsusha wa Henkyou no Shima de Shizuka ni Kurashitai",
+      "link": "https://www.okomikyaki.top/2026/12/intai-shita-saikyou-ansatsusha-wa-henkyou-no-shima-de-shizuka-ni-kurashitai.html",
+      "slug": "intai-shita-saikyou-ansatsusha-wa-henkyou-no-shima-de-shizuka-ni-kurashitai",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5e_Ki8BvrxiWqlHC2UxR_uDAlkz7JMjY-LDO_BFxjNohz6tslqdJvn2lewyTDWrRfMtEnawSLxdEYO6heu6YP0boat8QedW2K8jo4kFrx8T74RluEb9z6ciXYrGynULoZEfBkDjtLWETYNTG662hEzjYzkvjMt1KY8-Gbzf1WjTKNG3o1xy8I7NHU6266/s260/intai-shita-saikyou-ansatsusha-wa-henkyou-no-shima-de-shizuka-ni-kurashitai.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Crime",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-12-08",
+          "images": 28
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-12-08",
+          "images": 28
+        },
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-12-22",
+          "images": 28
+        }
+      ],
+      "latest": {
+        "n": 13,
+        "u": "?ch=13",
+        "d": "2026-12-22"
+      },
+      "upd": "2026-12-22",
+      "ts": "2026-12-30T12:01:35+07:00",
+      "total": 13
     }
   ]
 }
