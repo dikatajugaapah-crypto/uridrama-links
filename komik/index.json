@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1527,
+  "total": 1528,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -64159,6 +64159,51 @@
       "upd": "2026-12-18",
       "ts": "2026-12-30T12:37:59+07:00",
       "total": 26
+    },
+    {
+      "title": "Reverend Insanity (Remake)",
+      "link": "https://www.okomikyaki.top/2026/12/reverend-insanity-remake.html",
+      "slug": "reverend-insanity-remake",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgz4TgbFpZVBA7B5k40SQmqSHKKkMpjz7FyiATs5cG4kw4vjS-Yhy9NmcO4gDguJ2Hg6l5ozkC3AbtNN_Fhter9HN0GOLRK_ZoP6v_QaEs1-hz65RP-4T82WCw0mmUlxaM9oP8vMEgZAxi7VcG2rN0UWo8a4ltxQLyEy5nuRWPSztkCPKZGqHCPmx6L5m3k/s260/reverend-insanity-remake.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts",
+        "Reincarnation",
+        "Manhua"
+      ],
+      "rate": null,
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 34,
+          "u": "?ch=34",
+          "d": "2026-08-10",
+          "images": 60
+        },
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-08-10",
+          "images": 58
+        },
+        {
+          "n": 36,
+          "u": "?ch=36",
+          "d": "2026-08-10",
+          "images": 56
+        }
+      ],
+      "latest": {
+        "n": 36,
+        "u": "?ch=36",
+        "d": "2026-08-10"
+      },
+      "upd": "2026-08-10",
+      "ts": "2026-12-30T12:42:32+07:00",
+      "total": 36
     }
   ]
 }
