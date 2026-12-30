@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1524,
+  "total": 1525,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -64023,6 +64023,53 @@
       "upd": "2026-12-21",
       "ts": "2026-12-30T12:16:27+07:00",
       "total": 14
+    },
+    {
+      "title": "Dungeon ni Hisomu Yandere na Kanojo ni Ore wa Nando mo Korosareru",
+      "link": "https://www.okomikyaki.top/2026/12/dungeon-ni-hisomu-yandere-na-kanojo-ni-ore-wa-nando-mo-korosareru.html",
+      "slug": "dungeon-ni-hisomu-yandere-na-kanojo-ni-ore-wa-nando-mo-korosareru",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtrtWK6Z9Pz8KJ6bEerty8aGTpcSUiJx2u0GfirXYwtJL4hW6XZi52CCoB2hDtAatlzhRZpB_ubKYrQSKxX-tw9uKbsxzYl1P99i1i7Ouf9Kj9Kph-13hanQ_hy_aNoMe3LqnhSG9_wzbp66xSS86P2sxBrPwFYI_2C6xXDIcMEYzRdFZzZlkyiHYxP8p2/s260/dungeon-ni-hisomu-yandere-na-kanojo-ni-ore-wa-nando-mo-korosareru.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Horror",
+        "Psychological",
+        "Romance",
+        "Yandere",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 39,
+          "u": "?ch=39",
+          "d": "2025-12-01",
+          "images": 35
+        },
+        {
+          "n": 40.1,
+          "u": "?ch=40.1",
+          "d": "2026-12-08",
+          "images": 20
+        },
+        {
+          "n": 40.2,
+          "u": "?ch=40.2",
+          "d": "2026-12-08",
+          "images": 22
+        }
+      ],
+      "latest": {
+        "n": 40.2,
+        "u": "?ch=40.2",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-08",
+      "ts": "2026-12-30T12:21:19+07:00",
+      "total": 47
     }
   ]
 }
