@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1513,
+  "total": 1514,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63536,6 +63536,52 @@
       "upd": "2026-12-08",
       "ts": "2026-12-30T10:35:43+07:00",
       "total": 96
+    },
+    {
+      "title": "Sennou Sukiru de Isekai Musou!? ~ Sukiru ga Baretara Shokei Sareru node Kenzen Seijitsu ni Ikiyou to Shitara, Nazeka Bishoujo-tachi ni Aisarete iru Ken ni Tsuite ~",
+      "link": "https://www.okomikyaki.top/2026/12/sennou-sukiru-de-isekai-musou-sukiru-ga-baretara-shokei-sareru-node-kenzen-seijitsu-ni-ikiyou-to-shitara-nazeka-bishoujo-tachi-ni-aisarete-iru-ken-ni-tsuite.html",
+      "slug": "sennou-sukiru-de-isekai-musou-sukiru-ga-baretara-shokei-sareru-node-kenzen-seijitsu-ni-ikiyou-to-shitara-nazeka-bishoujo-tachi-ni-aisarete-iru-ken-ni-tsuite",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy99KkPjCNFKd13mtiqR_jhvpG1pAjif36wBn8TXcXGvzMzJn5jBcol4oHirRaSdNMrcmDAfVVEEusy8IUzYzj1kVvRSkk7at_vtFcJE-Flq3I9k1-HNfYhCDPPCS2nNsVk-rk3_-Z65Gs7RpF_MkUokycmhNjD_HLaq4yefXviJPuJIizY_i-n3HSFJCI/s260/sennou-sukiru-de-isekai-musou-sukiru-ga-baretara-shokei-sareru-node-kenzen-seijitsu-ni-ikiyou-to-shitara-nazeka-bishoujo-tachi-ni-aisarete-iru-ken-ni-tsuite.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Isekai",
+        "Super Power",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-09-12",
+          "images": 20
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-11-07",
+          "images": 19
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-12-08",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 7,
+        "u": "?ch=7",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-08",
+      "ts": "2026-12-30T10:42:14+07:00",
+      "total": 7
     }
   ]
 }
