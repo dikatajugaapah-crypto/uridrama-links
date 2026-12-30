@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1516,
+  "total": 1517,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63671,6 +63671,49 @@
       "upd": "2026-12-18",
       "ts": "2026-12-30T10:56:19+07:00",
       "total": 65
+    },
+    {
+      "title": "My Unbeatable Passive Skill Lets Me Deal Massive Damage!",
+      "link": "https://www.okomikyaki.top/2026/12/my-unbeatable-passive-skill-lets-me-deal-massive-damage.html",
+      "slug": "my-unbeatable-passive-skill-lets-me-deal-massive-damage",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuNPFu7WWVRIHaD28HfLuAJ66UPGC25b7s6ZAYqP7crX3_uo_pKBQp06FrsU1NGh99pNG42Wnm9cPCZsN3Dmz8TjuRU8Z1RJa0nzJxXcBGyuP_aBZiXTlygv_rE95e1cd8d4O3nS_3C1XA_iQD_qQZJIRw01fRtAH_g4V1O258bBPAB9LjTV2INsoahvgS/s260/my-unbeatable-passive-skill-lets-me-deal-massive-damage.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Super Power",
+        "Manhua"
+      ],
+      "rate": null,
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 170,
+          "u": "?ch=170",
+          "d": "2026-11-30",
+          "images": 93
+        },
+        {
+          "n": 171,
+          "u": "?ch=171",
+          "d": "2026-12-08",
+          "images": 93
+        },
+        {
+          "n": 172,
+          "u": "?ch=172",
+          "d": "2026-12-22",
+          "images": 81
+        }
+      ],
+      "latest": {
+        "n": 172,
+        "u": "?ch=172",
+        "d": "2026-12-22"
+      },
+      "upd": "2026-12-22",
+      "ts": "2026-12-30T11:07:02+07:00",
+      "total": 172
     }
   ]
 }
