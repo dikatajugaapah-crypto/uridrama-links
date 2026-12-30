@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1512,
+  "total": 1513,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63491,6 +63491,51 @@
       "upd": "2026-12-08",
       "ts": "2026-12-30T10:23:01+07:00",
       "total": 7
+    },
+    {
+      "title": "Emperor of Solo Play",
+      "link": "https://www.okomikyaki.top/2026/12/emperor-of-solo-play.html",
+      "slug": "emperor-of-solo-play",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicJU1-3p0w4HgIKMngN1JYJE8zVf_F-sEadmulAKxlx_RClgSQ46P-BLMvYMgLvDnrH7qFvGXHXhdbXTDIJ_VZ5Cx-xr9zyiOaHkmC63ghn4D639aC_4N-J_v-2K0kEkIEnm16AL-lcP-coyJCdbqjsytUko3EA74HpctipkEtjoEfb0lRgZX_Jg52sbuh/s260/emperor-of-solo-play.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Game",
+        "Virtual Reality",
+        "Manhwa"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 94,
+          "u": "?ch=94",
+          "d": "2026-11-07",
+          "images": 155
+        },
+        {
+          "n": 95,
+          "u": "?ch=95",
+          "d": "2026-12-08",
+          "images": 156
+        },
+        {
+          "n": 96,
+          "u": "?ch=96",
+          "d": "2026-12-08",
+          "images": 137
+        }
+      ],
+      "latest": {
+        "n": 96,
+        "u": "?ch=96",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-08",
+      "ts": "2026-12-30T10:35:43+07:00",
+      "total": 96
     }
   ]
 }
