@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1502,
+  "total": 1503,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63048,6 +63048,49 @@
       "upd": "2026-12-15",
       "ts": "2026-12-30T08:38:15+07:00",
       "total": 76
+    },
+    {
+      "title": "Futari Bus",
+      "link": "https://www.okomikyaki.top/2026/12/futari-bus.html",
+      "slug": "futari-bus",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoOCRjPcll0HZ_S4ZeLgRQ9mFFDzeVEI97FCw3g75E0sEEDXewtwsQsX3VTDvP5JE3_-PfwjlMLzIDPv7YWYuv6dfKXgenx0byPZczUWgugWPHK7N4p8rkhg1vLErI9XkrLc1HAvnRVZM8rRNfn386nae5AjXrxUnZZw2SLdtS5cvmLnuS6mM7YEtcGeno/s260/futari-bus.jpg",
+      "labels": [
+        "Romance",
+        "Drama",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 55,
+          "u": "?ch=55",
+          "d": "2026-11-25",
+          "images": 21
+        },
+        {
+          "n": 56,
+          "u": "?ch=56",
+          "d": "2026-12-02",
+          "images": 21
+        },
+        {
+          "n": 57,
+          "u": "?ch=57",
+          "d": "2026-12-09",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 57,
+        "u": "?ch=57",
+        "d": "2026-12-09"
+      },
+      "upd": "2026-12-09",
+      "ts": "2026-12-30T08:45:28+07:00",
+      "total": 57
     }
   ]
 }
