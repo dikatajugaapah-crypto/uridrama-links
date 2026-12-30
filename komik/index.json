@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1534,
+  "total": 1535,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -64467,6 +64467,52 @@
       "upd": "2026-12-06",
       "ts": "2026-12-30T13:38:48+07:00",
       "total": 39
+    },
+    {
+      "title": "Spy X Family",
+      "link": "https://www.okomikyaki.top/2026/12/spy-x-family.html",
+      "slug": "spy-x-family",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLMuKdZpDs7s0V4oSBBvdQvtYZIm4zWy4HPvQyj_oFbSah9yqmWABcR-Jdx-LxDSCVL568h4H-wwJPhzcIrEMfPdh4jrnqBCFShYZeWraeffe3CYHonxtFOpoCYeetjoxGMJuQ_tsEoLeBGG9nxn248no910q_sToBCCYqxEQCdTChsrzTQvhYndgiin2V/s260/spy-x-family.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Romance",
+        "Family",
+        "Drama",
+        "Super Power",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 144,
+          "u": "?ch=144",
+          "d": "2026-11-22",
+          "images": 19
+        },
+        {
+          "n": 145,
+          "u": "?ch=145",
+          "d": "2026-12-06",
+          "images": 19
+        },
+        {
+          "n": 146,
+          "u": "?ch=146",
+          "d": "2026-12-21",
+          "images": 16
+        }
+      ],
+      "latest": {
+        "n": 146,
+        "u": "?ch=146",
+        "d": "2026-12-21"
+      },
+      "upd": "2026-12-21",
+      "ts": "2026-12-30T13:54:32+07:00",
+      "total": 146
     }
   ]
 }
