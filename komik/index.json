@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1530,
+  "total": 1531,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -64292,6 +64292,50 @@
       "upd": "2026-12-22",
       "ts": "2026-12-30T13:00:23+07:00",
       "total": 121
+    },
+    {
+      "title": "Akari the Final Boss Girl ~I'm Going to the Modern Age to Find Someone Stronger Than Me~",
+      "link": "https://www.okomikyaki.top/2026/12/akari-the-final-boss-girl-im-going-to-the-modern-age-to-find-someone-stronger-than-me.html",
+      "slug": "akari-the-final-boss-girl-im-going-to-the-modern-age-to-find-someone-stronger-than-me",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5NhInatoQLY6MqFZWKx2Jx3iLZUM9WffdTyXGiDM4uYrrr41017DgcWa7huOto1IcEK6mrd48dpZcmGop31CrVZXH2aU1zT_XW5a6HVeNnFT4RX215fqAHj9B_kLCtRmWf3eVN-esUI7Gpmt5G6bkR-sR47pPM3FRHc1nHr9maNmybI8bxaPfiWnMRysj/s260/akari-the-final-boss-girl-im-going-to-the-modern-age-to-find-someone-stronger-than-me.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Supernatural",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 107,
+          "u": "?ch=107",
+          "d": "2026-12-07",
+          "images": 43
+        },
+        {
+          "n": 108,
+          "u": "?ch=108",
+          "d": "2026-12-19",
+          "images": 46
+        },
+        {
+          "n": 109,
+          "u": "?ch=109",
+          "d": "2026-12-24",
+          "images": 50
+        }
+      ],
+      "latest": {
+        "n": 109,
+        "u": "?ch=109",
+        "d": "2026-12-24"
+      },
+      "upd": "2026-12-24",
+      "ts": "2026-12-30T13:10:36+07:00",
+      "total": 109
     }
   ]
 }
