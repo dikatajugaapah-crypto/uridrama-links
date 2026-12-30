@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1510,
+  "total": 1511,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63400,6 +63400,51 @@
       "upd": "2026-12-08",
       "ts": "2026-12-30T10:14:06+07:00",
       "total": 17
+    },
+    {
+      "title": "Risou no Kanojo",
+      "link": "https://www.okomikyaki.top/2026/12/risou-no-kanojo.html",
+      "slug": "risou-no-kanojo",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY6-cfPZ1z5GsqdzPJcOCESsBl9vwv5nrDzbP9Mjsf01YIWe4uB5NdbhOEvnwAqdsGIWmEYRrnB7lDhyphenhyphenZISDNMCZW88rlmm0vwuj7WBjm4QGb6CzuYz9jazXNODcZtsc6PT21lfEpUY0pnoyynXn_kWhRgHvuip6bzK-OLS9lqEI2SMnNfmf7sffYBKFPu/s260/risou-no-kanojo.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "School",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 30,
+          "u": "?ch=30",
+          "d": "2026-12-02",
+          "images": 16
+        },
+        {
+          "n": 30.5,
+          "u": "?ch=30.5",
+          "d": "2026-12-08",
+          "images": 3
+        },
+        {
+          "n": 31,
+          "u": "?ch=31",
+          "d": "2026-12-25",
+          "images": 14
+        }
+      ],
+      "latest": {
+        "n": 31,
+        "u": "?ch=31",
+        "d": "2026-12-25"
+      },
+      "upd": "2026-12-25",
+      "ts": "2026-12-30T10:18:32+07:00",
+      "total": 31
     }
   ]
 }
