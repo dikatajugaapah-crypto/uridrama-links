@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1519,
+  "total": 1520,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63801,6 +63801,53 @@
       "upd": "2026-12-07",
       "ts": "2026-12-30T11:42:15+07:00",
       "total": 287
+    },
+    {
+      "title": "Isekai Tensei Slum Machi kara no Nariagari – Saishuya Ryou wo shite Gohan Tabete Slow Life surun da",
+      "link": "https://www.okomikyaki.top/2026/12/isekai-tensei-slum-machi-kara-no-nariagari-saishuya-ryou-wo-shite-gohan-tabete-slow-life-surun-da.html",
+      "slug": "isekai-tensei-slum-machi-kara-no-nariagari-saishuya-ryou-wo-shite-gohan-tabete-slow-life-surun-da",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinuWcqk9gDLb_IvWdsqC83J1wo1SP0HScVJeM-UsxMO_lc0wXVWCEjnxj4CHFHPhEoL69OCLJziOLW37zFCpXJlKiYix2u4FbuchHPp2uWYU_myM2mu_oTrrCRxfhkzjzxZH8UtS4t1itcTrO2XwOisct-LjdEMK6sAlgqBOwxY7CKG2eVjNuYzXfEbb2N/s260/isekai-tensei-slum-machi-kara-no-nariagari-saishuya-ryou-wo-shite-gohan-tabete-slow-life-surun-da.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Isekai",
+        "Reincarnation",
+        "Cooking",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2025-12-06",
+          "images": 33
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-12-05",
+          "images": 33
+        },
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-12-08",
+          "images": 35
+        }
+      ],
+      "latest": {
+        "n": 13,
+        "u": "?ch=13",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-08",
+      "ts": "2026-12-30T11:51:24+07:00",
+      "total": 13
     }
   ]
 }
