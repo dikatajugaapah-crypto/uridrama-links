@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1505,
+  "total": 1506,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63179,6 +63179,50 @@
       "upd": "2026-12-23",
       "ts": "2026-12-30T09:35:03+07:00",
       "total": 372
+    },
+    {
+      "title": "Chicchakute Dekakute Kawaii Nanase-san o Kanchigai Moto-kare Kara Ubatte Shiawase ni Suru",
+      "link": "https://www.okomikyaki.top/2026/12/chicchakute-dekakute-kawaii-nanase-san-o-kanchigai-moto-kare-kara-ubatte.html",
+      "slug": "chicchakute-dekakute-kawaii-nanase-san-o-kanchigai-moto-kare-kara-ubatte-shiawase-ni-suru",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixRs1qhIU6QZeaPjjiDNHIN60DFCL0W6YSdbiKfp6rK-29X-EGYwBydNwC9atfz-9bY5sf54TxfqAHEU3PjZmY-w0Ae7Ug0x8bsoOftjnxwOQi17-LmpLMNpsgvDIKqaWWGmFORnOTtc6QpnizAu7QAtz9-QhLp8pFBihVAJIvCPs2DMUcZJUWi8YSV7mh/s260/chicchakute-dekakute-kawaii-nanase-san-o-kanchigai-moto-kare-kara-ubatte-shiawase-ni-suru.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 4.2,
+          "u": "?ch=4.2",
+          "d": "2026-11-05",
+          "images": 13
+        },
+        {
+          "n": 5.1,
+          "u": "?ch=5.1",
+          "d": "2026-11-25",
+          "images": 17
+        },
+        {
+          "n": 5.2,
+          "u": "?ch=5.2",
+          "d": "2026-12-08",
+          "images": 14
+        }
+      ],
+      "latest": {
+        "n": 5.2,
+        "u": "?ch=5.2",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-08",
+      "ts": "2026-12-30T09:43:30+07:00",
+      "total": 9
     }
   ]
 }
