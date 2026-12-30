@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1504,
+  "total": 1505,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63135,6 +63135,50 @@
       "upd": "2026-12-09",
       "ts": "2026-12-30T08:53:11+07:00",
       "total": 124
+    },
+    {
+      "title": "Blue Lock",
+      "link": "https://www.okomikyaki.top/2026/12/blue-lock.html",
+      "slug": "blue-lock",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie2M5jySxPGHJ-LoOV7FS8v3o4ZOlddT9c3jXH2wvNK5JbiYLTPk-dYjyo5BybZYYgjdjwBnkzkgAF15qss5J6srYpP9rM-EZVJ1eGOsxgivXl-YrFP2iYSbOUucSNCUclY4SasARdzrJkdYTIgighU4a9KDHcQCWSLeQSC8VfFVNf58NC7sD13JPo3rsM/s260/blue-lock.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Shounen",
+        "Sports",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 370.2,
+          "u": "?ch=370.2",
+          "d": "2026-11-30",
+          "images": 9
+        },
+        {
+          "n": 371,
+          "u": "?ch=371",
+          "d": "2026-12-09",
+          "images": 20
+        },
+        {
+          "n": 372,
+          "u": "?ch=372",
+          "d": "2026-12-23",
+          "images": 20
+        }
+      ],
+      "latest": {
+        "n": 372,
+        "u": "?ch=372",
+        "d": "2026-12-23"
+      },
+      "upd": "2026-12-23",
+      "ts": "2026-12-30T09:35:03+07:00",
+      "total": 372
     }
   ]
 }
