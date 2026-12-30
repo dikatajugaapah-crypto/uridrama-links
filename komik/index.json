@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1531,
+  "total": 1532,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -64336,6 +64336,50 @@
       "upd": "2026-12-24",
       "ts": "2026-12-30T13:10:36+07:00",
       "total": 109
+    },
+    {
+      "title": "Silent Transfer Student",
+      "link": "https://www.okomikyaki.top/2026/12/silent-transfer-student.html",
+      "slug": "silent-transfer-student",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwWpzmiAuvFzjcK2Ss7tQKR1TW9HcMx6OxPDm97r4GjKo5Vv69JK-NPv1GYRmT4B19T3JJoyf8tkaW5sbxKQgCYfm9sd3Kj8i6RPIof09I7g2fTHEFqMXbhaYXYX7M81YbfEdBP5CRPJDDsOej8g9ZuL7xYgt692lU5AUdbdoFEgF_uA11rzkooV4x26aw/s260/silent-transfer-student.jpg",
+      "labels": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "School Life",
+        "Manhwa"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 78,
+          "u": "?ch=78",
+          "d": "2026-10-18",
+          "images": 60
+        },
+        {
+          "n": 79,
+          "u": "?ch=79",
+          "d": "2026-10-25",
+          "images": 64
+        },
+        {
+          "n": 80,
+          "u": "?ch=80",
+          "d": "2026-12-07",
+          "images": 61
+        }
+      ],
+      "latest": {
+        "n": 80,
+        "u": "?ch=80",
+        "d": "2026-12-07"
+      },
+      "upd": "2026-12-07",
+      "ts": "2026-12-30T13:17:38+07:00",
+      "total": 80
     }
   ]
 }
