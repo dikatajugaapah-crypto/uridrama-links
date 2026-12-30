@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1509,
+  "total": 1510,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63355,6 +63355,51 @@
       "upd": "2026-12-08",
       "ts": "2026-12-30T10:09:23+07:00",
       "total": 23
+    },
+    {
+      "title": "Tensei shita Kuukan Mahoutsukai wa Shoutai Kakushite Medachitai",
+      "link": "https://www.okomikyaki.top/2026/12/tensei-shita-kuukan-mahoutsukai-wa-shoutai-kakushite-medachitai.html",
+      "slug": "tensei-shita-kuukan-mahoutsukai-wa-shoutai-kakushite-medachitai",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz8jdAHdsHfqW5Zzi_xb5GES7zL8hZr3ZHQl5zbhyLEXOR_NPlZusmD7EWCcSHdRox-Tp2Ht0KbcWJ2lfA33sLUcH_qL0-iMXcd9QSRW_IVRJC2Hp4zIxuGs2C5K0a4B-Xyo4J9nvRxZuq5n0dHtO3dgy_7guifh4L7jnvjO-b5CYw5DNqbIoXiA2LNF2g/s260/tensei-shita-kuukan-mahoutsukai-wa-shoutai-kakushite-medachitai.jpg",
+      "labels": [
+        "Action",
+        "Fantasy",
+        "Reincarnation",
+        "Magic",
+        "Adventure",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 15,
+          "u": "?ch=15",
+          "d": "2026-12-02",
+          "images": 29
+        },
+        {
+          "n": 16,
+          "u": "?ch=16",
+          "d": "2026-12-05",
+          "images": 17
+        },
+        {
+          "n": 17,
+          "u": "?ch=17",
+          "d": "2026-12-08",
+          "images": 28
+        }
+      ],
+      "latest": {
+        "n": 17,
+        "u": "?ch=17",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-08",
+      "ts": "2026-12-30T10:14:06+07:00",
+      "total": 17
     }
   ]
 }
