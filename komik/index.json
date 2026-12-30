@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1525,
+  "total": 1526,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -64070,6 +64070,51 @@
       "upd": "2026-12-08",
       "ts": "2026-12-30T12:21:19+07:00",
       "total": 47
+    },
+    {
+      "title": "Muteki Shonin no Isekai Nariagari Monogatari",
+      "link": "https://www.okomikyaki.top/2026/12/muteki-shonin-no-isekai-nariagari-monogatari.html",
+      "slug": "muteki-shonin-no-isekai-nariagari-monogatari",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghaRPLkvkvKNHwIFUKwPdbON27VakJx1kgK8P5rZ7fX_EQiT8uuKEuASFYd4oQytdL7O2ncC8LKQ346AW5WV5VldP9Egra4X1JbIRBUNQKLe_g9rVzLprBhfxl9bLBweJU4v9fgsIfIKr9QaQJ98Tg0YDmEaDcvfp7cHXDO7viGnp-4IWl1YZ1LCxI4mbg/s260/muteki-shonin-no-isekai-nariagari-monogatari.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-11-27",
+          "images": 37
+        },
+        {
+          "n": 9.5,
+          "u": "?ch=9.5",
+          "d": "2026-12-07",
+          "images": 8
+        },
+        {
+          "n": 10,
+          "u": "?ch=10",
+          "d": "2026-12-07",
+          "images": 33
+        }
+      ],
+      "latest": {
+        "n": 10,
+        "u": "?ch=10",
+        "d": "2026-12-07"
+      },
+      "upd": "2026-12-07",
+      "ts": "2026-12-30T12:30:27+07:00",
+      "total": 10
     }
   ]
 }
