@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1532,
+  "total": 1533,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -64380,6 +64380,49 @@
       "upd": "2026-12-07",
       "ts": "2026-12-30T13:17:38+07:00",
       "total": 80
+    },
+    {
+      "title": "Kajidaikou no Arbeit wo Hajimetara Gakuen Ichi no Bishoujo no Kazoku ni Kiniirarechaimashita",
+      "link": "https://www.okomikyaki.top/2026/12/kajidaikou-no-arbeit-wo-hajimetara-gakuen-ichi-no-bishoujo-no-kazoku-ni-kiniirarechaimashita.html",
+      "slug": "kajidaikou-no-arbeit-wo-hajimetara-gakuen-ichi-no-bishoujo-no-kazoku-ni-kiniirarechaimashita",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUG-qJUmE61cFndzwaAYgttG14myfDGABdt2d7K4JjlxOnVwOub8JdU0ZA8E5cLk8ew0bu-rn_qA7PiTDYGRHGWEj9srDDmNA6sq94mivNO5u2_2dnp-L7aLJJwRIlPAojzq2l-usTZxDdd466CGLz9gtnZto8KB1MTTxuG1qkoyyNb9-ObYPt-6KujIaf/s260/kajidaikou-no-arbeit-wo-hajimetara-gakuen-ichi-no-bishoujo-no-kazoku-ni-kiniirarechaimashita.jpg",
+      "labels": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 18,
+          "u": "?ch=18",
+          "d": "2026-10-29",
+          "images": 23
+        },
+        {
+          "n": 18.5,
+          "u": "?ch=18.5",
+          "d": "2026-12-07",
+          "images": 9
+        },
+        {
+          "n": 19.1,
+          "u": "?ch=19.1",
+          "d": "2026-12-25",
+          "images": 18
+        }
+      ],
+      "latest": {
+        "n": 19.1,
+        "u": "?ch=19.1",
+        "d": "2026-12-25"
+      },
+      "upd": "2026-12-25",
+      "ts": "2026-12-30T13:29:58+07:00",
+      "total": 24
     }
   ]
 }
