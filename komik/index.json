@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1508,
+  "total": 1509,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63313,6 +63313,48 @@
       "upd": "2026-12-08",
       "ts": "2026-12-30T10:01:33+07:00",
       "total": 114
+    },
+    {
+      "title": "Boku dake ga Shitterun daze",
+      "link": "https://www.okomikyaki.top/2026/12/boku-dake-ga-shitterun-daze.html",
+      "slug": "boku-dake-ga-shitterun-daze",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjo3eGmkuD20YNWAQa09k_6T5fOD2TInStB3-CkTWUs0B1XEu5oCGiDhL2hw1xarSXQV9pg3BXoAoIwmvCWKsGFI_Z9SQWwRasjExWWL9J8oGfHs-PUabjIhdUZtJFrhWlQUBOWuIJSKA-Y9G_67HupfVk_m6kgl9npmYi08n_InQormZT51Q_mhj4DCz6V/s260/boku-dake-ga-shitterun-daze.jpg",
+      "labels": [
+        "Drama",
+        "Romance",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-10-22",
+          "images": 45
+        },
+        {
+          "n": 22,
+          "u": "?ch=22",
+          "d": "2026-10-22",
+          "images": 46
+        },
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-12-08",
+          "images": 47
+        }
+      ],
+      "latest": {
+        "n": 23,
+        "u": "?ch=23",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-08",
+      "ts": "2026-12-30T10:09:23+07:00",
+      "total": 23
     }
   ]
 }
