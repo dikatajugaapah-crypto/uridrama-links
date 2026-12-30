@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1520,
+  "total": 1521,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63848,6 +63848,50 @@
       "upd": "2026-12-08",
       "ts": "2026-12-30T11:51:24+07:00",
       "total": 13
+    },
+    {
+      "title": "The Man Who Vowed Revenge on His Demon Wife",
+      "link": "https://www.okomikyaki.top/2026/12/the-man-who-vowed-revenge-on-his-demon-wife.html",
+      "slug": "the-man-who-vowed-revenge-on-his-demon-wife",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFPYtZbwffYji23tVXDUCm2U7AL4-cjJ10T2rR5-YxK6eklGILLlpzAXVSsp-Z4d4TXN6iyvCoPkxVn2S1UY6UWRIih5GQVgkSuGNzsQt_ONQBYv3flmdH5jOOqJiuR4jBwjJfOo0DyTmY1Q6vs_XkcDgtL9IVoMIRbfdFxgVsiEd9QjGCuCnkDAurAx36/s260/the-man-who-vowed-revenge-on-his-demon-wife.jpg",
+      "labels": [
+        "Drama",
+        "Fantasy",
+        "Demons",
+        "Magic",
+        "Manhwa"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 18,
+          "u": "?ch=18",
+          "d": "2026-12-02",
+          "images": 113
+        },
+        {
+          "n": 19,
+          "u": "?ch=19",
+          "d": "2026-12-08",
+          "images": 122
+        },
+        {
+          "n": 20,
+          "u": "?ch=20",
+          "d": "2026-12-17",
+          "images": 132
+        }
+      ],
+      "latest": {
+        "n": 20,
+        "u": "?ch=20",
+        "d": "2026-12-17"
+      },
+      "upd": "2026-12-17",
+      "ts": "2026-12-30T11:55:30+07:00",
+      "total": 20
     }
   ]
 }
