@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1515,
+  "total": 1516,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63627,6 +63627,50 @@
       "upd": "2026-12-08",
       "ts": "2026-12-30T10:49:49+07:00",
       "total": 17
+    },
+    {
+      "title": "The Supreme Demon Swordmaster",
+      "link": "https://www.okomikyaki.top/2026/12/the-supreme-demon-swordmaster.html",
+      "slug": "the-supreme-demon-swordmaster",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaUYYpxV4EHv-lam6rzxfKjNZ1FGH3vF5o1pjX_evAaxivQH-k6fF2GR72P6y3zaYf6UFUxoOvGvNzlQ4-yjohVb4f5i_HKA6HFoenZWBHbAXv9j0-yZ_csrMuZcRLwSxkUztkRPC4YeE8YMtNjcnB2d_LlQdCTM1uBal7eMBDz18hRxZYXzoLvkIkCAB8/s260/the-supreme-demon-swordmaster.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Magic",
+        "Manhwa"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 63,
+          "u": "?ch=63",
+          "d": "2026-12-08",
+          "images": 85
+        },
+        {
+          "n": 64,
+          "u": "?ch=64",
+          "d": "2026-12-08",
+          "images": 90
+        },
+        {
+          "n": 65,
+          "u": "?ch=65",
+          "d": "2026-12-18",
+          "images": 66
+        }
+      ],
+      "latest": {
+        "n": 65,
+        "u": "?ch=65",
+        "d": "2026-12-18"
+      },
+      "upd": "2026-12-18",
+      "ts": "2026-12-30T10:56:19+07:00",
+      "total": 65
     }
   ]
 }
