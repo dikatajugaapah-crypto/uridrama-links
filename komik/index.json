@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1517,
+  "total": 1518,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63714,6 +63714,49 @@
       "upd": "2026-12-22",
       "ts": "2026-12-30T11:07:02+07:00",
       "total": 172
+    },
+    {
+      "title": "Gal Yome no Himitsu",
+      "link": "https://www.okomikyaki.top/2026/12/gal-yome-no-himitsu.html",
+      "slug": "gal-yome-no-himitsu",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_sP8sl6558P-csQyOXjQlf2Drmd9eF4rNKYgd0CEhxgt9qbE4RyZ22mXG9eRAFOBSXcB4jWTSeaHrY_wYkfqFr3Py7kMpNGMyakQibV-iO-xZzOAilAnK0wKTlPDTOZ06hLPmn01lCcUKfe3H3K6rjBOOmUUGQ2DCm-dxdtBEsQnwPcHK7WjitkWGp3OB/s260/gal-yome-no-himitsu.jpg",
+      "labels": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 71,
+          "u": "?ch=71",
+          "d": "2026-11-04",
+          "images": 17
+        },
+        {
+          "n": 72,
+          "u": "?ch=72",
+          "d": "2026-11-19",
+          "images": 16
+        },
+        {
+          "n": 73,
+          "u": "?ch=73",
+          "d": "2026-12-08",
+          "images": 18
+        }
+      ],
+      "latest": {
+        "n": 73,
+        "u": "?ch=73",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-08",
+      "ts": "2026-12-30T11:33:11+07:00",
+      "total": 73
     }
   ]
 }
