@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1500,
+  "total": 1501,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62957,6 +62957,50 @@
       "upd": "2026-12-23",
       "ts": "2026-12-30T08:16:44+07:00",
       "total": 227
+    },
+    {
+      "title": "Tsue to Tsurugi no Wistoria",
+      "link": "https://www.okomikyaki.top/2026/12/tsue-to-tsurugi-no-wistoria.html",
+      "slug": "tsue-to-tsurugi-no-wistoria",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgW2utdTlv0E4BxEC-WztJsGWXWgBIyKWQ5XZ7c2PN0fh9MHqitkQ0LWfejN5xhVerHiFH7U96Pw5oFkLDN-TAj0O7rHjd2uwXoI5lVhv7-YB0a4N7UtodC_n0q4DXHKWfrtqrhv_P8sT0nOmHTqRFONmLY0TQgZyzCmQnAeW-CDEa6lJmYRrqAOvxAfGz4/s260/tsue-to-tsurugi-no-wistoria.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 69,
+          "u": "?ch=69",
+          "d": "2026-10-14",
+          "images": 32
+        },
+        {
+          "n": 70,
+          "u": "?ch=70",
+          "d": "2026-11-10",
+          "images": 28
+        },
+        {
+          "n": 71,
+          "u": "?ch=71",
+          "d": "2026-12-09",
+          "images": 46
+        }
+      ],
+      "latest": {
+        "n": 71,
+        "u": "?ch=71",
+        "d": "2026-12-09"
+      },
+      "upd": "2026-12-09",
+      "ts": "2026-12-30T08:26:37+07:00",
+      "total": 71
     }
   ]
 }
