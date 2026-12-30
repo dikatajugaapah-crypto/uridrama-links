@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1518,
+  "total": 1519,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63757,6 +63757,50 @@
       "upd": "2026-12-08",
       "ts": "2026-12-30T11:33:11+07:00",
       "total": 73
+    },
+    {
+      "title": "The Man",
+      "link": "https://www.okomikyaki.top/2026/12/the-man-bahasa-indonesia.html",
+      "slug": "the-man-bahasa-indonesia",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7FssED2ve15Snp5c4Yk68O_NcjCceSVAlvaGsnapv5-GZ7ugSa3GxOvPv3DDqhxrnfqMMVo9G1hMNtyu17Gl9SnzjKv03NjpnRS1Ghvq2_ZTLus6bvCy9_KmfwFwTcBgTRT7_HIdZb76yxFnjJanMxslthrUiq_aV2vyY-amen8lPDSmxqD10x63AAxef/s260/the-man-bahasa-indonesia.jpg",
+      "labels": [
+        "Supernatural",
+        "Drama",
+        "Slice of Life",
+        "Seinen",
+        "Manhwa"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 285,
+          "u": "?ch=285",
+          "d": "2026-11-29",
+          "images": 79
+        },
+        {
+          "n": 286,
+          "u": "?ch=286",
+          "d": "2026-11-30",
+          "images": 83
+        },
+        {
+          "n": 287,
+          "u": "?ch=287",
+          "d": "2026-12-07",
+          "images": 97
+        }
+      ],
+      "latest": {
+        "n": 287,
+        "u": "?ch=287",
+        "d": "2026-12-07"
+      },
+      "upd": "2026-12-07",
+      "ts": "2026-12-30T11:42:15+07:00",
+      "total": 287
     }
   ]
 }
