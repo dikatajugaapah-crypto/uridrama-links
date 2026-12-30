@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1503,
+  "total": 1504,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63091,6 +63091,50 @@
       "upd": "2026-12-09",
       "ts": "2026-12-30T08:45:28+07:00",
       "total": 57
+    },
+    {
+      "title": "Healing Life Through Camping in Another World",
+      "link": "https://www.okomikyaki.top/2026/12/healing-life-through-camping-in-another-world.html",
+      "slug": "healing-life-through-camping-in-another-world",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5Ih3K1UkXY7VgdiXu0PR5tPlnpXW9leCSGCX1oCT73F5VmWnyFmwbh-Hvs4fu6q07dt4PxL5otfuz6BCMIJuKpZSOsq5KmH0M-I7zAg4od3-xVkXT-865IROZoCQit7VMqpybf1JTNbDJlpE5FYv29Uev2GTfjd5OgiTO53-dgfSKp0n0owbYg0bbB9sX/s260/healing-life-through-camping-in-another-world.jpg",
+      "labels": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 122,
+          "u": "?ch=122",
+          "d": "2026-12-09",
+          "images": 52
+        },
+        {
+          "n": 123,
+          "u": "?ch=123",
+          "d": "2026-12-09",
+          "images": 57
+        },
+        {
+          "n": 124,
+          "u": "?ch=124",
+          "d": "2026-12-09",
+          "images": 74
+        }
+      ],
+      "latest": {
+        "n": 124,
+        "u": "?ch=124",
+        "d": "2026-12-09"
+      },
+      "upd": "2026-12-09",
+      "ts": "2026-12-30T08:53:11+07:00",
+      "total": 124
     }
   ]
 }
