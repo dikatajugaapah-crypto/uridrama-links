@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1511,
+  "total": 1512,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63445,6 +63445,52 @@
       "upd": "2026-12-25",
       "ts": "2026-12-30T10:18:32+07:00",
       "total": 31
+    },
+    {
+      "title": "Jibun wo SSS-kyu da to Omoikondeiru C-kyu Majutsu Gakusei",
+      "link": "https://www.okomikyaki.top/2026/12/jibun-wo-sss-kyuda-to-omoikondeiru-c-kyu-majutsu-gakusei.html",
+      "slug": "jibun-wo-sss-kyuda-to-omoikondeiru-c-kyu-majutsu-gakusei",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEis0L9VVJOdHE6OFJFQQRjePnQ5W6OTeMoMeWozDuB2CpoTibPOYXUdjqcSdnkUVNCyeE-eFp5Zx8m3WjjBbxhHc147OCEAfC6kKo1FjnGOsC39m00ButUY1WiXQYTCsH84Tvy7mQKB_zLFuqXTu7647PgFlmHQzXn_Wd_09hmaQTn3XjKZUbJEj80bBKXQ/s260/jibun-wo-sss-kyuda-to-omoikondeiru-c-kyu-majutsu-gakusei.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Academy",
+        "Magic",
+        "School",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 5,
+          "u": "?ch=5",
+          "d": "2026-11-22",
+          "images": 24
+        },
+        {
+          "n": 6,
+          "u": "?ch=6",
+          "d": "2026-12-08",
+          "images": 29
+        },
+        {
+          "n": 7,
+          "u": "?ch=7",
+          "d": "2026-12-08",
+          "images": 28
+        }
+      ],
+      "latest": {
+        "n": 7,
+        "u": "?ch=7",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-08",
+      "ts": "2026-12-30T10:23:01+07:00",
+      "total": 7
     }
   ]
 }
