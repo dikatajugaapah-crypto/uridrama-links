@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1528,
+  "total": 1529,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -64204,6 +64204,49 @@
       "upd": "2026-08-10",
       "ts": "2026-12-30T12:42:32+07:00",
       "total": 36
+    },
+    {
+      "title": "Kimi no Kami ga Ki ni Naru nda",
+      "link": "https://www.okomikyaki.top/2026/12/kimi-no-kami-ga-ki-ni-naru-nda.html",
+      "slug": "kimi-no-kami-ga-ki-ni-naru-nda",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh-s-0HkCDvAzES5YentMat0DfEyX-Ola0JP7FL4UM2ynw4Rs1pZQM_KYHZYmYD-nVhMwq24mBVefsHKMejV75GhkFN9B_fhVphCGjKHSinCwT98i0ESq__1uC-tGNlkC9FeDLsKij6bcnD_zLgcmrCqZXaryw9MQsFeoqjJSTkWkZrwye2-KWjs0YdXY5/s260/kimi-no-kami-ga-ki-ni-naru-nda.jpg",
+      "labels": [
+        "Romance",
+        "Slice of Life",
+        "Sports",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 11,
+          "u": "?ch=11",
+          "d": "2026-11-30",
+          "images": 20
+        },
+        {
+          "n": 12,
+          "u": "?ch=12",
+          "d": "2026-12-07",
+          "images": 20
+        },
+        {
+          "n": 13,
+          "u": "?ch=13",
+          "d": "2026-12-17",
+          "images": 17
+        }
+      ],
+      "latest": {
+        "n": 13,
+        "u": "?ch=13",
+        "d": "2026-12-17"
+      },
+      "upd": "2026-12-17",
+      "ts": "2026-12-30T12:52:19+07:00",
+      "total": 13
     }
   ]
 }
