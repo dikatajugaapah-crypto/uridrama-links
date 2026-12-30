@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1499,
+  "total": 1500,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -62912,6 +62912,51 @@
       "upd": "2026-12-27",
       "ts": "2026-12-30T08:04:55+07:00",
       "total": 7
+    },
+    {
+      "title": "Fairy Tail: 100 Years Quest",
+      "link": "https://www.okomikyaki.top/2026/12/fairy-tail-100-years-quest.html",
+      "slug": "fairy-tail-100-years-quest",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvgWNQ09awQ0j-ecLlncVcEGnvTR1Tk_an_R-Zw9TM28X-q9R6NEJSYyw2xJgveS4488UbwEI_zS3mZlK6iv0BnnnFMoj3zunrZC-zzNrqArxRwi82iU1hr-1evAhRLRfsSmXQkE6bG5lBgtog-5ZiPDc-VCF9UYBFsO-Mk5Faq9RLmLEw7hPp8q4T8hse/s260/fairy-tail-100-years-quest.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Magic",
+        "Shounen",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 225,
+          "u": "?ch=225",
+          "d": "2026-11-26",
+          "images": 18
+        },
+        {
+          "n": 226,
+          "u": "?ch=226",
+          "d": "2026-12-09",
+          "images": 21
+        },
+        {
+          "n": 227,
+          "u": "?ch=227",
+          "d": "2026-12-23",
+          "images": 19
+        }
+      ],
+      "latest": {
+        "n": 227,
+        "u": "?ch=227",
+        "d": "2026-12-23"
+      },
+      "upd": "2026-12-23",
+      "ts": "2026-12-30T08:16:44+07:00",
+      "total": 227
     }
   ]
 }
