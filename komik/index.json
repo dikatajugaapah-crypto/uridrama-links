@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1514,
+  "total": 1515,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63582,6 +63582,51 @@
       "upd": "2026-12-08",
       "ts": "2026-12-30T10:42:14+07:00",
       "total": 7
+    },
+    {
+      "title": "Teisou Gyakuten Sekai Nara Moteru to Omotte Itara",
+      "link": "https://www.okomikyaki.top/2026/12/teisou-gyakuten-sekai-nara-moteru-to-omotte-itara.html",
+      "slug": "teisou-gyakuten-sekai-nara-moteru-to-omotte-itara",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3g51tXPBI_M5-Smxneqc3JxuftNX0vu71DdetqWbODpUZTeefXgjGIdie-qYprSrTdz-VdpfzYVc7dV6B6KJnYaUfDrSqatj5OFwvM8fy8k-B7mn9dgoDfh-T27bcewXptuC-Dvhx6Dm1qWagt2wGtlFoujRyymn2dHBjQIQq4Md0IYguhNVCOvIEVV3z/s260/teisou-gyakuten-sekai-nara-moteru-to-omotte-itara.jpg",
+      "labels": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Isekai",
+        "Mystery",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 10.1,
+          "u": "?ch=10.1",
+          "d": "2026-09-26",
+          "images": 16
+        },
+        {
+          "n": 10.2,
+          "u": "?ch=10.2",
+          "d": "2026-11-13",
+          "images": 15
+        },
+        {
+          "n": 11.1,
+          "u": "?ch=11.1",
+          "d": "2026-12-08",
+          "images": 21
+        }
+      ],
+      "latest": {
+        "n": 11.1,
+        "u": "?ch=11.1",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-08",
+      "ts": "2026-12-30T10:49:49+07:00",
+      "total": 17
     }
   ]
 }
