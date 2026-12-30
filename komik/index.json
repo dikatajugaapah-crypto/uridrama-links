@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1507,
+  "total": 1508,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -63267,6 +63267,52 @@
       "upd": "2026-12-08",
       "ts": "2026-12-30T09:50:58+07:00",
       "total": 109
+    },
+    {
+      "title": "Isekai Meikyuu de Harem wo",
+      "link": "https://www.okomikyaki.top/2026/12/isekai-meikyuu-de-harem-wo-indo.html",
+      "slug": "isekai-meikyuu-de-harem-wo-indo",
+      "date": "2026-12-30",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjU4ROJUcJgFluCOuZtHuwTrHaa85kLK7bAuuEVEmqkrI3qSB5jG7D0u5V9o3fYR9MzoJqusrVa9SwAXUTpzL8BNJLv6WlUxJQaSWnXBD_OOofIdN2TRxc5I2b8MVPHwBaQ_yaiUhs-lKcJxXSWi_l_jICXyG05DcO2a9qCWhiV6OxVKqcu9mqCoZIwZ9jP/s260/isekai-meikyuu-de-harem-wo-indo.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance",
+        "Harem",
+        "Isekai",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 112,
+          "u": "?ch=112",
+          "d": "2026-11-08",
+          "images": 15
+        },
+        {
+          "n": 113,
+          "u": "?ch=113",
+          "d": "2026-11-08",
+          "images": 12
+        },
+        {
+          "n": 114,
+          "u": "?ch=114",
+          "d": "2026-12-08",
+          "images": 17
+        }
+      ],
+      "latest": {
+        "n": 114,
+        "u": "?ch=114",
+        "d": "2026-12-08"
+      },
+      "upd": "2026-12-08",
+      "ts": "2026-12-30T10:01:33+07:00",
+      "total": 114
     }
   ]
 }
