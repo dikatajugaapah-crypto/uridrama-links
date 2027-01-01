@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2026-12-10T09:22:00+00:00",
-  "total": 1535,
+  "total": 1536,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -64550,6 +64550,51 @@
       "upd": "2026-12-21",
       "ts": "2026-12-30T13:54:32+07:00",
       "total": 146
+    },
+    {
+      "title": "Shokubutsu Monster Musume Nikki",
+      "link": "https://www.okomikyaki.top/2026/12/shokubutsu-monster-musume-nikki.html",
+      "slug": "shokubutsu-monster-musume-nikki",
+      "date": "2027-01-01",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh724yod_3uPykoO1h7xLBblZ8Fe_nPxsBKDVV0_9r7zLckAbQPZp6HLFWpOpit1Uc9fR6B-tVuTnQZRwqSJqQzlAMiY1sVUwxMyT8ZhihY9iLH6swk9uLTSFn0mjlCL7K0cDvFPzcUBpqQewSaL9Z83lTYDSH-BA7Ts3JBMZN25FNCLkNuuMnh53Vj0mXZ/s260/shokubutsu-monster-musume-nikki.jpg",
+      "labels": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Monster",
+        "Slice of Life",
+        "Manga"
+      ],
+      "rate": null,
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 21,
+          "u": "?ch=21",
+          "d": "2026-06-12",
+          "images": 31
+        },
+        {
+          "n": 22,
+          "u": "?ch=22",
+          "d": "2026-07-03",
+          "images": 32
+        },
+        {
+          "n": 23,
+          "u": "?ch=23",
+          "d": "2026-12-06",
+          "images": 38
+        }
+      ],
+      "latest": {
+        "n": 23,
+        "u": "?ch=23",
+        "d": "2026-12-06"
+      },
+      "upd": "2026-12-06",
+      "ts": "2027-01-01T08:05:17+07:00",
+      "total": 23
     }
   ]
 }
