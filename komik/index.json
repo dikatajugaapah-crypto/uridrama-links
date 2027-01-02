@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "generated": "2027-01-02T08:23:30+07:00",
-  "total": 1540,
+  "generated": "2027-01-02T08:39:13+07:00",
+  "total": 1541,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -64787,6 +64787,50 @@
       "upd": "2026-12-28",
       "ts": "2027-01-02T08:23:30+07:00",
       "total": 197
+    },
+    {
+      "title": "Return of the Bloodthirsty Police",
+      "link": "https://www.okomikyaki.top/2027/01/return-of-the-bloodthirsty-police.html",
+      "slug": "return-of-the-bloodthirsty-police",
+      "date": "2027-01-02",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhV_0NMPqRWNqQHO3PgSN_P72mIuCVl28FK2t92CYgpnoMtXc46oKLrVLleH9K5nTyE2Drw9dyUNJYzdmg_PAkRk-MBcx-41fjVnDsW5aDB1izew4Pu5_ystFFqt3sIhyphenhyphenlQslifxEJ8-m9wgfKrpOLVZC2CE6cjLQukr8vaPy4ZWLZGED_JetWYH5JWmg9p/s260/return-of-the-bloodthirsty-police.jpg",
+      "labels": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Seinen",
+        "Manhwa"
+      ],
+      "rate": "8.7",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 149,
+          "u": "?ch=149",
+          "d": "2026-12-06",
+          "images": 131
+        },
+        {
+          "n": 150,
+          "u": "?ch=150",
+          "d": "2026-10-26",
+          "images": 25
+        },
+        {
+          "n": 151,
+          "u": "?ch=151",
+          "d": "2026-11-03",
+          "images": 15
+        }
+      ],
+      "latest": {
+        "n": 151,
+        "u": "?ch=151",
+        "d": "2026-11-03"
+      },
+      "upd": "2026-11-03",
+      "ts": "2027-01-02T08:39:13+07:00",
+      "total": 151
     }
   ]
 }
