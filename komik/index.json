@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "generated": "2027-01-02T08:05:15+07:00",
-  "total": 1538,
+  "generated": "2027-01-02T08:08:57+07:00",
+  "total": 1539,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -64698,6 +64698,50 @@
       "upd": "2026-11-30",
       "ts": "2027-01-02T08:05:15+07:00",
       "total": 135
+    },
+    {
+      "title": "You Get Dumb When You're in Love",
+      "link": "https://www.okomikyaki.top/2027/01/you-get-dumb-when-youre-in-love.html",
+      "slug": "you-get-dumb-when-youre-in-love",
+      "date": "2027-01-02",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPQJLISZUfCm8IK2d5FG9hMIf9Y1L7WgyU03IUR4sr9WlcGGWK2TBgRovujytpz9cYFQ-LwzFl22nKsWVzY_VtSf_7O80cgbqCKxnMn4vW040FxavD7TwafM_7R8LGtku-XKBy0LA6xkixnPh4QEcr_0Lob1NYtIbiXz-ybuVkCHge6yD_KXIc8qLTCejU/s260/you-get-dumb-when-youre-in-love.jpg",
+      "labels": [
+        "Romance",
+        "Drama",
+        "Comedy",
+        "Slice of Life",
+        "Manhwa"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 35,
+          "u": "?ch=35",
+          "d": "2026-12-17",
+          "images": 62
+        },
+        {
+          "n": 36,
+          "u": "?ch=36",
+          "d": "2026-12-23",
+          "images": 46
+        },
+        {
+          "n": 37,
+          "u": "?ch=37",
+          "d": "2026-12-26",
+          "images": 57
+        }
+      ],
+      "latest": {
+        "n": 37,
+        "u": "?ch=37",
+        "d": "2026-12-26"
+      },
+      "upd": "2026-12-26",
+      "ts": "2027-01-02T08:08:57+07:00",
+      "total": 37
     }
   ]
 }
