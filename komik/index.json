@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "generated": "2027-01-02T08:08:57+07:00",
-  "total": 1539,
+  "generated": "2027-01-02T08:23:30+07:00",
+  "total": 1540,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -64742,6 +64742,51 @@
       "upd": "2026-12-26",
       "ts": "2027-01-02T08:08:57+07:00",
       "total": 37
+    },
+    {
+      "title": "SSS-level Paladin Who Breaks All Logic",
+      "link": "https://www.okomikyaki.top/2027/01/sss-level-paladin-who-breaks-all-logic.html",
+      "slug": "sss-level-paladin-who-breaks-all-logic",
+      "date": "2027-01-02",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrOZmX8K47FJQ7zSz1mOTZj-MIwH7I5dz7a3Rnw6FNAV7DxVzHTVirgZHNgvTd5JoDlFQ6OGNMEViFbQQWup1GWlwp_Rl4lET5VnNGCw8s-azaVS18rl0gDFTj3_S0F1OpQbBLwP-_gJaIwuIfLEYiKgq2MfFnaIu-o9XlaoEurr-9FvffB6PDEyHiuRFj/s260/sss-level-paladin-who-breaks-all-logic.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Video Games",
+        "Manhua"
+      ],
+      "rate": "15+",
+      "type": "Manhua",
+      "last3": [
+        {
+          "n": 195,
+          "u": "?ch=195",
+          "d": "2026-12-28",
+          "images": 16
+        },
+        {
+          "n": 196,
+          "u": "?ch=196",
+          "d": "2026-12-28",
+          "images": 16
+        },
+        {
+          "n": 197,
+          "u": "?ch=197",
+          "d": "2026-12-28",
+          "images": 16
+        }
+      ],
+      "latest": {
+        "n": 197,
+        "u": "?ch=197",
+        "d": "2026-12-28"
+      },
+      "upd": "2026-12-28",
+      "ts": "2027-01-02T08:23:30+07:00",
+      "total": 197
     }
   ]
 }
