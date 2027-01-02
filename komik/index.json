@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "generated": "2027-01-02T08:51:51+07:00",
-  "total": 1543,
+  "generated": "2027-01-02T09:01:17+07:00",
+  "total": 1544,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -64921,6 +64921,51 @@
       "upd": "2026-12-20",
       "ts": "2027-01-02T08:51:51+07:00",
       "total": 82
+    },
+    {
+      "title": "The Dark Mage's Return to Enlistment",
+      "link": "https://www.okomikyaki.top/2027/01/the-dark-mages-return-to-enlistment.html",
+      "slug": "the-dark-mages-return-to-enlistment",
+      "date": "2027-01-02",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4qU4Sb0jxumjU0QeNxxVLjeak4t5Ugx2VqGVjrqcZ3Etb5l-E5sTJsfE20R7GgLyGtGhmK1BKZSHerTg9R9mSrr-A-o3bMlp8avg-MX5b7SpEbi71lgwLYHpBAOMmxZkK0E7KcGWtsKxtZcTg741UZEYF49tlFsU7qdL95J1Mv32pCwuN0h6kb1jQdh0o/s260/the-dark-mages-return-to-enlistment.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Magic",
+        "Shounen",
+        "Manhwa"
+      ],
+      "rate": "8.0",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 114,
+          "u": "?ch=114",
+          "d": "2026-11-22",
+          "images": 148
+        },
+        {
+          "n": 115,
+          "u": "?ch=115",
+          "d": "2026-12-03",
+          "images": 175
+        },
+        {
+          "n": 116,
+          "u": "?ch=116",
+          "d": "2026-12-06",
+          "images": 187
+        }
+      ],
+      "latest": {
+        "n": 116,
+        "u": "?ch=116",
+        "d": "2026-12-06"
+      },
+      "upd": "2026-12-06",
+      "ts": "2027-01-02T09:01:17+07:00",
+      "total": 116
     }
   ]
 }
