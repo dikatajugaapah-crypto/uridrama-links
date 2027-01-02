@@ -1,7 +1,7 @@
 {
   "v": 1,
   "generated": "2027-01-02T09:24:45+07:00",
-  "total": 1547,
+  "total": 1548,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -65101,6 +65101,51 @@
       "upd": "2026-12-25",
       "ts": "2027-01-02T09:24:45+07:00",
       "total": 9
+    },
+    {
+      "title": "Anyway, It Is A Ropan",
+      "link": "https://www.okomikyaki.top/2027/01/anyway-it-is-a-ropan.html",
+      "slug": "anyway-it-is-a-ropan",
+      "date": "2027-01-02",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLenJXuWMkBFwkheYTtUcpAbs9Cwe8_nzq1ohJFoylT9psOfrZ6wZBvMNSW-IVvY9AfS_xS0MPEN1Jnc-zH4UJ-Tps8ATYIZgF7QluN1bpJG0sn25IgkgxhQNrQOuop-tUn3IFdBJ78Rxk3ok7yH2rIc32MQtJaC7mWf7cBvBv98QXHrFvQBTwZrunCDbo/s260/anyway-it-is-a-ropan.jpg",
+      "labels": [
+        "Comedy",
+        "Drama",
+        "Historical",
+        "Reincarnation",
+        "Romance",
+        "Manhwa"
+      ],
+      "rate": null,
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 118,
+          "u": "?ch=118",
+          "d": "2026-12-05",
+          "images": 57
+        },
+        {
+          "n": 119,
+          "u": "?ch=119",
+          "d": "2026-12-05",
+          "images": 52
+        },
+        {
+          "n": 120,
+          "u": "?ch=120",
+          "d": "2026-12-05",
+          "images": 52
+        }
+      ],
+      "latest": {
+        "n": 120,
+        "u": "?ch=120",
+        "d": "2026-12-05"
+      },
+      "upd": "2026-12-05",
+      "ts": "2027-01-02T10:31:52+07:00",
+      "total": 120
     }
   ]
 }
