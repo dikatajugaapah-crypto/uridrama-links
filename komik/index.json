@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "generated": "2027-01-02T09:07:22+07:00",
-  "total": 1545,
+  "generated": "2027-01-02T09:19:03+07:00",
+  "total": 1546,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -65011,6 +65011,51 @@
       "upd": "2026-12-24",
       "ts": "2027-01-02T09:07:22+07:00",
       "total": 24
+    },
+    {
+      "title": "Nido Tensei Shita Shounen wa S Rank Boukensha Toshite Heion ni Sugosu",
+      "link": "https://www.okomikyaki.top/2027/01/nido-tensei-shita-shounen-wa-s-rank.html",
+      "slug": "nido-tensei-shita-shounen-wa-s-rank-boukensha-toshite-heion-ni-sugosu",
+      "date": "2027-01-02",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4L879cbF5bouCQ_ni4smnuytkCK_L4XOwzEsrZzQUW8qmFWM4pmpuc2bH66_OU-gB5UKHjLb7FCnG93eEWfDNPbPKDBx3r2p33n0f1ppLNp5-1tCCdVoucuDhM0FYkphq6XFR1wVga1TGcarsLTEjkzC-muPxLwLusSXbkLDVJKAAkW12CqyX4ln-Azi2/s260/nido-tensei-shita-shounen-wa-s-rank-boukensha-toshite-heion-ni-sugosu.jpg",
+      "labels": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Reincarnation",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 56,
+          "u": "?ch=56",
+          "d": "2026-11-28",
+          "images": 36
+        },
+        {
+          "n": 57,
+          "u": "?ch=57",
+          "d": "2026-12-06",
+          "images": 35
+        },
+        {
+          "n": 58,
+          "u": "?ch=58",
+          "d": "2026-12-28",
+          "images": 33
+        }
+      ],
+      "latest": {
+        "n": 58,
+        "u": "?ch=58",
+        "d": "2026-12-28"
+      },
+      "upd": "2026-12-28",
+      "ts": "2027-01-02T09:19:03+07:00",
+      "total": 58
     }
   ]
 }
