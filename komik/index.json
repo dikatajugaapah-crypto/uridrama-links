@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "generated": "2027-01-02T09:19:03+07:00",
-  "total": 1546,
+  "generated": "2027-01-02T09:24:45+07:00",
+  "total": 1547,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -65056,6 +65056,51 @@
       "upd": "2026-12-28",
       "ts": "2027-01-02T09:19:03+07:00",
       "total": 58
+    },
+    {
+      "title": "Dragon no I de Oyasumi Days Off in the Dragon's Stomach",
+      "link": "https://www.okomikyaki.top/2027/01/dragon-no-i-de-oyasumi-days-off-in-the-dragons-stomach.html",
+      "slug": "dragon-no-i-de-oyasumi-days-off-in-the-dragons-stomach",
+      "date": "2027-01-02",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiz93KCYH6DkT3MDHaol2sv3BYrWqYSryZGu_kUwJ_58nPkV__009D4eZY9aIfMC9eGWh6HuSb8gtzYkFm9fFlhr8Tt1gSijnuwI7A4M-CRDqPABAZDG2VnBvy9oTLdadLdV4iXbNQtyMpLYnLq5Iwmih7-2AQbRjfUceA4PA1p8RVjcCE74ebvJWEvYJT6/s260/dragon-no-i-de-oyasumi-days-off-in-the-dragons-stomach.jpg",
+      "labels": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Slice of Life",
+        "Seinen",
+        "Manga"
+      ],
+      "rate": "13+",
+      "type": "Manga",
+      "last3": [
+        {
+          "n": 7.5,
+          "u": "?ch=7.5",
+          "d": "2026-12-06",
+          "images": 25
+        },
+        {
+          "n": 8,
+          "u": "?ch=8",
+          "d": "2026-12-06",
+          "images": 25
+        },
+        {
+          "n": 9,
+          "u": "?ch=9",
+          "d": "2026-12-25",
+          "images": 25
+        }
+      ],
+      "latest": {
+        "n": 9,
+        "u": "?ch=9",
+        "d": "2026-12-25"
+      },
+      "upd": "2026-12-25",
+      "ts": "2027-01-02T09:24:45+07:00",
+      "total": 9
     }
   ]
 }
