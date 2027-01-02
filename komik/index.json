@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "generated": "2027-01-02T08:39:13+07:00",
-  "total": 1541,
+  "generated": "2027-01-02T08:44:34+07:00",
+  "total": 1542,
   "series": [
     {
       "title": "Osananajimi wa Sasoeba Itsu demo Dekiru Kankei",
@@ -64831,6 +64831,50 @@
       "upd": "2026-11-03",
       "ts": "2027-01-02T08:39:13+07:00",
       "total": 151
+    },
+    {
+      "title": "My Husband Was Definitely a Paladin",
+      "link": "https://www.okomikyaki.top/2027/01/my-husband-was-definitely-a-paladin.html",
+      "slug": "my-husband-was-definitely-a-paladin",
+      "date": "2027-01-02",
+      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg367W_UqWrY7yCvjh0cwot8EAwj2WMfYOYec8rGb01GqBHWgLtW4CuT3cmYLLfM6Jm-glClsukBPifSCayMdB1MTwAf-e-17AlFCIUEghyphenhyphenG1FgDqq9osSFy-Mh0RjkeoBuJD4wZnXCxeCAS-9CyBNEfeBC6hasms8yk1g5cUIlZ3nT0AFqBB2D6aBzGG48/s260/my-husband-was-definitely-a-paladin.jpg",
+      "labels": [
+        "Fantasy",
+        "Josei",
+        "Romance",
+        "Smut",
+        "Manhwa"
+      ],
+      "rate": "13+",
+      "type": "Manhwa",
+      "last3": [
+        {
+          "n": 41,
+          "u": "?ch=41",
+          "d": "2026-11-22",
+          "images": 55
+        },
+        {
+          "n": 42,
+          "u": "?ch=42",
+          "d": "2026-11-30",
+          "images": 76
+        },
+        {
+          "n": 43,
+          "u": "?ch=43",
+          "d": "2026-12-06",
+          "images": 63
+        }
+      ],
+      "latest": {
+        "n": 43,
+        "u": "?ch=43",
+        "d": "2026-12-06"
+      },
+      "upd": "2026-12-06",
+      "ts": "2027-01-02T08:44:34+07:00",
+      "total": 43
     }
   ]
 }
